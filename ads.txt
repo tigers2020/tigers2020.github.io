@@ -1,3 +1,1 @@
-# AdSense. Uncomment and fill after src/ads.rs CLIENT is set.
-# The publisher id is the ca-pub- value without the "ca-" prefix.
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-8656519147515821, DIRECT, f08c47fec0942fa0
