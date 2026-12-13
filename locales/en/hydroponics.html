@@ -1,0 +1,28 @@
+<h2>What hydroponic profit counts</h2>
+<p>The calculator estimates profit for one machine using your crop and settings, then multiplies it by the number of machines. Hydroponics profit = harvest revenue + the value of recovered seeds − seed costs − electricity costs. Electricity cost is energy use multiplied by the rate you enter. The default rate is 1.5 credits per kJ. The 300-credit machine and the water are not subtracted. A profit of 206 is the cycle profit. The examples assume you already own the machine.</p>
+<p>Work rate, growing time, and harvest quantity follow the machine formulas used for the 0.46D hydroponic modules. Work rate comes from Performance. Energy use comes from Efficiency. Harvest quantity comes from Quality. Then the crop's own health bands apply. Quality and crop health affect how many items you harvest and what sizes you get. The numbers below are the baseline: Performance, Efficiency, and Quality at 0, health at 100, one machine, electricity at 1.5 credits per kJ. They match the calculator's checks.</p>
+
+<h2>Baseline results by crop</h2>
+<table>
+<thead><tr><th>Crop</th><th>Nights</th><th>Pieces</th><th>Profit</th><th>Profit breakdown</th></tr></thead>
+<tbody>
+<tr><td>Dream cap</td><td>4</td><td>8 large</td><td>206</td><td>revenue 248, recovered seeds 30, seed cost 24, electricity 48</td></tr>
+<tr><td>Coffee</td><td>3</td><td>8</td><td>160</td><td>shorter than dream, profit per night close to it</td></tr>
+<tr><td>Kotton</td><td>6</td><td>13 large</td><td>728</td><td>highest baseline profit, with a six-night growing cycle</td></tr>
+<tr><td>BloomBerry</td><td>3, then 2</td><td>6</td><td>60 later, 8 first</td><td>the first cycle also pays the 40-credit seed</td></tr>
+<tr><td>Nutrifruit</td><td>2</td><td>7 huge</td><td>200</td><td>short cycle, high piece value</td></tr>
+<tr><td>Filler</td><td>1</td><td>1 small, 4 normal</td><td>43.5</td><td>one night, uses about 451 mL of water</td></tr>
+<tr><td>Hydroreed</td><td>3</td><td>0 filters</td><td>−26</td><td>no saleable filters until you install a filter module</td></tr>
+</tbody>
+</table>
+<p>Dream at the baseline is the easy one to check by hand. 248 plus 30 is 278. Minus 24 is 254. Minus 48 is 206. Per night that is 51.5. Set the electricity rate to 0 and the same machine is 254, because the 48 credits of electricity are the only thing you removed. Kotton earns 728 credits per cycle, but it takes six nights to harvest. BloomBerry earns 8 credits on its first harvest and 60 credits per cycle after that, which is 30 a night. Do not compare a first BloomBerry cycle with a later dream cycle and treat the plant as broken.</p>
+
+<h2>What each module changes</h2>
+<p>Performance at 0 gives dream a work rate of 8 and 4 nights. Performance 25 raises the rate to 9. Performance 50 raises it to 10 and cuts the cycle to 3 nights. Performance 100 raises the rate to 12 and the nights stay at 3. A higher work rate only shortens the cycle when it lets the crop finish a night earlier. Nutrifruit at Performance 200 is the clean case: work rate 16, and the crop finishes in one night instead of two.</p>
+<p>Efficiency affects energy use. Dream at Efficiency 16 uses 7 kJ instead of 8. At 100 Efficiency, the machine reaches the minimum of 1 kJ per night. A negative Efficiency raises energy use. Efficiency −100 is 16 kJ. Quality changes the piece count. Dream at Quality 8 is still 8 pieces. Quality 100 is an adjusted quality of 50, 12 pieces, all large, profit 330 instead of 206. Quality −20 drops the count to 7. Nutrifruit at Quality 50 goes from 7 pieces to 9 and from 200 profit to 264. If health is 97 on that same tray, the 9 pieces split 4 huge and 5 large. Quality 51 at that health keeps all 9 huge.</p>
+<p>Health 50 on an otherwise baseline dream tray is 6 pieces, 3 small and 3 normal, profit 78 instead of 206. The plant is the same. The sizes are not, and the price follows the sizes. A neutralizer module on full-health dream switches the harvest to meal, 10 large pieces, 4 nights at 7 kJ, profit 234. The Nightmare module increases both growing time and energy use in this setup: 8 pieces, 5 nights at 12 kJ, and profit falls to 124. Both modules together stay on meal, 4 nights at 10 kJ.</p>
+<p>Filler with one production module goes from 5 pieces (profit 43.5) to 9 pieces (1 small and 8 normal). Profit is 71, one night at 10 kJ, and it does not return seed. Hydroreed produces no saleable filters without a filter module. Two filter modules produce 2 pieces, revenue 40, 3 nights at 10 kJ, profit 5. Two dream machines, baseline stats, profit 412, which is the one-machine 206 twice. Zero machines report 0 profit even though the per-machine count is still calculated, because there is nothing planted.</p>
+
+<h2>Before you compare two crops</h2>
+<p>Set the crop and the modules you own before you compare profits. A baseline dream at 206 against a Kotton that already has Quality modules is not a comparison. Use the same baseline settings when comparing crops. BloomBerry's first-cycle line is the one that includes the seed. The other line is every cycle after. Read Hydroreed without filters as a reason to install the module, not as a crop to run.</p>
+<p>The baseline table was checked against game version 1.0.0.12 against the hydroponic formulas in this calculator (machine-module notes for 0.46D). This note was added on 4 December 2026. If a game update changes a piece count, include the crop, its four stats, the installed modules, and the harvest shown in the game from <a href="/contact">Contact</a>. Chemistry batches that consume these crops are on the <a href="/chem">chemistry</a> page. Berry grade, if you are growing for the bottle, is on <a href="/brewing">brewing</a>.</p>

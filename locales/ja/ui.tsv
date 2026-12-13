@@ -1,0 +1,718 @@
+%	%
++1 fruit module	果実モジュール +1
++17 g/night. Average + full feed ≈407 g on night 10 (peak). 400 g = one Raw Meat (Standard).	毎夜 +17 g。平均に満腹の餌で 10 夜目におよそ 407 g（ピーク）。400 g = 生肉 1 つ（標準）。
++75 g/night when Hunger ≥400 (× Growth Rate). Average genes ≈155 g on day 2.	空腹 ≥400 で毎夜 +75 g（× 成長率）。平均遺伝子なら 2 日目におよそ 155 g。
+.22 Magazine	.22マガジン
+0	0個
+With 0 AgeWells, bottles age on a shelf. With 1 or more, they age in an AgeWell. Energy use is calculated per machine.	熟成装置が 0 なら棚。1 台以上なら、その夜は熟成装置で過ごす。電力は機械ごとに 1 回。
+0 is a shelf. 1 or more spends those nights in an AgeWell. Power is once per machine.	0 なら棚。1 以上なら、その夜は熟成装置で過ごす。電力は機械ごとに 1 回。
+0 locks 99°C and 1 locks 160°C. From 2 you set the temperature. 3 and 4 heat 4× and 16×. Phanta needs at least 1.	0 は 99°C、1 は 160°C に固定。2 から温度を設定できる。3 と 4 は 4 倍と 16 倍。Phanta には少なくとも 1 つ必要。
+0 to 4 modules keep 65, 80, 90, 95, then 100%.	0〜4 個で残るのは 65、80、90、95、そして 100%。
+0 uses 50% of the mush. For a DNA-edited cap, enter the extract mL scanned after heating.	0 ならペーストの 50% で計算する。DNA を変えたキノコは、加熱後にスキャンしたエキスの mL を入れる。
+10 cr · power 2	10 cr · 電力 2
+10mm Magazine	10mmマガジン
+10mm frame	10mmフレーム
+120–129°C · never 130°C	120–129°C · 130°Cにはしない
+20 cr · power 4	20 cr · 電力 4
+26–160°C · 16×	26–160°C · 16倍
+26–160°C · 1×	26–160°C · 1倍
+26–160°C · 4×	26–160°C · 4倍
+3D Filament	3Dプリント用フィラメント
+3D print, assemble, refurbish and permit checklist.	3D プリント、組み立て、整備、許可証の一覧。
+4 {} modules are the safe choice. 99% or more is Lab Pure. 3 modules reach 99% only when the mix is perfectly clean; any impurity drops it below that.	4 つの{}モジュールが安全な選択。99% 以上は実験用純度。3 つで 99% になるのは混合物が完全にきれいなときだけ。不純物があると下回る。
+40–49°C · never 50°C	40–49°C · 50°Cにはしない
+40–49°C · {} breaks down from 50°C	40–49°C · {}は 50°C から分解
+50–55°C · {} ≤10% · legal	50–55°C · {} ≤10% · 合法
+50–78°C · legal	50–78°C · 合法
+A 2nd {} module alone doesn't raise the grade (97% is still Pharma). Install the 2nd and 3rd back to back.	2 つ目の{}モジュールだけでは等級は上がらない（97% はまだ医薬品グレード）。2 つ目と 3 つ目は続けて付ける。
+A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned after heating in 'Measured {}' and the count uses that.	DNA を編集した傘は、{}が{}の 50% とずれることがある。加熱後に読んだ mL を「実測{}」に入れると、個数はそれを使う。
+A Mouse Trap (50 cr) with Processed Cheese has a 50% nightly catch (ages 3–7). Empty traps are 1%. The trap uses up the cheese when it catches a rat. If it misses, there's still a 25% chance the cheese is used up.	ネズミ捕り（50 cr）に加工チーズで、毎夜 50% 捕獲（3–7 日齢）。空の罠は 1%。捕獲でチーズを使い、外しても 25% は食べられる。
+A current converter starts at 1.5. Each electronic part takes off 0.1, up to 5.	電流変換器は 1.5 から。電子部品 1 つごとに 0.1 下がり、最大 5 個。
+A current converter starts at 1.5. Fermentation itself uses no power.	電流変換器は 1.5 から。発酵そのものは電力を使わない。
+A fan-made calculator. It gathers the amounts for chemistry, brewing and hydroponics, and the step guides for junker, aquafarmer, rat wrangler and gunsmith. This is not an official site. Figures follow game version 1.0.0.12 and can change with a game patch.	ファンが作った計算機。化学、醸造、水耕の分量と、ジャンカー、水産、鼠牧場、銃職人の手順を集めている。公式サイトではない。数字はゲームバージョン 1.0.0.12 に沿い、ゲームのパッチで変わることがある。
+A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	餌をやった成体の雌は毎夜 15% で産卵する。餌をやった雄が受精させ、翌日に稚魚が孵る。繁殖個体に印を付け、自動解体の繁殖個体キープをオンにする。
+A frame is not a gun yet. Magazines and other prints will not assemble it. Print quality carries into base stats.	フレームはまだ銃ではない。マガジンや他の印刷物では組み立てられない。印刷品質は基礎ステータスに引き継がれる。
+A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	許可があると、その等級は禁制品に数えられない。ただし禁制の上乗せは半分だけ残る。許可を出すと銃の買い手の来訪が増える。
+A {} with 0 modules only reaches 99°C, so you cannot make {}. Install at least 1 module.	モジュール 0 個の {} は 99°C までしか上がらないので {} は作れない。少なくとも 1 個付ける。
+The {} with {} installed modules can reach up to {} purity. A clean batch can reach {} at 99% with three finisher modules.	{} のモジュールが {} 個だと純度は最高 {}。{}（99%）には 4 個必要。
+About	このサイト
+About this fan site	このファンサイトについて
+About {} to evaporate. A {} removes up to {} a night. That takes {} nights.	蒸発させる液体は約 {}。{}は一晩に {} まで。{} 夜かかる。
+About {} to evaporate. A {} with no modules removes 300 mL a night. Split the rest across nights.	あと約 {} を蒸発させる。モジュールのない{}は一晩で 300 mL。残りは夜に分ける。
+Ad	広告
+Add only {} {}. Use just one of them, 1 mL at a time, and scan each time. If it overflows, add the same amount of the other. They cancel equally, up to 10% a second and at least 1 mL.	{} {} だけ入れる。どちらか一方を 1 mL ずつ、そのたびにスキャンする。あふれたらもう一方を同じ量。同じだけ打ち消し合い、毎秒最大 10%、少なくとも 1 mL。
+Add the berries	ベリーを入れる
+Add {} of about {}. Add a little at a time until {} reads 0. Whatever is left stops that much {} from reacting.	およそ {} の {} を入れる。{}の表示が 0 になるまで少しずつ。残った分だけ{}が反応しなくなる。
+Add {} {} a little at a time, and scan after each addition.	{} {} を少しずつ入れ、入れるたびにスキャンする。
+Add {} {}, 1 mL at a time, and scan after each addition. Use only one of them. If it overflows, add the same amount of the other. They cancel equally, up to 10% a second and at least 1 mL.	{} {} を 1 mL ずつ入れ、入れるたびにスキャンする。どちらか一方だけ。あふれたらもう一方を同じ量。同じだけ打ち消し合い、毎秒最大 10%、少なくとも 1 mL。
+Add {} {}. That is 0.75× the {}. If you use {} instead, add 0.25× the {} and heat to at least 80°C. The yield is then 12.5%.	{} {} を入れる。{}の 0.75 倍。代わりに {} を使うなら {} の 0.25 倍を入れ、少なくとも 80°C まで加熱する。収率は 12.5% になる。
+Add {} {}. That is 0.75× the {}. You cannot remove the excess.	{} {} を入れる。{} の 0.75 倍。余った分は取り除けない。
+Add {} {}. That is 1:1 with the {}. Too little lowers the yield, and you cannot remove the excess.	{} {} を入れる。{}と 1:1。少なすぎると収率が下がり、余りは取り除けない。
+Add {} {}. That is 5 mL per 1 mL of {}, so the yield stays 50%. {} is not used up.	{} {} を入れる。{} 1 mL につき 5 mL なので収率は 50% のまま。{} は消費されない。
+Add {} {}. That is 5× the {}, so the yield is 50%. A {} is only 70% {}, so pour {}.	{} {} を入れる。{} の 5 倍なので収率は 50%。{} は {} が 70% だけなので {} を注ぐ。
+Add {} {}. That is 5× the {}.	{} {} を入れる。{} の 5 倍。
+Adolescent	若獣
+Adult	成体
+Adult 1,400 g (day 10) · elder 2,400 g (day 18) · old age day 36	成体 1,400 g（10 日）· 老体 2,400 g（18 日）· 老衰は 36 日
+Adult 3,500 g (day 18) · elder 5,000 g (day 34) · old age day 80	成体 3,500 g（18 日）· 老体 5,000 g（34 日）· 老衰は 80 日
+Adult 450 g (day 10) · elder 600 g (day 16) · old age day 33	成体 450 g（10 日）· 老体 600 g（16 日）· 老衰は 33 日
+Adult 450 g (day 8) · elder 600 g (day 13) · old age day 27	成体 450 g（8 日）· 老体 600 g（13 日）· 老衰は 27 日
+On a successful search, a Wire Cutter has a 10% chance to add Wire, and a Screwdriver has a 10% chance to add Metal Screws. A Crowbar helps clear debris and pry things open.	入手のあと各 10%：ワイヤーカッター → ワイヤー、ドライバー → 金属ネジ。バールは破片と開口用。
+After blending, enter the '{}' line from the {} as 'Measured'. Don't enter the container total.	混ぜたあと、「{}」の行を {} から「実測」に入れる。容器の合計は入れない。
+You get five search attempts per visit by default. Pack a Flashlight, Scav Scanner, Plasma Cutter, Wire Cutter, and Screwdriver in a Toolbox before you leave. A Flashlight lowers injury risk. A Scav Scanner can add extra loot. A Plasma Cutter increases scrap.	時間外に懐中電灯（負傷↓）、回収スキャナー（ドロップ 2 倍）、プラズマカッター（スクラップ +10%）、ワイヤーカッターとドライバーを工具箱へ入れ、ゴミ捨て場へ。基本 5 回。
+After the reaction finishes, strain through the {} with {}, then {}. You get {} of about {}.	反応が終わったら、{}に{}を入れてこし、次に{}。{}がおよそ{}出る。
+After the reaction, strain through the {} with {}, then {}.	反応のあと、{} に {} を入れてこし、次に {}。
+After the reaction, strain through the {} with {}, then {}. About {} of {} is removed.	反応のあと、{}に{}を入れてこし、次に{}。{}の{}がおよそ除かれる。
+Age steps	熟成段
+AgeWell and prices	熟成装置と単価
+AgeWell efficiency	熟成装置の効率
+AgeWell performance	熟成装置の性能
+AgeWell quality	熟成装置の品質
+Aging	熟成
+Aging and power	熟成と電力
+Alcohol only	アルコールだけ
+Always female. Caviar / sturgeon roe. Surgery tools can take eggs from a living fish.	いつも雌。キャビア / チョウザメの卵。手術道具で生きた魚から卵を取れる。
+Always locks to Gloomberry Wine. The wiki lists no price — set the synthetic cost yourself.	いつもグルームベリーワインに固定される。wiki に価格がないので、合成コストは自分で入れる。
+Amounts	分量
+An unmodded {} loses 35%. Check the module count matches your setup.	モジュールのない {} は 35% 失う。モジュール数が実際と合うか確認する。
+Aqua	養殖
+Aquafarmer	養殖家
+Set up recirculating tanks, choose compatible fish, and learn how to feed, breed, and harvest them.	Probably Stolen の養殖ガイド。RAS のティラピアを入れる、繁殖、解体の順。
+Assemble frames with Gun Parts	銃の部品でフレームを組む
+Auto loom	自動織機
+Auto loom is Kotton machines only. Each is performance -50 and efficiency -100. One is enough to make fabric.	自動織機はコットンの機械だけ。1 つごとに性能 −50、効率 −100。生地にするなら 1 つで足りる。
+Base Dream Cap. Neutralizer → Meal Cap; Nightmare module → Nightmare Cap (perf/eff penalties).	基本はドリームキノコ。中和 → ミールキノコ。ナイトメアのモジュール → ナイトメアキノコ（性能/効率の罰）。
+Base Kotton fiber. Auto loom turns it into fabric (−50 perf, −100 eff).	基本はワタの繊維。自動織機が生地にする（性能 −50、効率 −100）。
+Before heating, add {} {}. That is 1/8 of the {}. What is left comes out later in the {}.	加熱の前に {} を {} 入れる。{} の 1/8。残りはあとで {} に出る。
+Bei's Icecream	ベイのアイス
+Bioreactor · power 2	バイオリアクター · 電力 2
+Blend	混ぜる
+Blend the caps into mush, process the extract, and package it in vials. Modules affect yield and maximum purity.	傘を潰して糊にし、抽出を蒸発させて仕上げ、小瓶に入れる。機械のモジュールで損失と最高純度が変わる。
+Blender modules change how much of the blend you keep. Heating-plate modules change the temperature limit and how fast it heats. Evaporator performance, efficiency and quality change how much dries in a night, the power, and how much vapor comes back.	ミキサーのモジュールは残る量を変える。加熱板のモジュールは温度の上限と速さを変える。蒸発器の性能・効率・品質は、一晩に乾く量、電力、戻る蒸気を変える。
+This profit estimate applies to later harvests. The first harvest also includes the 40-credit seed cost.	ブルームベリーの利益は、木が残ったあとの収穫で見る。最初の収穫には種の 40 cr が入っている。
+BloomBerry. First harvest includes the 40 cr seed; later profit assumes the bush stays.	ブルームベリー。最初の収穫には種の 40 cr が入る。そのあとの利益は木が残っている前提。
+Born at 5 g with 125 Hunger. First night already gains +75 g as Juvenile.	生まれは 5 g、空腹 125。最初の夜から幼体として +75 g。
+Bottles	本数
+Branch dream-line extract into Nightmare. Purity uses the same equipment rules as Dream.	ドリーム側のエキスから悪夢へ分ける。純度はドリームと同じ設備ルール。
+Breed rats in a cage for meat. The start kit is an Animal Cage (with feed dispenser), three pairs, a Meat Cleaver, labeler, immunity serum and Nutrifruit.	ケージで鼠を繁殖させて肉を取る。開始セットは動物ケージ（給餌器付き）、3 組、肉切り包丁、ラベラー、免疫血清、ニュートリフルーツ。
+Breeds. Meat in the diet speeds growth by about 25%. Industrial Feed alone can slow growth by up to 25%. If Gutterflow Pellets make up more than 25% of a regular tilapia's diet, its meat drops to Trash Grade.	繁殖する。肉は成長 +25%。工業飼料だけだと最大 −25% 遅くなる。餌の 25% を超えるペレットは肉をゴミ等級にする。
+Brewing	醸造
+Brewing berry bush	醸造用ベリーの木
+Compare yeast options, water quality, fermentation time, and profit per night. See how aging affects sale value.	Probably Stolen の醸造計算機。酵母、ベリーの等級、一晩の利益を比べ、発酵と熟成のメモ付き。
+Brewing recipes	醸造レシピ
+Bucket	バケツ
+Butcher	解体
+Butcher and sell	解体して売る
+Buy from Dr. Jackson (50% if you lack one). No roll on injury/empty searches. Only one scanner counts. Fits in a Toolbox.	ジャクソン医師から買う（持っていなければ 50%）。負傷や空振りの探索では判定しない。スキャナーは 1 つだけ数える。工具箱に入る。
+Buyers · dump	買い手 · ゴミ捨て場
+CNC Module	CNCモジュール
+Caffeine feedstock	カフェインの原料
+Caffeine in each bean	豆 1 粒のカフェイン
+Cage, breeding, hygiene and butcher checklist.	檻、繁殖、衛生、解体のチェックリスト。
+Cage, rats and food	檻とネズミと餌
+Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen. Open a page from the list, and come back with the menu above.	化学、醸造、水耕の計算機と、ジャンカー、水産、鼠牧場、銃職人の手順ガイド。一覧から一つ開き、上のメニューで戻る。
+Calories split into large, normal, small, and tiny fillets. If at least 25 kcal remain, you get one Fish Scrap. Use the knife on the live fish, then on the carcass to get fillets. Gutter Tilapia still cleans the water and returns less meat.	カロリーは大/普通/小/極小のフィレに分かれる。残り ≥25 kcal で魚くずが 1 つ。ナイフ：生きた魚 → 死骸 → フィレ。ガターのティラピアは汚染を除くが、肉は少ない。
+Cancel leftover {} with the same amount of {}. Extra {} is removed by the same amount of {}. After the reaction, filter the debris with {}.	残った{}を同じ量の{}で打ち消す。余った{}も同じ量の{}で除く。反応のあと{}で破片をろ過する。
+Carnivore	肉食
+Carnivore. Charges its RAS battery and adjacent batteries each night.	肉食。毎夜、自分の RAS バッテリーと隣のバッテリーを充電する。
+Catch & feed tips	捕獲と給餌のヒント
+Check berries with a magnifying glass, put them in the bottle, and fill to at least 749 mL. One water ration is 750 mL.	虫眼鏡でベリーを見て瓶に入れ、749 mL 以上になるまで水を足す。水の配給は 1 本 750 mL。
+Check ingredients, containers, droppers and machine surfaces with the {}; discard contaminated bottles.	{}で原料、容器、スポイト、機械の表面を確認する。汚染した瓶は捨てる。
+Check leftovers	残留を確認
+Check the 3D Printer, seat an Energy Cell, then insert a chip — it picks the product, materials and modules. Starters can be Shabby with stuck Eco + Corrupted modules.	3D プリンターを確認し、エネルギーセルを入れ、チップを挿す。チップが製品、材料、モジュールを決める。開始機はぼろいことがあり、エコと破損モジュールが固着している。
+Chemical module	化学モジュール
+Chemistry	化学
+Chemistry calculator	化学計算機
+Chemistry calculator and guide	化学計算と手順
+Calculate ingredient amounts, expected yield, and product grade. See how equipment modules affect chemistry in Probably Stolen.	Probably Stolen の化学計算機。ドリームダスト、ナイトメアダスト、カフェイン、NoMore、Phanta。モジュール損失、純度、温度、手順のチェックリスト。
+Chemistry, brewing and hydroponics amounts for the Probably Stolen pawn shop, plus junker, aquafarmer, rat and gunsmith step guides.	Probably Stolen の質屋の化学、醸造、水耕の分量と、ジャンク、養殖、ネズミ、銃職人の手順ガイド。
+Learn how the Probably Stolen fan calculators work, how figures are verified, and which costs and markups they exclude.	Probably Stolen の化学、醸造、水耕の計算機。数字をどう確かめ、計算機が除いている割増はどれか。
+Clear leftover acid	残った酸を消す
+Select a crop to see its expected harvest. Select Help again, or select a crop, to return to the comparison.	作物のアイコンを押すとその収穫が開く。ヘルプをもう一度押すか、作物を選び直すと比較に戻る。
+Select a machine to configure its modules. Place the modules in the bay and edit their numbers. Those settings apply to every recipe that uses it.	一番上の機械アイコンを押すとモジュール枠が開く。そこでモジュールを置き、数字を直す。すべての製品の量がそれを使う。
+Select a machine to configure its modules.	機械のアイコンを押すと、モジュール枠が開く。
+Click a product icon, enter your ingredient count; amounts and steps update together. Tick each step as you finish it.	製品アイコンを押して原料の数を入れると、量と手順が一緒に変わる。終えた手順はチェックする。
+Click the step number, title, image, or checkbox to mark the step complete. Click again to clear it.	手順カードの番号・見出し・絵を押すとチェックが切り替わる。チェックボックスもそのまま使える。
+Select a yeast to see its estimated profit. Select Help again, or select a yeast, to return to the comparison.	酵母のアイコンを押すとその利益が開く。ヘルプをもう一度押すか、酵母を選び直すと比較に戻る。
+Click an icon to open that calculator — a short process summary sits below.	アイコンを押すとその計算機が開く。下に手順の短いまとめがある。
+Close	閉じる
+Use harvested Coffee Beans to make Caffeine Pills at the chemistry workbench.	コーヒー豆の収穫は、化学のカフェイン錠剤のラインにそのまま渡せる。
+Coffee bean harvest. Use the beans to make Caffeine Pills at the chemistry workbench.	コーヒー豆の収穫。化学のカフェイン錠剤のラインにそのまま渡せる。
+Coffee beans → pills	コーヒー豆 → 錠剤
+Confirm six rats and the Livestock Feed Dispenser in the cage. The default target is about 85% full (about 425 of 500). Growth slows when Hunger drops below 400.	ケージに鼠 6 匹と家畜用給餌器があるか確認する。既定の給餌は 85%（およそ 425/500）。空腹が 400 未満だと成長が遅くなる。
+Confirm three pairs and mark keepers with the Marking Pen. Mature from day 3. Pregnancy lasts 3 nights; litter about 3 (±1).	3 組を確認し、残す個体をマーキングペンで印す。3 日目から成熟。妊娠は 3 晩。一腹はおよそ 3 匹（±1）。
+Contact	連絡
+Report a calculator error, flag a missing step, or send feedback about the Probably Stolen fan guides.	Probably Stolen の計算機への連絡。数が違う、手順が足りないときは意見を。寄付のメモもここに残す。
+Control crowding and hygiene	過密と衛生を管理する
+Could not send. Try again.	送れませんでした。もう一度。
+Crop	作物
+Select a crop to compare yield and profit. Open Help for module, health, and energy tips.	作物アイコンは収穫と利益の比較。ヘルプにモジュール、健康、電力がある。
+Crop icons, module tips, harvest and profit calc.	作物アイコン、モジュールのヒント、収穫と利益。
+Crop modules	作物モジュール
+Crops · click to view	作物 · クリックで表示
+Crowbar	バール
+Cuts: 400→200→100→50 g. Diseased rats butcher at 75% weight. Never put rat meat in the cage or dispenser (prions).	切り方：400→200→100→50 g。病気の鼠は体重の 75% で解体。鼠肉をケージやディスペンサーに入れない（プリオン）。
+Day 0 · no breeding	0日目 · まだ繁殖しない
+Day 11+ · losing weight	11日目以降 · 体重が落ちる
+Days 1–2 · no breeding	1–2日目 · まだ繁殖しない
+Days 3–4 · can mate	3–4日目 · 交配できる
+Days 5–10 · butcher window	5–10日目 · 解体できる期間
+Detox injector	解毒インジェクター
+Different tool bonuses roll separately; duplicate Flashlights/Scanners still count once.	別の道具の補正は別々に判定する。懐中電灯やスキャナーが複数でも 1 つだけ数える。
+Diluted pill count is an estimate from the '1 pill = 0.5 mL mixture' rule. Guides don't say what to dilute with.	薄めた錠剤数は「1 錠 = 混合物 0.5 mL」からの見積もり。何で薄めるかはガイドにない。
+Diluted pills (toxicity)	希釈した錠剤（毒性）
+Displaying a permit raises gun-buyer odds. Lower Levels want basics, mercenaries mid-tier, Upper Levels high-tier. “Best gun” orders pay market +50%.	許可を出すと銃の買い手の確率が上がる。下層は基本、傭兵は中級、上層は上級を求める。「最高の銃」の注文は市場価格 +50% を払う。
+Do this now	いまこの手順
+Does not breed. Luxury fillets. Eats live fish ≤20% of its weight — keep separate from young tilapia.	繁殖しない。高級フィレ。自分の体重の ≤20% の生きた魚を食べる。若いティラピアとは分ける。
+Donation	寄付
+Double loot · metal detector	二重回収 · 金属探知機
+Dream / Meal / Nightmare mods	ドリーム / ミール / ナイトメアキノコのモジュール
+Dream Cap machines only. Each is performance +15, efficiency +15, +2 caps, and Meal Caps.	ドリームキノコの機械だけ。1 つごとに性能 +15、効率 +15、キノコ +2、そしてミールキノコ。
+Dream Cap machines only. Each is performance -33 and efficiency -50. A neutralizer makes Meal Caps instead.	ドリームキノコの機械だけ。1 つごとに性能 −33、効率 −50。中和モジュールがあるとミールキノコになる。
+Dream Cap → vials	ドリームキノコ → 小瓶
+Dry it in the {} overnight first. If {} is over 10% of the mix, nothing reacts.	先に {} で一晩乾かす。{} が混合物の 10% を超えると、何も反応しない。
+Dry it in the {} overnight.	{}で一晩乾かす。
+Dry it in the {} overnight. The {}, {} and {} together must be 0.1 mL or less before you can package.	{}で一晩乾かす。包装の前に {}、{}、{} を合わせて 0.1 mL 以下にする。
+Dry it in the {} overnight. This removes {} and the leftover {}.	{} で一晩乾かす。{} と残った {} が抜ける。
+Drying	乾燥
+You get five search attempts per visit. Injury risk rises with each attempt, and a Flashlight cuts that risk in half. Ingots and scrap are also used for in-game printing and cage upgrades.	ゴミ捨て場は試行 5 回から。試すたび負傷率が上がる（懐中電灯で半分）。インゴットとスクラップは銃の印刷とケージ拡張にも使う。
+Each percentage point of Performance adds 3 mL to nightly capacity. The base capacity is 300 mL. One Performance module is +16%.	1% ごとに一晩 3 mL 多く乾く。基本は 300 mL。性能モジュール 1 つは +16%。
+Each percentage point of Quality recovers 1% of the eligible volume. With a Solvent Recovery Module, only evaporated alcohol is eligible. Without that module, the whole evaporated liquid is eligible. At 0 Quality, nothing is recovered.	品質 1% ごとに、蒸発した分の 1% が戻る。0 なら回収なし。
+Each 125 AgeWell quality adds one more aging step per night. Performance and efficiency cut the 24 kJ base. The floor is 1 kJ.	熟成装置の品質 125 ごとに、一晩の熟成が 1 段増える。性能と効率が基本 24 kJ を削る。下限は 1 kJ。
+Each 125 adds one more aging step per night.	125 ごとに、一晩の熟成が 1 段増える。
+Efficiency changes energy use in 1 kJ increments. About 16.67 points of Efficiency change energy use by 1 kJ. The base is 6 kJ. Negative Efficiency raises energy use.	16.67% ごとに電力が 1 kJ 変わる。基本は 6 kJ。効率がマイナスだと電力が上がる。
+Each bean	豆 1 粒
+Each cap	キノコ 1 個
+Each {} holds {} of {} and {} of {}. Blend {} × {} and you get about {} of {}. {} is about {}, and {} is about {}.	{} 1 つは {} の {} と {} の {}。{} × {} を混ぜると {} の {} がおよそ出る。{}はおよそ {}、{}はおよそ {}。
+Each {} holds {}. Blend {} × {} and you get about {} of {}. It holds {} of {} and {} of {}.	{} 1 つは {}。{} × {} を混ぜると {} の {} がおよそ出る。{} の {} と {} の {} が入る。
+Eco module	エコモジュール
+Eel	ウナギ
+Efficiency	効率
+Efficiency changes power. 100 brings a night down to 1 kJ.	効率は電力に効く。100 なら一晩が 1 kJ まで下がる。
+Efficiency module	効率モジュール
+Elder	老体
+Electric Eel	デンキウナギ
+Electronic Parts	電子部品
+Enter an amount.	金額を入れてください。
+Enter how many ingredients you have: the result sits on top and the amounts sit under it. Estimates are wiki averages and vary per item — after blending, put the '{}' line from the {} into 'Measured' and the calculator uses that.	持っている原料の数を入れる。結果は上、分量は下。推定は wiki の平均で、品ごとにずれる。混ぜたあと、「{}」の行（{}から）を「実測」に入れると、計算機はそれを使う。
+Enter the machine numbers	機械の数値を入れる
+Estimated extract (50% of mush)	予想エキス（ペーストの 50%）
+Estimated value	予想価値
+Estimated {} (ref.)	推定{}（参考）
+Estimates use the wiki's size averages (Small 20.5 g / Normal 32.5 g / Large 75 g). Real items vary in weight with growing conditions.	推定はウィキのサイズごとの代表値（小 20.5 g / 普通 32.5 g / 大 75 g）。実際の重さは育て方で変わる。
+Evaporate	蒸発
+Expand and repair the cage	檻を広げて直す
+Expected profit	予想利益
+Expected purity (0 = max)	予想純度（0 = 最大）
+Expected purity / grade	予想純度 / グレード
+Feed	エサ
+Feed ingots, scrap, wire, filament and recycler output into crafting or material buyers. Compacted blocks and spools are the packed form of the same materials. Junkers also buy substances cheap — only sell surplus.	インゴット、スクラップ、ワイヤー、フィラメントとリサイクラーの産出は、クラフトか素材の客へ。圧縮ブロックとスプールは同じ材料をまとめたものです。物質を買うジャンカーには余りだけ売る。
+Feedback	意見
+Feedback or a donation	意見か寄付
+Ferment	発酵
+Fermentation does not start.	発酵が始まらない。
+Fiber · loom module	繊維 · 織機モジュール
+Figures from probablystolen.wiki.gg/wiki/Chemistry (main), the component pages, xpjournal.com, treyexgaming.com, prodigygamers.com and others. Game version 1.0.0.12 — may change with game patches. Value = base price × grade multiplier (contraband and retail markups excluded). Icons and hero art are Probably Stolen game assets (fan tool use; rights stay with the owners).	数字は probablystolen.wiki.gg/wiki/Chemistry（本編）、各成分ページ、xpjournal.com、treyexgaming.com、prodigygamers.com などから。ゲームバージョン 1.0.0.12。パッチで変わることがある。価値 = 基礎価格 × 等級倍率（禁制と小売の上乗せは除く）。アイコンとメイン画は Probably Stolen の素材（ファン用の道具。権利は権利者のもの）。
+Figures from the gunsmithing guide and wiki.gg Gunsmith / Gun Parts / Gun mods. Patches may change them.	数字は銃職人ガイドと wiki.gg の Gunsmith / Gun Parts / Gun mods から。パッチで変わることがある。
+Figures from the rat ranching guide and Rat Wrangler wiki (1.0.0.12). Patches may change them.	数字は鼠牧場のガイドと Rat Wrangler の wiki（1.0.0.12）から。パッチで変わることがある。
+Figures from wiki Flashlight / Scav Scanner / Plasma Cutter / Scrap Metal and scavenging guides. Patches may change them.	数字は wiki の懐中電灯 / 回収スキャナー / プラズマカッター / スクラップ金属と探索ガイドから。パッチで変わることがある。
+Filament pistol	フィラメント拳銃
+Fill it to 749 mL	749 mLまで満たす
+Fill the feed dispenser	餌のディスペンサーを満たす
+Fillerweed machines only. Each is efficiency -25. The +4 count happens once, and no seeds come back.	Fillerweed の機械だけ。1 つごとに効率 −25。個数 +4 は一度だけで、種は戻らない。
+Fillerweed production: each is efficiency -25. The +4 count happens once, and no seeds come back.	フィラーウィードの生産モジュールは 1 つごとに効率 −25。個数 +4 は一度きりで、種は戻らない。
+Fillerweed. Production module: −25 eff, +4 once, and no seeds return.	フィラーウィード。生産モジュールは効率 −25、個数 +4 は一度、種は戻らない。
+Filter	ろ過する
+Filter module	フィルターモジュール
+Filter only after the reaction is done. Pour it through the {}. {} catches {} and debris, and {} catches {} and minerals.	反応が終わってからろ過する。{}に通す。{}は{}と破片を、{}は{}と鉱物を止める。
+Fish · hover for details	魚 · ポイントで詳細
+Fit mods for orders	注文に合わせてモジュール
+Flashlight	懐中電灯
+Flip	反転
+Flux	フラックス
+Frame → Gun Part	フレーム → 銃の部品
+From dream extract	ドリームキノコのエキスから
+Furnace	溶鉱炉
+Furnace and dump tools: flashlight, scanner, cutter.	溶鉱炉とゴミ捨て場の道具：懐中電灯、スキャナー、カッター。
+Gear	装備
+Gear · hover for details	装備 · ポイントで詳細
+Getting top grade ({})	最高グレード（{}）
+Goal: keep feed, water and space stable, spare breeders, and butcher only grown meat fish.	目標：餌・水・スペースを保ち、繁殖個体を残し、育った食用魚だけ解体する。
+Goal: keep food, hygiene and space in check, spare breeders, and butcher around 400 g.	目標：餌・衛生・スペースを保ち、繁殖個体を残し、400 g 前後で解体する。
+Goal: match chip, modules and materials, assemble frames with Parts, then fit mods to beat order stats.	目標：チップ、モジュール、材料を合わせ、部品でフレームを組み立て、改造を付けて注文の数値を超える。
+Goal: turn junk and scrap into ingots, strip ruined machines by hand or in the Deconstructor, and put leftover junk and prints through the Recycler.	目標：ジャンクとスクラップをインゴットにし、壊れた機械は手作業かデコンストラクターで分解し、残ったジャンクと印刷品はリサイクラーへ。
+Grade	グレード
+Graft Tilapia	グラフトティラピア
+Grind coffee beans, extract and finish into caffeine pills. Ties into hydro coffee harvests.	コーヒー豆を挽き、抽出してカフェインの錠剤に仕上げる。水耕のコーヒー収穫とつながる。
+Growth stages · hover for details	成長段階 · ポイントで詳細
+Gun Parts	銃の部品
+Guns	銃
+Gunsmith	ガンスミス
+Check in-game crafting requirements, item condition, and Weapon Permit tiers in Probably Stolen.	Probably Stolen の銃職人ガイド。3D 印刷、組み立て、整備、許可のチェックリスト。
+Gutter Tilapia	ガターティラピア
+Gutterflow Pellet	ガターフローペレット
+Half is kept, truncated, then applied to the count. Halves round away from zero.	半分を残して切り捨て、そのあと個数にかける。0.5 は 0 から離れるほうに数える。
+Halves Dumping Ground minor/major injury chances. Base 40 cr. Dr. Jackson modules stock: 50% if you don’t own one.	ゴミ捨て場の軽傷/重傷の確率を半分にする。基本 40 cr。ジャクソン医師のモジュール在庫：持っていなければ 50%。
+Hand tool set	手工具セット
+Harvest	収穫
+Health	健康
+Heat	加熱
+Heat · extract	加熱 · 抽出
+Heat · react	加熱 · 反応
+Heat-up	昇温
+Help	ヘルプ
+Help · tips	ヘルプ · ヒント
+High purity hits toxic/lethal bands. Street grade is usually diluted into the 60s. Diluent and pill counts are estimates.	純度が高いと有毒・致死の帯に入る。ストリート等級はふつう 60 台まで薄める。希釈剤と錠剤数は見積もり。
+Highest expected profit on this machine.	この機械で予想利益が一番高いもの。
+Highest estimated total profit for these settings.	この材料で予想利益が一番高いもの。
+Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	発酵力が一番高い。酵母の追加コストは、等級と一晩の利益で元が取れることが多い。
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	120–129°C を保つ。110–119°C では 6 倍遅い。130°C から毎秒 2% 失う。{}にはモジュールが少なくとも 1 つ必要。
+Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	40–49°C、目安は 44–46°C。{}は 50°C を超えると分解する。55°C で毎秒 25%、60°C で毎秒 50%。{}より熱にずっと弱い。
+Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	50–55°C を保つ（毎秒 10%）。45–49°C は毎秒 5%。55°C を超えると止まり、{}が沸騰する。
+Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	50–78°C に保つ。{} は 78.37°C から沸騰する。{} は毎秒およそ 15% 反応する。
+Hold {} and {} at 40–49°C. You lose product from 50°C.	{} と {} は 40–49°C に保つ。50°C から産物が減る。
+Hold {} at 120–129°C. The {} needs at least 1 module.	{} は 120–129°C に保つ。{} のモジュールが 1 つ以上必要。
+Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	{} は 50–55°C に保ち、{} は混合物の 10% 以下。
+Hold {} at 50–78°C. {} boils at 78.37°C.	{} は 50–78°C に保つ。{} の沸点は 78.37°C。
+Home	ホーム
+Home-grown items can differ through genetic traits ({} +2 mL, active ingredients ×0.75, etc.).	自家栽培は遺伝特性でずれることがある（{} +2 mL、有効成分 ×0.75 など）。
+Hover over or select a step to see the instructions. Selecting the instructions leaves the checkbox as it is.	手順にポイントするか押すと方法が開く。開いた文章を押してもチェックは付かない。
+Hover, tap or focus an icon — diet, growth and notes appear in the panel below.	アイコンにポイント、タップ、フォーカスすると、食事・成長・メモが下に出る。
+Hover, tap or focus an icon — effects, materials and notes appear in the panel below.	アイコンにポイント、タップ、フォーカスすると、効果・材料・メモが下に出る。
+Hover, tap or focus an icon — growth, feed and notes appear in the panel below.	アイコンにポイント、タップ、フォーカスすると、成長・餌・メモが下に出る。
+Hover, tap or focus an icon — materials, modules and notes appear in the panel below.	アイコンにポイント、タップ、フォーカスすると、材料・モジュール・メモが下に出る。
+How to read the results	数字の出どころ
+How to use	使い方
+Hydroponics	水耕
+Compare crop yields, growing times, and profit based on your hydroponics modules and energy rate.	Probably Stolen の水耕計算機。質屋の栽培室向けに、作物モジュール、収穫量、利益を計算する。
+Hydroreed machines only. Each is efficiency -15. Filter count is this module count.	ハイドロリードの機械だけ。1 つごとに効率 −15。フィルター数はこのモジュール数。
+Hydroreed. Filter module count becomes filters, with −15 efficiency.	ハイドロリード。フィルターモジュールの数がフィルター数になり、効率 −15。
+Hydroreed: each is efficiency -15. Filter count is this module count.	ハイドロリードは 1 つごとに効率 −15。フィルターの数はこのモジュール数。
+I: 300 cr · deliver @ Security 20 · revoke <0 · Low. II: 600/50/30 · Medium. III: 900/80/60 · High.	I：300 cr · 警備 20 に届ける · 0 未満で取り消し · 低。II：600/50/30 · 中。III：900/80/60 · 高。
+Idea	案
+Ignores waste. Removes heavy metal, chemical and physical contaminants. No pellet penalty. Less meat per feed.	排水を無視する。重金属、化学・物理の汚染を除く。ペレットの罰はない。同じ餌でも肉は少ない。
+Immunity Serum	家畜用免疫血清
+Industrial Fish Feed	産業用の魚のエサ
+Infant	幼体
+Ingredients	材料
+Injury −50%	負傷 −50%
+Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	溶鉱炉モジュール（ジャンク処理）を付け、ジャンクを 6 入れる。その夜は通常の製錬を空にする。モジュールはジャンク 6 をスクラップ金属 4 にする。
+Ironcraft 10	アイアンクラフト10
+It does not finish at these numbers.	この数値では終わらない。
+We store submitted feedback on the server. Include your contact details if you'd like a reply.	このサーバーに 1 行で保存される。返信が要るならメッセージに連絡先を書く。
+It is toxic from 75% and lethal at 100%. The default is 61%.	75% から有毒、100% で致死。初期値は 61%。
+Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	アイテム ID metal_scanner。入手時に基礎プールをもう一度引く確率（初期およそ 15–20%）。電子部品 1 つで +5%、上限 100%。
+Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	アイテム ID welder。探索が成功するたびにスクラップ金属 +10%。基本 80 cr。壊れた機械もスクラップに切れる。
+Junk Processing module: 6 Junk → 4 Scrap (only if smelting is empty). Smelt: Scrap/Ore ×2 → Ingot ×1. Blast: Scrap ×3 → Ingot ×2.	ジャンク処理モジュール：ジャンク 6 → スクラップ 4（その夜の製錬が空のときだけ）。製錬：スクラップ/鉱石 ×2 → インゴット ×1。強風：スクラップ ×3 → インゴット ×2。
+Junk · smelt	ジャンク · 製錬
+Junk → scrap (module night)	ジャンク → 金属くず（モジュールの夜）
+Junk, scrap and the furnace, plus ruined machines, the Recycler and the Deconstructor from the 11 December 2026 update. The starting-kit numbers are the wiki's beta table. That page's infobox still says Coming Soon.	ジャンク、スクラップ、溶鉱炉に、2026年12月11日アップデートの壊れた機械、リサイクラー、デコンストラクターを足しました。初期キットの数字はウィキのベータ表です。その情報欄はまだ「近日公開」です。
+Junker	ジャンク
+Learn how to find scrap, run the furnace, and choose tools for scavenging in Probably Stolen.	Probably Stolen のジャンクガイド。溶鉱炉、スクラップ、ゴミ捨て場の道具（懐中電灯、スキャナー、カッター）を手順で確認する。
+Just carry it after hours (Toolbox is fine). Useless with Careful Scavenger. Extra copies do not stack.	時間外に持っていればよい（工具箱でも可）。慎重な回収者では無駄。余分は重複しない。
+Juvenile	幼獣
+Kotton machines only. Each is performance -50 and efficiency -100. One is enough to make fabric.	Kotton の機械だけ。1 つごとに性能 −50、効率 −100。布は 1 つで足りる。
+Language	言語
+Large	大
+Leave 0 to count 125 mL per bottle.	0 のままなら瓶あたり 125 mL。
+Leave 0 to use the estimate.	0 のままなら推定値。
+Liberator	リベレーターの3Dプリントピストル
+Load Industrial Fish Feed. Hungry omnivores and carnivores eat roe, fry, and small fish. If Gutterflow Pellets make up more than 25% of a regular tilapia's diet, its meat drops to Trash Grade.	工業魚飼料を入れる。空腹の雑食と肉食は卵、稚魚、小魚を食べる。ガターフローのペレットは安く、雑食専用。普通のティラピアは餌の 25% を超えると肉の等級が落ちる。
+Load filament, scrap or ingots and leave output room, then wait nights. High progress jobs span multiple nights. If it stalls, recheck chip, amounts, modules, power and space.	フィラメント、スクラップ、インゴットを入れ、排出口の空きを残して夜を待つ。進行の高い仕事は複数夜にまたがる。止まったらチップ、量、モジュール、電源、空きを見直す。
+Load materials and print overnight	材料を入れて一晩印刷する
+Load two Scrap Metal (or two Metal Ore) and sleep. Ore makes a higher-purity ingot. Use Flux only when the purity upgrade is worth it.	スクラップ金属を 2（または金属鉱石を 2）入れて寝る。鉱石のほうが純度の高いインゴットになる。フラックスは純度の上昇が元を取るときだけ。
+Locked at 160°C · 1×	160°C に固定 · 1倍
+Locked at 99°C · 1×	99°C に固定 · 1倍
+Lower-level junkers sell Scrap 3-4, Wire 2-3, Filament 2-3, and Electronics 1-2. The Day 2 visit offers a 33% wholesale discount.	下層のジャンカー：スクラップ 3–4、ワイヤー 2–3、フィラメント 2–3、電子部品 1–2。2 日目の紹介訪問は卸の 33%。
+Machine modules	設備モジュール
+Machines	機械
+Make {}	{}を作る
+Mark keepers with the Marking Pen or labeler now. Mating uses the lower Fertility of the pair.	今のうちにマーキングペンかラベラーで繁殖個体を印す。交配はペアの低い方の繁殖力を使う。
+Material loop	材料ループ
+Max purity {}%	最大純度 {}%
+Meal Cap	ミールキノコ
+Measured	実測
+Your measurement differs from the estimate by {}. Likely causes: (1) items differ in weight ({} scales with weight — use the 'Total weight' field) (2) you entered the container total (incl. {} etc.) instead of the {} '{}' line (3) {} module count differs from your setup (4) genetic traits of home-grown items. Calculation uses the measured value.	実測は推定と {} 違う。考えられる原因：(1) 重さが違う（{}は重さで変わる——「合計重量」を使う）(2) 容器の合計（{} など込み）を入れ、{} の「{}」行ではない (3) {}モジュールの数が設備と違う (4) 自家栽培の遺伝特性。計算は実測を使う。
+Measured extract differs from 50% of the mush by {}. DNA-edited caps can change the active ingredient. Units use the measured extract.	実測エキスはペーストの 50% と {} 違う。DNA を変えたキノコは有効成分が変わる。個数は実測エキスを使う。
+Measured per item	1個あたりの実測
+Measured {}	{}の実測
+Measured ÷ estimate	実測 ÷ 推定
+Meat (dispenser)	肉（ディスペンサー）
+Meat Cleaver	肉切り包丁
+Use the Meat Cleaver once on the live rat and once on the carcass. Auto Butcher can cut by weight (default at or above 400 g) or by age, and it can leave marked breeders. You get one Raw Meat per 400 g. Any remaining weight is cut into 200 g, 100 g, and 50 g portions.	肉切り包丁：生きた鼠に 1 回（殺す）、死骸に 1 回（切る）。自動解体は体重（既定 ≥400 g）か日齢で、繁殖個体は残せる。収量：400 g ごとに生肉 1、そのあと 200/100 g の切れ。
+Meat in the diet speeds Tilapia by +25%; Industrial Feed alone can slow growth by up to −25%.	餌の肉はティラピアを +25% 速くする。工業飼料だけだと成長が最大 −25% 遅くなる。
+Melee Batch (250) adds one melee print only — ignored by firearm/Parts chips, and it burns extra power/time. Thursday Retired Gunsmith sells modules.	近接バッチ (250) は近接の印刷を 1 つ足すだけ。銃と部品のチップは無視し、電力と時間を余分に使う。木曜に引退した銃職人モジュールを売る。
+Message	メッセージ
+Enter a message of up to 2,000 characters.	メッセージが長すぎます。
+Metal Ingot	インゴット
+Metal Ingots come from the furnace (Junker loop). Electronic Parts (Common) from dumps/traders; filament base value is 12 cr.	金属インゴットは溶鉱炉から（ジャンカーの循環）。電子部品（コモン）はゴミ捨て場と商人から。フィラメントの基礎価値は 12 cr。
+Metal Printer	金属プリンター
+Metal · CNC · Batch	金属 · CNC · バッチ
+Metal+CNC. Metal Ingot ×1 + Scrap ×1 → Ironcraft Frame (progress 70). Assemble with a Gun Part.	金属+CNC。金属インゴット ×1 + スクラップ ×1 → Ironcraft のフレーム（進行 70）。銃部品で組み立てる。
+Metal+CNC. Metal Ingot ×1 → Nestfire Frame (progress 60). Use a Gun Part on the frame in inventory to finish.	金属+CNC。金属インゴット ×1 → Nestfire のフレーム（進行 60）。所持品のフレームに銃部品を使って完成させる。
+Missing step	手順がない
+Mix the sizes. An empty field counts as 0.	サイズは混ぜてよい。空欄は 0。
+Module order, temperatures, and how to feed scanner measurements into the calculator.	モジュールの順、温度、スキャナーの実測を計算機に入れる方法。
+Moldy	カビ
+Mouse Trap	ネズミ捕り
+Mouse Trap + cheese: 50% nightly catch ages 3–7 (empty 1%). Fish pellets do not feed rats. Cage >55% full = overcrowding tier 1.	ネズミ捕り + チーズ：3–7 日齢で毎夜 50% 捕獲（空は 1%）。魚のペレットは鼠の餌にならない。ケージが 55% 超で過密 1 段。
+Name	名前
+Needs clean water (twice as sensitive to waste). Skin → Tilapia Skin Graft (medical); roe is medical too.	きれいな水が必要（排水への敏感さは 2 倍）。皮 → ティラピア皮膚移植（医療）。卵も医療品。
+Nestfire Compact	ネストファイア拳銃
+Nestfire/Ironcraft frames are not guns. Use a Gun Part on the frame in inventory — both are consumed and the firearm appears. Magazines will not assemble it.	Nestfire / Ironcraft のフレームはまだ銃ではない。所持品のフレームに銃部品を使うと、両方消費されて銃が出る。マガジンでは組み立てられない。
+Neural core	ニューラルコア
+Neutralize protein	タンパク質を中和
+Neutralize {}	{}を中和
+Neutralizer	中和
+Neutralizer is Dream Cap machines only. Each is performance +15, efficiency +15, +2 caps, and Meal Caps.	中和はドリームキノコの機械だけ。1 つごとに性能 +15、効率 +15、キノコ +2、そしてミールキノコ。
+Nightmare	悪夢
+Nightmare is Dream Cap machines only. Each is performance -33 and efficiency -50. A neutralizer makes Meal Caps instead.	悪夢モジュールはドリームキノコの機械だけ。1 つごとに性能 −33、効率 −50。中和モジュールがあるとミールキノコになる。
+Nights	夜
+How many nights the bottle ages after fermentation. Each aging step adds 3 credits to the base value.	発酵が終わった瓶が置いてある夜数。1 晩ごとに基本値 +3。
+No module. Filament ×2 → 1 pistol (progress 50) or ×3 → 2 (progress 60). Chip ≈250/400 cr.	モジュール不要。フィラメント ×2 → 拳銃 1（進行 50）、または ×3 → 2 丁（進行 60）。チップはおよそ 250/400 cr。
+No yeast	酵母なし
+NoMore (naloxone) injector process. Match blender/finisher modules and measured mL.	NoMore（ナロキソン）注射器の手順。ミキサーと仕上げ機のモジュール、実測 mL を合わせる。
+None: filament/scrap chips (.22 mags, sights). Metal (300): combat blades, 10mm mags. Metal+CNC (400): frames & Parts.	なし：フィラメント/スクラップのチップ（.22 マガジン、サイト）。金属 (300)：戦闘刃、10mm マガジン。金属+CNC (400)：フレームと部品。
+Normal	普通
+Normal berries	普通のベリー
+Number fields accept a decimal point (. or ,); clicking selects the old value. A red border means it can't be read as a number.	数字欄は小数点（. か ,）をそのまま打てる。クリックすると元の値が全選択される。数字として読めないと枠が赤くなる。
+Numbers for this batch	このバッチの数字
+Nutrients outside the crop range cut health: 1 per work point when short, 0.5 when over. Type that result here.	養分が範囲を外れると健康が減る。足りないときは作業 1 点につき 1、超えは 0.5。結果をここに入れる。
+Nutrients outside the crop range cut health: 1 per work point when short, 0.5 when over. Type that result into Health.	養分が範囲を外れると健康が減る。足りないときは作業 1 点につき 1、超えは 0.5。その結果を健康に入れる。
+Nutrifruit	ニュートリフルーツ
+Nutrifruit machines only. Each is performance -10, efficiency -10 and +1 fruit.	ニュートリフルーツの機械だけ。1 つごとに性能 −10、効率 −10、実 +1。
+Nutrifruit. Its module is −10 perf/eff and +1 fruit (count keeps even at low health).	ニュートリフルーツ。モジュールは性能/効率 −10、実 +1（健康が低くても個数は残る）。
+Nutrifruit: each module is performance -10, efficiency -10 and +1 fruit.	ニュートリフルーツは 1 つごとに性能 −10、効率 −10、実 +1。
+Omnivore	雑食
+On the {}, choose '{}' (not Oxymore). {} {} makes {} injectors, at 4 mL each.	{}で「{}」を選ぶ（Oxymore ではない）。{} {} で注射器 {} 本、1 本 4 mL。
+On the {}, choose '{}'. Putting in {} {} gives {} {}.	{}で「{}」を選ぶ。{} {} を入れると {} {} になる。
+On the {}, choose '{}'. {} {} fills {} {}, at 4 mL each.	{}で「{}」を選ぶ。{} {} は {} 個の{}を満たし、1 つ 4 mL。
+On the {}, choose '{}'. {} {} makes {} pills undiluted, and about {} pills diluted to {} purity.	{}で「{}」を選ぶ。{} {} は希釈なしで錠剤 {} 個、薄めるとおよそ {} 個、純度 {}。
+On the {}, choose '{}'. {} {} makes {} pills, and each pill is 5 mL.	{}で「{}」を選ぶ。{} {} で錠剤 {} 個、1 つ 5 mL。
+On the {}, hold 40–49°C. {} {} reacts at about 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}は 40–49°C を保つ。{} {} はおよそ毎秒 10% 反応し、一度に少なくとも 2 mL。0 で切る。50°C から{}は{}になり、60°C から{}は分解する。
+On the {}, hold 44–46°C. {} reacts at 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}は 44–46°C を保つ。{}は毎秒 10% 反応し、一度に少なくとも 2 mL。0 になったら切る。50°C から{}は{}になり、60°C から{}は分解する。
+Once installed they're stuck (needs a {}). Max 4 per machine, 250 credits in the shop. On the Chemist start the cartel gives 1 module a week if you meet the count and stay within 5 points under the purity target. The order below multiplies the wiki effects by the grade multiplier and the yield. If {} are scarce, install the first {} module first.	付けると外れない（{}が必要）。機械 1 台に最大 4、店で 250 クレジット。化学者の開始では、個数を満たし、純度目標の 5 点以内に収まっていれば、カルテルが週にモジュールを 1 つくれる。下の順は wiki の効果に等級倍率と収量を掛ける。{}が少ないなら、最初の{}モジュールを先に付ける。
+One average rat eats ~950 kcal by day 10 (~25 cr of Pilk) for ~174 meat value → ~149 profit.	平均の鼠は 10 日目までに約 950 kcal（Pilk およそ 25 cr）を食べ、肉の価値およそ 174 → 利益およそ 149。
+One {} module locks the target at 160°C. It will not stop at {}°C. Set the temperature with 2 modules.	{}モジュールが 1 つだと目標は 160°C に固定され、{}°C では止まらない。温度はモジュール 2 つで設定する。
+Only the chemical module fits here. How many you place sets the loss, the heat or the purity cap.	ここには化学モジュールだけ入る。置いた数が、損失・加熱・純度の上限を決める。
+Open {} bottle(s) of {}. You get about {} of {}, plus the same amount of {}.	{} 本の {} を開ける。{} の {} がおよそ出て、同じ量の {} も出る。
+Open · measure	開封 · 測定
+Optional	任意
+Other amount	別の金額
+Other food	ほかの餌
+Out of range	範囲外
+Overclock module	オーバークロックモジュール
+Pack scav tools, then dump	回収道具を持ってゴミ捨て場へ
+Package	包装
+Revenue and ingredient costs scale with the number of bottles.	同じ材料を並べて仕込むと、売値と材料費が本数倍になる。
+Harvest, water use, energy use, and profit scale with the number of machines.	同じ機械を並べて回すと、収穫・水・電力・利益がその倍数になる。
+Pawn shop calculators and guides	質屋の計算機
+Peat (dispenser only)	泥炭（ディスペンサーのみ）
+Per night	1晩あたり
+Performance	性能
+Performance and efficiency cut the 24 kJ base. The floor is 1 kJ.	性能と効率が基本 24 kJ を削る。下限は 1 kJ。
+Performance is the sum of the module percents. Every 25 points of Performance adds 1 unit of work per night.	性能はモジュールの％を足した値。+25 ごとに作業が 1 増える。
+Performance module	性能モジュール
+Performance, efficiency and quality are shared modules on every machine. Specialist counts change nights, power and harvest for that crop only.	性能・効率・品質はすべての機械に足す共通モジュール。専用モジュールの数は、その作物の夜数・電力・収穫だけを変える。
+Performance, efficiency and quality are shared modules on every machine. The specialist counts below change nights, power and harvest for that crop only.	性能・効率・品質はすべての機械に足す共通モジュール。下の専用の数は、その作物の夜数・電力・収穫だけを変える。
+Permits and buyers	許可証と買い手
+Pick a kind, then press a free cell. Press a placed module to edit its numbers or remove it.	種類を選んでから空きマスを押す。置いたモジュールを押すと、数字を直すか外せる。
+Pick a yeast and start it	酵母を選んで始める
+Picked-up bean is 44.8 mL mush and 8.0 mL caffeine before blender loss. Base 25.8 / 4.4, then production +10 / +2 mL and Potent +25%.	採取した豆はブレンダーの損失前で糊 44.8 mL、カフェイン 8.0 mL。基礎 25.8 / 4.4、そのあと生産 +10 / +2 mL、Potent +25%。
+Picked-up cap is 14.4 mL before blender loss. Base 17.2, then production +2 mL and Weak −25%.	採取した傘はブレンダーの損失前で 14.4 mL。基礎 17.2、そのあと生産 +2 mL、Weak −25%。
+Picked-up cap is 15.0 mL before blender loss. Base 18 mL, then production +2 mL and Weak −25%.	採取した傘はブレンダーの損失前で 15.0 mL。基礎 18 mL、そのあと生産 +2 mL、Weak −25%。
+Picked-up cap is 22.0 mL before blender loss. 3 caps with 0 modules is 42.9 mL.	拾ったキノコのペーストは 22.0 mL（ミキサーの損失前）。3 個、モジュール 0 なら 42.9 mL。
+Picked-up cap is 48.8 mL before blender loss. Base 63.1, then production +2 mL and Weak −25%.	採取した傘はブレンダーの損失前で 48.8 mL。基礎 63.1、そのあと生産 +2 mL、Weak −25%。
+Picking the wrong recipe in the {} gives {}.	{} でレシピを間違えると {} になる。
+Pilk (600 kcal)	Pilk（600 kcal）
+Pills if undiluted	希釈しない場合の錠数
+Power the furnace with an Energy Cell or connect it to the grid. Keep the output slot clear.	溶鉱炉を置き、エネルギーセルを入れる（または電力網）。電源がない、出口が詰まっていると一晩何も起きない。
+Place the RAS and power it	RASを置いて電源を入れる
+Place the two Shabby RAS units (each with a water tank and a 50-charge Energy Cell). Low water kills roe and fry. You also get two Ghostwater jugs.	ぼろい RAS を 2 台置く（それぞれ水槽と 50 チャージのエネルギーセル）。水が少ないと卵と稚魚が死ぬ。ゴーストウォーターの瓶も 2 つ付く。
+Plasma Cutter	プラズマカッター
+Pour it through the {} and filter the debris with {}. Each 1 mL of {} becomes 0.4 mL of debris and 0.6 mL of {}.	{}に通し、{}で破片をろ過する。{} 1 mL は破片 0.4 mL と {} 0.6 mL になる。
+Pour it through the {} and remove the {} with the {}.	{} に通し、{} を {} で取り除く。
+Power	電力
+Power and chip the printer	プリンターに電源とチップ
+Power bill	電力代
+Power price	電力単価
+Print guns, parts and mods on a 3D Printer, then sell under a weapon permit. The start kit is a printer, Liberator/Nestfire stock, mods and ammo, a Screwdriver and Class I Permit.	3D プリンターで銃、部品、改造を印刷し、武器許可で売る。開始セットはプリンター、Liberator/Nestfire の在庫、改造と弾薬、ドライバー、クラス I の許可。
+Print jobs · hover for details	印刷ジョブ · ポイントで詳細
+Print: Metal+CNC, Ingot ×1 → Parts ×3 (progress 30). Or dismantle an ordinary gun with a Screwdriver.	印刷：金属+CNC、インゴット ×1 → 部品 ×3（進行 30）。またはドライバーで普通の銃を分解する。
+Printer modules	プリンターモジュール
+Privacy	プライバシー
+Probably Stolen	Probably Stolen
+Probably Stolen · Aquafarmer	Probably Stolen · 養殖
+Probably Stolen · Brewing recipes	Probably Stolen · 醸造レシピ
+Probably Stolen · Chemistry Calculator and Guide	Probably Stolen · 化学計算と手順
+Probably Stolen · Contact	Probably Stolen · 連絡
+Probably Stolen · Gunsmith	Probably Stolen · ガンスミス
+Probably Stolen · Hydroponics	Probably Stolen · 水耕
+Probably Stolen · Junker	Probably Stolen · ジャンク
+Probably Stolen · Pawn shop calculator guide	Probably Stolen · 質屋の計算機案内
+Probably Stolen · Pawn Shop Calculators and Guides	Probably Stolen · 質屋の計算機
+Probably Stolen · Privacy	Probably Stolen · プライバシー
+Probably Stolen · Rat Wrangler	Probably Stolen · ネズミ
+Probably Stolen · Update Log	Probably Stolen · 更新記録
+Processed Cheese	プロセスチーズ
+Product icons, process notes, and amount calculator.	製品アイコン、手順メモ、分量計算。
+Production	生産
+Products · click to open	製品 · クリックで開く
+Profit	利益
+Hydroponics profit = harvest revenue + the value of recovered seeds - seed costs - electricity costs. Net Seed Value is the value of recovered seeds minus the cost of seeds planted. Water volume and the 300-credit machine price stay out of profit.	利益 = 販売の基本値 + 戻る種の期待値 − 植えた種 − 電力。水（mL）と機械の 300 cr は利益から引かない。
+Profit = sale base − 14 cr per handful − yeast − power. Yeast 10 / super 20 / reactor 0. Water, empty bottle and machine prices stay out.	利益 = 販売の基本値 − ひとつかみ 14 cr − 酵母 − 電力。酵母 10 / 超酵母 20 / 反応器 0。水、空瓶、機械の値段は引かない。
+Put only 25 mL of {} in the pot at a time. {} is not used up, so 5× the {} in the pot is {}, which is enough. A {} is only 70% {}, so pour {}.	鍋には一度に {} を 25 mL だけ。{}は消費されないので、鍋の {} の 5 倍は {} で足りる。{}は {} が 70% だけなので、{} を注ぐ。
+Put the adult male and female Tilapia plus the fertilized roe in a tank. A fed adult male of the same species fertilizes plain roe.	成体のティラピアの雄と雌、それに受精卵を水槽へ。同じ種の成体の雄に餌をやると、普通の卵を受精させる。
+Put {} ({}) in the {} and blend. {} comes out to about {}.	{}（{}）を {} に入れて混ぜる。{} はおよそ {} 出る。
+Quality	品質
+Quality keeps half, truncates it, then applies it to the count. Halves round away from zero.	品質は半分を残して切り捨て、そのあと個数にかける。0.5 は 0 から離れるほうに数える。
+Quality module	品質モジュール
+RAS tilapia: stock, breed and butcher in order.	RAS のティラピア。入れる、繁殖、解体の順。
+Raise tilapia in recirculating tanks for fillets and roe. The start kit is two RAS units, an adult pair, fertilized roe and feed.	循環水槽でティラピアを育て、フィレと卵を取る。開始セットは RAS 2 台、成体のつがい、受精卵、飼料。
+Rat Wrangler	ネズミ使い
+Rat meat = prions	鼠肉 = プリオン
+At 30 Immunity, contaminated meat has about a 70% infection chance. If it reaches the feeder, use Empty to clear the feed.	鼠肉はプリオン。免疫 30 でおよそ 70% 感染する。ディスペンサーに入ったらカロリーを空にする。
+Manage feeding, breeding, hygiene, and crowding with the Probably Stolen Rat Wrangler guide.	Probably Stolen のネズミガイド。ケージ、繁殖、衛生、解体のチェックリスト。
+Rats	ネズミ
+Record donation	寄付を記録する
+Recorded. This did not charge a card.	記録した。カードからは引き落とさない。
+Recovered	回収
+Refinement module	精製モジュール
+Refurbish · assemble	整備 · 組み立て
+Related items	関連アイテム
+Remove	外す
+Remove {}	{}を除く
+Replace breeders before Elder. Immunity Serum: +75% Immunity for 4 nights (+25% Hunger Rate). Steroid alone can drop Immunity into the danger zone.	老体になる前に繁殖個体を替える。免疫血清：4 晩、免疫 +75%（空腹率 +25%）。ステロイドだけだと免疫が危険域に落ちることがある。
+Reset checks	チェックをリセット
+Result	結果
+Rotate	回転
+Run the breeding loop	繁殖ループを回す
+Sale	売値
+Salvage and refurbish	回収して整備する
+Save {}: add {} 25 mL at a time (it is not used up)	{} を節約：{} は 25 mL ずつ入れる（消費されない）。
+Saved. Thanks for the note.	保存しました。メモありがとう。
+Scales from 80 g per bean	豆1粒あたり 80 g から
+Scan it. If {} is still left, add the same amount of clean {} and run the reaction again.	スキャンする。{} が残っていたら、同じ量のきれいな {} を入れてもう一度反応させる。
+Scav Scanner	回収スキャナー
+Score	スコア
+Score: handfuls (small +2, normal +1, under/over 0, moldy −1, 2+ handfuls +1) + yeast +1 + water (pure/high +1 … gutter −3). 6+=Master, 5=Reserve, 3–4=Production.	スコア：ひとつかみ（小 +2、普通 +1、未熟/過熟 0、カビ −1、2つかみ以上 +1）+ 酵母 +1 + 水（純水/高品質 +1 … ガター −3）。6以上がマスター、5がリザーブ、3–4がプロダクション。
+Scrap +10%	金属くず +10%
+Scrap Metal	金属くず
+Scrap → ingot (smelt night)	金属くず → インゴット（製錬の夜）
+Screwdriver	ドライバー
+Screwdriver on an unwanted ordinary gun → Gun Parts. Parts on a keeper try one condition step (Poor→Fair→Good→Excellent). Repeats raise the success chance.	要らない普通の銃にドライバー → 銃部品。残す銃に部品を使うと状態を 1 段試す（ぼろい→普通→良好→優秀）。繰り返すと成功率が上がる。
+Secure a scrap supply	金属くずの供給を確保する
+Security reputation	警備の評判
+Net Seed Value	種
+Sell to material buyers	材料の買い手に売る
+Selling purity	販売純度
+Selling purity {}: {} is toxic from 75% of a 0.5 mL pill, and lethal at 100%. Dilute into the 60s (street grade).	販売純度 {}：{}は 0.5 mL の錠剤の 75% から有毒、100% で致死。60 台まで薄める（ストリート等級）。
+Send feedback	意見を送る
+Sending	送信中
+The Wire Cutter and Screwdriver each have a 10% chance to add their bonus item. Those rolls are separate from the Plasma Cutter. A Handy start gives a Shabby cutter.	ドライバー（+ネジ）とワイヤーカッター（+ワイヤー）の道具判定とは別。手際のよい開始ではぼろいカッターが付く。
+Set up the Furnace and power	溶鉱炉を設置して電源を入れる
+Settings	設定
+Setup	準備
+Sex check and mark breeders	性別を見て繁殖個体を印す
+Shared modules	共通モジュール
+Six adults in a 30-cell cage already hit crowding tier 1 (>55%). At 70%/90% they can kill lighter cage-mates. Clear feces/corpses before 25% with a Cleaner Robot.	30 マスのケージに成体 6 匹で、すでに過密 1 段（>55%）。70% / 90% では軽い同居を殺すことがある。糞と死骸は 25% になる前に清掃ロボットで除く。
+Slots: Stock, Rail, Magazine, Underbarrel, Barrel, Special×3. Matching caliber alone does not prove a mag fits. Order stats must be strictly above the number — equal fails.	スロット：ストック、レール、マガジン、アンダーバレル、バレル、特殊×3。口径が同じだけではマガジンが合う証明にならない。注文の数値は厳密に上でなければならない。同じなら失敗。
+Small	小
+Small berries	小さなベリー
+Small/normal · no seeds	小/普通 · 種は戻らない
+Schedule junk processing and smelting on separate nights. If both are queued for the same night, smelting takes priority.	製錬とジャンク処理は同じ夜には動かない。製錬が優先。
+If junk processing and smelting are queued for the same night, smelting takes priority. Use Flux when the higher purity is worth its cost. Keep the furnace powered and the output slot clear.	同じ夜は製錬がジャンク処理より優先。フラックスは純度が元を取るときだけ。電源と排出口は空けておく。
+Solvent recovery module	溶媒回収モジュール
+With a Solvent Recovery Module, only evaporated alcohol is eligible. Add this module's +50 Quality and -25 Efficiency in the fields above.	溶媒回収：戻るのはアルコールだけ。このモジュールの品質 +50、効率 −25 を上の欄に足す。
+Sources	出典
+Specialist modules and power	専用モジュールと電力
+With the default settings, Standard Yeast takes two nights to ferment. Age the bottle on a shelf or in an AgeWell.	標準の酵母。ベリー、水、瓶詰めのあと一晩発酵。棚か熟成装置で熟成する。
+Starting rent is higher and cash is 150. Figures from the Aquafarmer wiki and aquaculture guides.	初期の家賃は高く、現金は 150。数字は水産家の wiki と養殖ガイドから。
+Starts 10×3 at 100 durability. Drop a metal ingot to add a row (up to 10×8, +20 max durability). Scrap repairs 50% of max. Below 20 durability, escapes begin.	開始は 10×3、耐久 100。金属インゴットを置くと 1 列増える（最大 10×8、最大耐久 +20）。スクラップは最大耐久の 50% を直す。耐久 20 未満で脱走が始まる。
+Step-by-step guide	手順ガイド
+Still +75 g/night. Average genes ≈305 g on day 4. Mature from day 3.	まだ毎夜 +75 g。平均遺伝子なら 4 日目におよそ 305 g。3 日目から成熟。
+Stock the pair and roe	つがいと卵を入れる
+Strain	こす
+Sturgeon	チョウザメ
+Sum of the module percents. Every 25 points of Performance adds 1 unit of work per night.	モジュールの％を足した値。+25 ごとに作業 +1。
+Synthetic yeast always locks to Gloomberry Wine. The wiki lists no price — set the synthetic cost yourself.	合成酵母はいつもグルームベリーワインに固定される。ウィキに価格がないので単価は自分で入れる。
+Synthetic yeast price	合成酵母の価格
+Synthetic → Gloomberry	合成酵母 → グルームベリーワイン
+Take it out after those nights	その夜が過ぎたら取り出す
+Take the Day-2 Junker intro visit (wholesale discount) and the Day-5 scavenger scrap trade. Lower-Level Junkers sell 3–4 Scrap Metal plus wire, filament and electronics.	2 日目のジャンカー紹介訪問（卸の割引）と 5 日目の廃品スクラップ取引を受ける。下層のジャンカーはスクラップ金属 3–4 に、ワイヤー、フィラメント、電子部品を売る。
+Takes .22 / high-cap / extended mags. Permit I (Low) makes sales legal. Start kit includes Poor and New copies.	.22 / 大容量 / 延長マガジンを使う。許可 I（低）で販売が合法になる。開始セットにはぼろいものと新品が 1 つずつ入る。
+Takes 10mm / high-cap / extended mags (shared with Sentinel Mk. III). Needs the Metal Printer module first.	10mm / 大容量 / 延長マガジンを使う（Sentinel Mk. III と共通）。先に金属プリンターのモジュールが必要。
+Temperatures at a glance	温度一覧
+That cell already has a module.	そのマスにはもうモジュールがある。
+The '{}' line on the {} — not the container total	「{}」は {} のその行。容器の合計ではない。
+The '{}' line on the {} — not the container total. Used when entered	「{}」は {} のその行。容器の合計ではない。入れるとその値で計算する。
+//! Step-by-step guides for Junker, Aquafarmer, Rat Wrangler and Gunsmith loops.
+//! Numbers come from community/wiki write-ups of the 1.0 Station build (2026-12).
+//! The 11 Dec 2026 update adds the Junker start, ruined machines, Recycler and Deconstructor.
+//! Furnace and dump figures stay on the 1.0.0.12 notes. Kit numbers are the wiki's beta table.
+
+use super::{HelpCard, tip_page};
+use crate::{use_tx, SpriteBench, StationPic, TxText};
+use leptos::prelude::*;
+
+struct FeedIcon {
+    src: &'static str,
+    label: TxText,
+}
+
+struct FishCard {
+    icon: &'static str,
+    name: TxText,
+    diet: TxText,
+    feeds: &'static [FeedIcon],
+    adult: TxText,
+    notes: TxText,
+}
+
+const FEED_MEAT: FeedIcon = FeedIcon {
+    src: 	溶鉱炉とゴミ捨て場の数値は 1.0.0.12 の記録です。リサイクラー、デコンストラクター、Scrapping I–III、まとめる道具は 2026年12月11日アップデートのウィキを 12月13日に照合しました。そのページのいくつかはまだ Open Beta で、開始専門職の情報欄は Coming Soon です。ここの初期キットはそのベータ 101-Rev2 の表です。評判ボーナスと溶鉱炉はその表にありません。
+The bay is the same 4×4 as the blender. Each module has its own shape. The numbers add up, and a solvent-recovery piece returns alcohol only.	枠はミキサーと同じ 4×4。モジュールごとに形が違う。数字は合計され、溶媒回収のピースはアルコールだけ戻す。
+The blended mixture also holds {} and other things besides {}. Enter only the '{}' line.	混ぜたあとには {} も入っていて、{} だけではない。「{}」の行だけ入れる。
+The calculators stay free. The amount is kept as a note and is not charged to a card.	計算機は無料のまま。金額はメモとして残り、カードからは引き落とさない。
+The crop you selected.	選んだ作物。
+The full note is under this heading. To correct a figure, send the in-game line from Contact.	全文はこの見出しの下にある。数字を直すときは、連絡からゲーム内の行を送ってください。
+The icons above are gear and creature details. The Help card opens this tip page.	上のアイコンは装備と生物の詳細。ヘルプカードはこのヒントを開く。
+The machine sits on the left, materials on the right. Hover over or select a step to see the instructions.	機械は左、材料は右。手順にポイントするか押すとやり方が出る。
+Enter the price you paid for Synthetic Yeast. The default is 0 credits.	合成酵母のページに価格がないので、ここは 0。値段が分かるなら変えて。
+The tips below cover score, aging, power and profit. Click a yeast icon to go back to the comparison.	下のヒントは点数、熟成、力、利益。酵母のアイコンを押すと比較に戻る。
+The tips below cover shared modules, crop modules and profit. Click a crop icon to go back to the comparison.	下のヒントは共通モジュール、作物モジュール、利益。作物のアイコンを押すと比較に戻る。
+The yeast you selected.	選んだ酵母。
+This changes power. 100 brings a night down to 1 kJ.	これは電力を変える。100 なら一晩が 1 kJ まで下がる。
+This is the first part of making {} from {}. Sizes can be mixed. Do the five checks below, in order.	{}を{}から作る最初の部分。サイズは混ぜてよい。下の 5 つの確認を順にやる。
+This is the tooltip weights added together. If you enter it, the estimate uses weight instead of size, at 0.84 mL per gram.	これはツールチップの重量を足したもの。入れると、推定は体積ではなく重量で、1 g あたり 0.84 mL。
+This is what each crop gives you	作物ごとの収穫
+Tilapia	ティラピア
+Tilapia: roe (0) → fry (1) → juvenile 50 g (3) → adolescent 200 g (5) → adult 450 g (8) → elder 600 g (13). From day 27 each night has a 50% old-age death roll.	ティラピア：卵 (0) → 稚魚 (1) → 幼体 50 g (3) → 若魚 200 g (5) → 成体 450 g (8) → 老体 600 g (13)。27 日目から毎夜 50% で老衰死の判定。
+Tips	ヒント
+Tips · measured values	ヒント · 実測値
+Toolbox	工具箱
+Tools are not consumed on normal scav (except Hoarder debris piles). Pack them in a Toolbox (4×3) to free bag space.	普通の探索では道具は減らない（ため込み屋の破片の山を除く）。工具箱（4×3）に入れて荷物を空ける。
+Top up with traps	罠で足りない分を足す
+Total weight	合計重量
+Traps · calories	罠 · カロリー
+USD	USD
+Under 180 g takes 2 cage cells. Fast growth, still cannot mate.	180 g 未満はケージ 2 マス。成長は速いが、まだ交配できない。
+See the guide below each calculator for its formula and a worked example.	各ページの下に、その結果の出し方を書いた説明がある。
+Under or over	未熟または過熟
+Units produced	生産数
+Update Log	更新記録
+Use Language (top right) to change the display language.	右上の言語メニューで表示言語を変える。
+Use Parts on an owned gun to try one condition step (Poor→…→Excellent). Success or fail still spends Parts; repeats raise the chance.	所持している銃に部品を使い、状態を 1 段上げる（ぼろい→…→優秀）。成功でも失敗でも部品は減る。繰り返すと成功率が上がる。
+Usual numbers	いつもの数字
+Watch the life stages	成長段階を見る
+Water	水
+Weapon Permit	武器許可証
+Weapon permits	武器許可証
+Weight and measured	重量と実測
+Weight and measured mush	重量と実測のペースト
+Read how this Probably Stolen fan site handles browser settings, contact submissions, and advertising cookies.	このファンサイトが残すもの：ブラウザの言語、サーバーの連絡一行、Google の広告クッキー。
+What you have	持っているもの
+When measured {} differs from the estimate	実測の{}が推定と違うとき
+See calculator and guide updates, including the game version used to verify each set of figures.	Probably Stolen の計算機と説明をいつ確認し、何を直したか。
+When to type a measured value	実測を入れるとき
+When {} is almost gone, fine-tune with {} diluted to about 10% in water.	{} がほとんど消えたら、{} を水で約 10% に薄めて微調整する。
+Why the score changes	スコアが変わる理由
+Wild ferment · power 1	野生発酵 · 電力 1
+Wire	ワイヤー
+Wire Cutter	ワイヤーカッター
+Wire · screws · crowbar	ワイヤー · ネジ · バール
+With fresh filters, strain with {} first, then with {}, then with {} once more.	新しいフィルターで、先に {}、次に {}、もう一度 {} でこす。
+Without a dispenser, drop loose food every night. Newborns start hungry — one missed night risks starvation.	ディスペンサーがなければ毎晩ばら餌を置く。新生は最初から空腹。1 晩欠かすと飢える。
+If you started with a different specialization, bait a Mouse Trap, then buy Ranching in Wild's Network (750 on Mark Up) for a weekly Rat Rancher.	この開始がなければ、まずネズミ捕りに餌を付け、ワイルドのネットワークで牧畜（値上げ後 750）を買う。毎週ネズミ牧場主が来る。
+If you started with a different specialization, unlock Aquaculture in Wild's Network after completing Water Trading and reaching 400 favor. A retired aquafarmer visits about once a week.	この開始がなければ、ワイルドのネットワークで水産（好意 400、水取引が必要）を買って一式を得る。引退した水産家が毎週来る。
+If you started with a different specialization, buy Retired Gunsmith in Wild's Network for 650 credits. Thursdays bring chips, filament, mods, and modules. More permits unlock rarer chips.	この開始がなければ、ワイルドのネットワークで引退した銃職人を 650 cr で買う。木曜にチップ、フィラメント、改造、モジュールが来る（許可が多いほどチップは珍しい）。
+Work	作業
+Work/night	作業/夜
+Write a message first.	先にメッセージを書いてください。
+Write how many you have	持っている数を入力
+Report an incorrect result, flag a missing step, or leave a donation note.	数が違う、手順が足りない、寄付のメモを残す、どれもここに書く。
+Wrong number	数が違う
+Yeast	酵母
+Yeast cost 0 while using the reactor. Same power as normal yeast, but it occupies the machine.	反応器を使っている間、酵母のコストは 0。力は普通の酵母と同じだが、機械を占有する。
+Yeast cost 0. Hardest to start and usually low score — berry and water grades matter more.	酵母のコストは 0。始めるのが一番難しく、点数も低いことが多い。ベリーと水の等級のほうが大事。
+Yeast icons compare profit. Help opens the score, aging and power tips.	酵母アイコンは利益の比較。ヘルプにスコア、熟成、電力がある。
+Yeast icons with details, plus grade and profit calc.	詳細つきの酵母アイコンと、等級・利益の計算。
+Yeast · click to view	酵母 · クリックで表示
+Yield {}%	収率 {}%
+cr	cr
+cr/kJ	cr/kJ
+does not finish	終わらない
+does not start	発酵しない
+injectors	本
+kcal/credit: Pilk & Icecream 37.5 → Peat 32 → Nutrifruit 20. Peat is canned — dispenser only.	kcal/クレジット：Pilk とアイスクリーム 37.5 → ピート 32 → ニュートリフルーツ 20。ピートは缶詰で、ディスペンサー専用。
+locked {}°C	固定 {}°C
+max 160°C	最大 160°C
+never	終わらない
+none	なし
+pills	錠
+pills (diluted, estimate)	錠（希釈後、推定）
+{}	{}
+{} #{}	{}の{}番目
+{} (before heating)	{}（加熱前）
+{} (in portions)	{}（分割）
+{} (removes {})	{}（{}を除く）
+{} a night · {}	一晩 {} · {}
+{} a night · {} nights · {}	一晩 {} · {} 夜 · {}
+{} bottles	{}の本数
+{} breaks from 55°C, {} from 60°C, {} from 70°C, and {} from 100°C.	{} は 55°C、{} は 60°C、{} は 70°C、{} は 100°C から傷む。
+{} c  (base {} × {})	{} c（基本 {} × {}）
+{} can mix small, normal and large in one pot. Estimated {} adds the size averages.	{} は小・普通・大を同じ鍋に混ぜられる。推定の {} はサイズごとの代表値を足したもの。
+{} count	{}の数
+{} efficiency	{}の効率
+{} for extraction	抽出用の{}
+{} is lethal from 0.25 mL in a 4 mL {} (6.25% purity).	{}は 4 mL の{}に 0.25 mL から致死（純度 6.25%）。
+{} loss {}% · max purity {}% · applied {}% → {} ×{} · {} ×{} {} · {} {} mL/night	{}の損失 {}% · 純度上限 {}% · 適用 {}% → {} ×{} · {} ×{} {} · {} 一晩 {} mL
+{} mL a night · {} kJ	一晩 {} mL · {} kJ
+{} modules	{}モジュール
+{} or {}	{}か{}
+{} order (recommended)	{}を入れる順（推奨）
+{} performance	{}の性能
+{} performance is too low to dry this liquid.	{}の性能が低すぎて、この液体は乾かない。
+{} produced	生成した{}
+{} quality	{}の品質
+{} scales with weight, so entering the summed tooltip weight in 'Total weight' is more accurate.	{}は重さで変わるので、ツールチップの重量を足して「合計重量」に入れるほうが正確。
+{} yield	{}の収率
+{} {} (1/4 of the {}) is full speed. Less is slower, and more is not faster. It is not used up.	{} {}（{}の 1/4）で全速。少ないと遅く、多くても速くならない。消費されない。
+{} · alcohol only	{} · アルコールだけ
+{} · cannot dry	{} · 乾かない
+{}, {} and {} can't be removed once overdosed ({} and {} cancel each other). Add little by little and scan.	{}、{}、{}は入れすぎると除けない（{}と{}は打ち消し合う）。少しずつ加えてスキャンする。
+{}s · ×{}	{}秒 · ×{}
+~{}	~{}
+© Questing Goose Studio. The name Probably Stolen, its sprites and its pictures stay with their owners. This page only shows those assets as a fan tool.	© Questing Goose Studio。Probably Stolen の名前、スプライト、絵は権利者のもの。このページはそれらをファン用の道具として見せているだけ。
+−17 g/night and Fertility −15%. From day 14×Longevity: 75% chance of old-age death each night.	毎夜 −17 g、繁殖力 −15%。14 日×寿命から、毎夜 75% で老衰死。
+lang.en	English
+lang.ko	한국어 (한글 패치)
+lang.zh	中文
+lang.fr	Français
+lang.de	Deutsch
+lang.ru	Русский
+lang.es	Español
+lang.pl	Polski
+lang.ja	日本語
+lang.pt	Português → No Access
+Previous topic	前の話題
+Next topic	次の話題
+Pause	停止
+Play	再生
+Topics	話題
+handful	握り
+pcs	個
+night	夜
+bottle	本
+Filters	フィルター
+Grind	すり潰す
+{count} × {size}	{count} × {size}
+{} small, {} normal	小 {}、普通 {}
+huge {}	特大 {}
+large {}	大 {}
+normal {}	普通 {}
+small {}	小 {}
+{} × {} machines = {}	{} × {}台 = {}
+{} (first {})	{}（初回 {}）
+Note for this screen	この画面の説明
+Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	化学・醸造・水耕の計算と、廃品・養殖・ネズミ・銃器の手順を分けて置いてあります。

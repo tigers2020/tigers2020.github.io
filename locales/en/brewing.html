@@ -1,0 +1,39 @@
+<h2>What the highlighted row means</h2>
+<p>Each row shows how a yeast option performs with your current ingredients, bottle count, and aging settings. The highlighted row has the highest total profit. The best option per night can differ. The worked bottle below is the batch where they differ on purpose. Profit is revenue minus berries, minus yeast, minus AgeWell electricity. It does not add a shop markup.</p>
+<p>You need at least one bottle to start. Synthetic Yeast can make GloomBerry Wine without berries. Its price is fixed, and aging does not increase it. Extra nights on the rack do not raise it.</p>
+
+<h2>How scoring and grades work</h2>
+<p>Score starts at twice the small berries, plus the normal berries, minus the moldy berries. Two or more handfuls add one. Any yeast except “none” adds one. Water then moves the score. Pure or high is +1. Base is 0. Ghost is −1. Rust is −2. Gutterflow is −3. Underripe and overripe berries count toward the two-handful bonus and the ingredient cost. They contribute 0 points on their own.</p>
+<p>The grade follows the score. Apply the grade multiplier to the 100-credit base price plus 3 credits per aging step. Zero or less is Undrinkable. The bottle revenue is zero, and you still pay for the berries. A score of 1 earns the Bucket grade at 85%. Two is Homebrew at 100%. Three or four is Production at 125%. Five is Reserve at 150%. Six or more is Master Vintage at 175%.</p>
+<table>
+<thead><tr><th>Score</th><th>Grade</th><th>Price factor</th></tr></thead>
+<tbody>
+<tr><td>0 or less</td><td>Undrinkable</td><td>no revenue</td></tr>
+<tr><td>1</td><td>Bucket</td><td>85%</td></tr>
+<tr><td>2</td><td>Homebrew</td><td>100%</td></tr>
+<tr><td>3–4</td><td>Production</td><td>125%</td></tr>
+<tr><td>5</td><td>Reserve</td><td>150%</td></tr>
+<tr><td>6 or more</td><td>Master Vintage</td><td>175%</td></tr>
+</tbody>
+</table>
+
+<h2>One bottle, checked by hand</h2>
+<p>Take one bottle, two handfuls of normal berries, pure water, and no aging. Handfuls are 2, so the score starts at 2. Add 1 for the handfuls. Add 1 if a yeast is used. Add 1 for pure water.</p>
+<ul>
+<li>Normal yeast: score 5, Reserve, two nights. Revenue 150. Berries 28. Yeast 10. Profit 112, which is 56 a night.</li>
+<li>No yeast: score 4, Production, four nights. Revenue 125. Berries 28. Yeast 0. Profit 97, which is 24.25 a night.</li>
+<li>Yeast Bioreactor: same score and same two nights as normal yeast, yeast cost 0. Profit 122, which is 61 a night.</li>
+<li>Super Yeast: same score, one night, yeast cost 20. Profit 102, which is 102 a night.</li>
+</ul>
+<p>The bioreactor gives the highest total profit in this example, 122. Super Yeast earns less per bottle in this example, but it finishes sooner and earns more per night. If you want the most credits from this bottle, follow the highlight. If you want the workbench free sooner, compare profit per night. The page shows both figures.</p>
+<p>Swap the two handfuls of normal berries for two handfuls of small berries, still with normal yeast and pure water. The small berries give you 4 points. The two-handful bonus, yeast, and Pure Water add 1 point each, for a total of 7 and a Master Vintage grade. Revenue 175. Berries 28. Yeast 10. Profit 137. Yeast choice affects fermentation time and cost.</p>
+<p>Berries cost 14 credits per handful. Multiply the cost per bottle by the number of bottles. Yeast prices used here are 0 for none and for the bioreactor, 10 for normal, and 20 for Super Yeast. Synthetic Yeast has no listed wiki price, so the page starts it at 0. Enter the price you paid. A GloomBerry Wine bottle with no berries and a typed yeast price of 0 is revenue 44 over two nights, profit 44, 22 a night. Aging steps stay at 0 even if you ask for five nights on a rack.</p>
+
+<h2>When aging loses money</h2>
+<p>Shelf aging raises the sale price at no electricity cost. Two shelf nights on the Reserve bottle above raise the price from 150 to 159 (six credits of aging, then the 150% factor). Profit goes from 112 to 121.</p>
+<p>An AgeWell is different. One night in one rack, with Quality at 0, also produces two steps, so the bottle is again 159. Energy use is 24 kJ. At the default 1.5 credits per kJ that night costs 36. Profit falls to 85. You paid 36 to gain 9 credits of sale price. Raising Efficiency to 100 cuts that AgeWell to 12 kJ, so the electricity cost is 18 and profit is 103. That is still under the 112 you had with no aging at all. Quality of 125 on that same one-night rack adds a third step and a price of 163.50. That is still not enough to cover a 36-credit electricity cost.</p>
+<p>With an AgeWell, aging is profitable when the added sale value exceeds the electricity cost. Nights in the per-night figure are ferment nights plus aging nights, except GloomBerry Wine. GloomBerry Wine never adds the aging nights, because it does not age.</p>
+
+<h2>How water quality affects your score</h2>
+<p>The same two handfuls of normal berries with normal yeast fall from score 5 on pure water to score 3 on ghost water. Profit on the unaged bottle falls from 112 to 87. A batch made with four handfuls of moldy berries and Gutterflow can be Undrinkable, leaving you with the ingredient cost and no sale revenue. With no yeast, revenue is 0, and the berry bill is still 56, so the batch is −56.</p>
+<p>Figures for this score were checked against game version 1.0.0.12 with the brewing calculator's own tests. This note was added on 4 December 2026. If a game update changes a yeast price or a water point, send the in-game text from <a href="/contact">Contact</a>. For other profit estimates, see <a href="/chem">Chemistry</a> and <a href="/hydroponics">Hydroponics</a>.</p>

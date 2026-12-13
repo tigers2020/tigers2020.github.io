@@ -1,0 +1,39 @@
+<h2>Was die markierte Zeile zeigt</h2>
+<p>Der Rechner spielt jede Hefevariante mit deinen Angaben zu Beeren, Wasser, Flaschen und Reifung durch. Markiert ist die Variante mit dem höchsten Gesamtgewinn. Beim Gewinn pro Nacht kann eine andere vorn liegen. Das Beispiel unten zeigt genau diesen Fall. Für den Gewinn zieht der Rechner die Kosten für Beeren, Hefe und ReifGut-Strom vom Erlös ab. Einen Ladenaufschlag rechnet er nicht ein.</p>
+<p>Ohne Flaschen startet die Gärung nicht. Ohne Beeren klappt es nur mit Synthetischer Hefe: Daraus entsteht Glühbeerenwein zu einem festen Preis. Bei ihm zählt keine Beerenwertung. Er reift nicht und wird auch durch zusätzliche Nächte im Gestell nicht mehr wert.</p>
+
+<h2>Erst die Wertung, dann die Güte</h2>
+<p>Zähl kleine Beeren doppelt und normale Beeren einfach. Zieh für jede schimmelige Beere einen Punkt ab. Ab zwei Handvoll kommt ein Punkt dazu. Wenn du Hefe verwendest, gibt es einen weiteren Punkt. Dann zählt das Wasser: Premiumwasser und Qualitätswasser geben +1, Basiswasser 0, Geisterwasser −1, Dreckwasser −2 und Kloakenbrühe −3. Unreife oder überreife Beeren bringen selbst keine Punkte. Sie zählen aber bei den Handvoll für den Bonus und bei den Kosten mit.</p>
+<p>Die Wertung bestimmt die Güte und damit den Preisfaktor. Der Grundpreis liegt bei 100 Credits plus 3 Credits pro Reifeschritt. Darauf wendest du den Faktor aus der Tabelle an. Untrinkbare Flaschen bringen nichts ein. Die Beeren zahlst du trotzdem.</p>
+<table>
+<thead><tr><th>Wertung</th><th>Güte</th><th>Preisfaktor</th></tr></thead>
+<tbody>
+<tr><td>0 oder weniger</td><td>Untrinkbar</td><td>kein Erlös</td></tr>
+<tr><td>1</td><td>Eimer</td><td>85%</td></tr>
+<tr><td>2</td><td>Selbstgemacht</td><td>100%</td></tr>
+<tr><td>3–4</td><td>Produktionswein</td><td>125%</td></tr>
+<tr><td>5</td><td>Reserve</td><td>150%</td></tr>
+<tr><td>6 oder mehr</td><td>Meisterjahrgang</td><td>175%</td></tr>
+</tbody>
+</table>
+
+<h2>Eine Flasche zum Nachrechnen</h2>
+<p>Nimm eine Flasche, zwei normale Beeren und Premiumwasser. Lass die Flasche nicht reifen. Die 2 Handvoll normaler Beeren bringen 2 Punkte und dazu 1 Punkt für die Menge. Rechne 1 Punkt dazu, wenn du Hefe verwendest, und 1 Punkt für das Premiumwasser.</p>
+<ul>
+<li>Hefe: Wertung 5, Reserve, zwei Nächte. Erlös: 150. Beeren: 28. Hefe: 10. Gewinn: 112, also 56 pro Nacht.</li>
+<li>Keine Hefe: Wertung 4, Produktionswein, vier Nächte. Erlös: 125. Beeren: 28. Hefe: 0. Gewinn: 97, also 24.25 pro Nacht.</li>
+<li>Hefe aus dem Hefe-Bioreaktor: gleiche Wertung und ebenfalls zwei Nächte wie mit Hefe, aber Hefekosten von 0. Gewinn: 122, also 61 pro Nacht.</li>
+<li>Superhefe: gleiche Wertung, aber nur eine Nacht. Hefekosten: 20. Gewinn: 102, also 102 pro Nacht.</li>
+</ul>
+<p>Der Hefe-Bioreaktor ist mit 122 Credits Gesamtgewinn markiert. Mit Superhefe bringt die Flasche weniger Gewinn (102), ist aber nach einer statt zwei Nächten fertig. Deshalb liegt Superhefe beim Gewinn pro Nacht vorn. Für den höchsten Gewinn pro Flasche folgst du der Markierung. Wenn du den Brauplatz möglichst schnell wieder frei haben willst, teil den Gewinn durch die Zahl der Nächte und vergleich die Varianten. Der Rechner zeigt dir auch beide Gewinnzahlen an.</p>
+<p>Tausch die zwei normalen Beeren gegen zwei kleine. Bleib bei Hefe und Premiumwasser. Die Beeren bringen jetzt 4 Punkte. Dazu kommen je 1 Punkt für die Menge, die Hefe und das Wasser. Das ergibt 7 Punkte und damit Meisterjahrgang. Erlös: 175. Beeren: 28. Hefe: 10. Gewinn: 137. In diesem Vergleich entscheidet die Beerengröße über die Güte. Von der Hefe hängen Gärdauer und Hefekosten ab.</p>
+<p>Rechne mit 14 Credits pro Handvoll und Flasche. Für die Hefe setzt der Rechner folgende Kosten an: 0 ohne Hefe oder mit Hefe aus dem Hefe-Bioreaktor, 10 für Hefe und 20 für Superhefe. Für Synthetische Hefe steht im Wiki kein Preis, deshalb ist 0 voreingestellt. Wenn du dafür bezahlt hast, trag deinen Preis ein. Eine Flasche Glühbeerenwein ohne Beeren und mit eingetragenen Hefekosten von 0 bringt nach zwei Nächten 44 Credits Erlös und 44 Credits Gewinn, also 22 pro Nacht. Die Reifeschritte bleiben bei 0, selbst wenn du fünf Nächte im Gestell einstellst.</p>
+
+<h2>Wann sich Reifung nicht lohnt</h2>
+<p>Im Regal kommt pro Nacht ein Reifeschritt dazu, ganz ohne Strom. Lässt du die Reserve-Flasche aus dem Beispiel zwei Nächte im Regal reifen, steigt der Preis von 150 auf 159. Auf den Grundpreis kommen sechs Credits für die Reifung, danach greift der Preisfaktor von 150%. Der Gewinn steigt von 112 auf 121. Das Regal lohnt sich hier.</p>
+<p>Im ReifGut bekommst du mit einem Gestell bei Qualität 0 ebenfalls zwei Reifeschritte, aber schon in einer Nacht. Der Preis liegt wieder bei 159. Das ReifGut verbraucht 24 kJ. Beim Standardtarif von 1.5 Credits pro kJ kostet dich die Nacht 36 Credits. Der Gewinn sinkt auf 85. Du zahlst also 36 Credits Strom für 9 Credits mehr Erlös. Mit Effizienz 100 sinkt der Verbrauch auf 12 kJ. Dann zahlst du 18 Credits Strom und machst 103 Credits Gewinn. Das ist immer noch weniger als die 112 ohne Reifung. Mit Qualität 125 liefert dasselbe Gestell in einer Nacht einen dritten Reifeschritt. Der Preis steigt auf 163.50. Auch dieser Aufpreis deckt die Stromkosten von 36 Credits nicht.</p>
+<p>Im Regal reift der Wein kostenlos, im ReifGut zahlst du für den Strom. Der höhere Verkaufspreis bringt dir erst dann mehr Gewinn, wenn der Aufpreis die Stromkosten übersteigt. Beim Gewinn pro Nacht zählen Gärung und Reifung zusammen. Bei Glühbeerenwein zählen nur die Gärnächte, weil er nicht reift.</p>
+
+<h2>Wie schlechtes Wasser die Wertung drückt</h2>
+<p>Nimm dieselben zwei normalen Beeren und dieselbe Hefe. Mit Premiumwasser kommst du auf Wertung 5, mit Geisterwasser nur auf 3. Ohne Reifung sinkt der Gewinn von 112 auf 87. Setz keine Charge mit vier schimmeligen Beeren, ohne Hefe und mit Kloakenbrühe an. Sie wird Untrinkbar und bringt 0 Erlös. Die Beeren kosten trotzdem 56 Credits. Damit landest du bei −56. Schimmel und schlechtes Wasser sparen hier nichts, sondern machen die Charge zum Verlustgeschäft.</p>
+<p>Die Werte wurden mit den Tests des Braurechners für Spielversion 1.0.0.12 geprüft. Dieser Hinweis kam am 4. Dezember 2026 dazu. Wenn ein Patch den Preis einer Hefe oder den Wertungsbonus oder -abzug einer Wassersorte ändert, schick uns die entsprechende Zeile aus dem Spiel über <a href="/contact">Kontakt</a>. Weitere Gewinnrechnungen findest du unter <a href="/chem">Chemie</a> und <a href="/hydroponics">Hydrokultur</a>.</p>

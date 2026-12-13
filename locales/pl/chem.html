@@ -1,0 +1,36 @@
+<h2>Skąd biorą się liczby w kalkulatorze chemii</h2>
+<p>Zaplanuj partię Proszku Snów, Proszku Koszmarów, Kofeiny, NoMore albo Fenty. Ustaw parametry blendera, Wykańczacza chemicznego, Płyty grzewczej i Parownika. Wpisz liczbę składników, a lista kroków przeliczy proporcje. Na końcu zobaczysz cenę bazową pomnożoną przez mnożnik klasy, nie cenę ze sklepu. Kalkulator celowo pomija narzut za kontrabandę i marżę sklepu.</p>
+<p>Liczba, waga, papka, białko i ekstrakt zmieniają się razem. Wpisanie 3 sztuk normalnych uzupełnia wagę i objętości dla tej liczby. Zmierzona papka najpierw wypełnia duże, potem normalne i na końcu małe, a waga, białko i ekstrakt idą za tą mieszanką.</p>
+
+<h2>Straty w blenderze i czystość produktu</h2>
+<p>Dodaj moduły do blendera, żeby tracić mniej papki. Moduły Wykańczacza chemicznego zmniejszają zanieczyszczenie, a maksymalna czystość to 100% pomniejszone o jego udział. Kalkulator nie pokaże klasy wyższej, niż pozwala twój Wykańczacz chemiczny. Jeśli wpiszesz niższą zmierzoną czystość, wyznaczy klasę na podstawie pomiaru.</p>
+<table>
+<thead><tr><th>Moduły</th><th>Strata papki w blenderze</th><th>Zanieczyszczenie po wykończeniu</th><th>Maks. czystość</th><th>Klasa przy maks. czystości</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>35%</td><td>12%</td><td>88%</td><td>Jakość bliska farmaceutycznej, ×1.40</td></tr>
+<tr><td>1</td><td>20%</td><td>6%</td><td>94%</td><td>Farmaceutyczny, ×1.85</td></tr>
+<tr><td>2</td><td>10%</td><td>3%</td><td>97%</td><td>Farmaceutyczny, ×1.85</td></tr>
+<tr><td>3</td><td>5%</td><td>1%</td><td>99%</td><td>Jakość laboratoryjna, ×2.35</td></tr>
+<tr><td>4</td><td>0%</td><td>0%</td><td>100%</td><td>Jakość laboratoryjna, ×2.35</td></tr>
+</tbody>
+</table>
+<p>Progi klas, od najniższej: Ze skrobią od 0% (×0.05), Ze śmieciami od 30% (×0.25), Produkt wymieszany od 45% (×0.55), Jakość uliczna od 60% (×1.00), Jakość bliska farmaceutycznej od 80% (×1.40), Farmaceutyczny od 90% (×1.85) i Jakość laboratoryjna od 99% (×2.35).</p>
+<p>Bez modułów zatrzymasz się na 88%, czyli na jakości bliskiej farmaceutycznej. Drugi moduł podnosi czystość z 94% do 97%, ale oba wyniki nadal mieszczą się w klasie farmaceutycznej. Dopiero trzeci moduł pozwala osiągnąć 99% i wejść w klasę laboratoryjną. Czwarty usuwa resztę zanieczyszczeń, ale nie zmienia już klasy.</p>
+
+<h2>Jak samodzielnie sprawdzić cenę</h2>
+<p>Proszek Snów ma cenę bazową 18. Za sztukę w jakości bliskiej farmaceutycznej (×1.40) wychodzi 25.20, w farmaceutycznej (×1.85) — 33.30, a w laboratoryjnej (×2.35) — 42.30. Te same mnożniki obowiązują dla pozostałych produktów: Proszek Koszmarów ma cenę bazową 36, Kofeina 10, NoMore 50, a Fenta 12. W klasie laboratoryjnej Proszek Koszmarów kosztuje 84.60 za sztukę, a Kofeina 23.50. To ceny wynikające tylko z klasy produktu. Lista kroków uwzględnia też uzysk, rozcieńczenie i liczbę sztuk, które faktycznie zrobisz z partii. Te wartości zmieniają się wraz z liczbą składników.</p>
+<p>Lista kroków przelicza też proporcje receptur. Dla Proszku Snów kalkulator przyjmuje porcję 25 mL, z której odzyskujesz połowę. Na sztukę produktu przypadają 2 mL, a do mieszanki wchodzi 5 mL Alkoholu. Na sztukę Proszku Koszmarów przypadają 4 mL, Kofeiny 5 mL przy uzysku 0.75, NoMore 4 mL przy uzysku 0.60, a Fenty 0.5 mL przy uzysku 0.10. Jeśli odczyt papki ze skanera różni się od średniej, wpisz go w pole papki. Liczba najpierw wypełnia duże, potem normalne i na końcu małe, a pozostałe pola pójdą za nią.</p>
+
+<h2>Co zmieniają moduły Płyty grzewczej</h2>
+<p>Bez modułów Płyta grzewcza pracuje tylko w 99°C. Z jednym modułem pracuje tylko w 160°C. Nie utrzyma więc temperatury w zakresie 40–49°C ani 50–78°C. Załóż co najmniej dwa moduły, żeby ustawić temperaturę od 26°C do 160°C. Do drugiego modułu włącznie płyta pracuje z podstawową prędkością. Z trzecim działa cztery razy szybciej, a z czwartym — szesnaście razy szybciej. Jeśli receptura wymaga temperatury niedostępnej przy zablokowanym ustawieniu płyty, kalkulator oznaczy krok jako „poza zakresem” i nie poda czasu.</p>
+<p>Przy etapach przygotowania Kofeiny i Alkoholu zwróć uwagę na górny limit temperatury. Płyta z jednym modułem go przekroczy. Potrzebujesz co najmniej dwóch modułów, żeby utrzymać temperaturę w wymaganym zakresie.</p>
+
+<h2>Ile nocy i energii potrzebuje Parownik</h2>
+<p>Bez modułu wydajności Parownik przerabia 300 mL na noc. Każdy dodatkowy punkt procentowy wydajności zwiększa tę ilość o 3 mL. Przy +16% przerobisz 348 mL na noc, a przy +36% — 408 mL. Z karą za rafinację (−8%) zostaje 276 mL na noc. Podziel objętość cieczy przez wydajność na noc i zaokrąglij wynik w górę. Mieszanka o objętości 600 mL przy wydajności 300 mL na noc zajmie dwie noce. Zmieścisz się w jednej nocy dopiero przy 600 mL na noc, czyli przy +100% wydajności. Dopóki wyższa wydajność nie pozwoli zaoszczędzić całej nocy, czas pracy się nie zmieni.</p>
+<p>Podstawowe zużycie energii to 6 kJ na noc. Mniej więcej każde 16.7 punktu sprawności obniża je o 1 kJ, ale nie spadnie poniżej 1 kJ. Przy odzysku rozpuszczalnika licz tylko objętość Alkoholu, nie całej mieszanki. Od jakości zależy, jaką część tej objętości odzyskasz.</p>
+
+<h2>Proch i elaboracja</h2>
+<p>Aktualizacja z 11 grudnia 2026 dodaje proch. Porcja 50 mL to 37,5 mL saletry, 7,5 mL węgla drzewnego i 5 mL siarki. Tej mieszanki nie filtruj. Poniżej 45% czystości wykańczacz jej nie przyjmie. Jedno wykończenie daje 60 użyć od 99%, 45 od 90%, 35 od 80%, 25 od 60% i 15 od 45%. Garść na 60 użyć jest wyceniona na 90, czyli 1,5 za użycie, bez mnożnika klasy narkotyków. Prasa startuje od 6 kJ i 40 pracy na noc. Każda zwykła część elektroniczna odejmuje 2 kJ. Każdy złom dodaje 10 pracy i 2 kJ. Składanie i czyszczenie łusek dzielą tę nocną pracę. Standardowy .22 to 20 pracy i 2 prochu, standardowy 10 mm to 30 i 3, standardowy kaliber 12 to 40 i 4, 25 mm burzący to 80 i 4. Węgiel musi zostać w 130–150°C, więc płyta grzewcza potrzebuje 2 modułów. Dream Dust, Nightmare, kofeina, NoMore i Phanta zostają przy liczbach z 1.0.0.12. Sprawdzone 12 grudnia 2026 na stronach wiki Gunpowder i Ammo Reloading Press.</p>
+
+<h2>Co zrobić, gdy aktualizacja zmieni wartości</h2>
+<p>Progi klas i parametry modułów sprawdzono dla wersji gry 1.0.0.12 na podstawie probablystolen.wiki.gg/wiki/Chemistry, stron poszczególnych komponentów oraz poradników z xpjournal.com, treyexgaming.com i prodigygamers.com. Opis zaktualizowano 4 grudnia 2026, żeby obliczenia były widoczne na stronie, a nie tylko w kalkulatorze. Aktualizacja gry może zmienić uzysk. Jeśli zauważysz różnicę, wyślij nazwę produktu, liczbę modułów każdej z czterech maszyn oraz odczyt ze skanera przez <a href="/contact">Kontakt</a>. Inne sposoby zarabiania opisują poradniki <a href="/brewing">warzenie</a> i <a href="/hydroponics">hydroponika</a>.</p>
