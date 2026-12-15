@@ -299,7 +299,7 @@ Injury −50%	受伤 −50%
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	安装熔炉模块（废品加工）并装入 6 份废品。那一晚不要做普通熔炼。模块把 6 份废品变成 4 份废金属。
 Ironcraft 10	Ironcraft 10
 It does not finish at these numbers.	按这些数字，它做不完。
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	会在这台服务器上存成一行。想要回复就把联系方式写进消息。
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	会在这台服务器上存成一行，并把一份副本电邮给站点维护者。想要回复就把联系方式写进消息。
 It is toxic from 75% and lethal at 100%. The default is 61%.	占 75% 起有毒，100% 致命。默认按 61% 算。
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	物品 ID metal_scanner。搜到东西时，有机会再抽一次基础池（起步约 15–20%）。每件电子零件 +5%，上限 100%。
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	物品 ID welder。每次成功搜索废金属 +10%。基础 80 cr。也能拆坏机器换废料。

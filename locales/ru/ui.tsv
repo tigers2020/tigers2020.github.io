@@ -299,7 +299,7 @@ Injury −50%	Травма −50%
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	Поставьте модуль горна (переработка хлама) и загрузите 6 хлама. Обычную плавку в ту ночь оставьте пустой. Модуль превращает 6 хлама в 4 металлолома.
 Ironcraft 10	Ironcraft 10
 It does not finish at these numbers.	С этими числами оно не закончится.
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	Сохраняется одной строкой на этом сервере. Если нужен ответ, напишите контакт в сообщении.
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	Сохраняется одной строкой на этом сервере, и копия уходит письмом человеку, который ведёт сайт. Если нужен ответ, напишите контакт в сообщении.
 It is toxic from 75% and lethal at 100%. The default is 61%.	С 75 % токсично, при 100 % смертельно. По умолчанию 61 %.
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	ID предмета metal_scanner. При находке шанс второй вытяжки из базового пула (~15–20 % в начале). +5 % за каждую электронную деталь, потолок 100 %.
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	ID предмета welder. +10 % металлолома при каждом успешном обыске. База 80 cr. Также режет сломанные машины на лом.

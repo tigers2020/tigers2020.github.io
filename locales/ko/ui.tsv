@@ -253,7 +253,7 @@ Ingredients	재료
 Injury −50%	부상 확률 50% 감소
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	용광로에 정크 처리 모듈을 끼우고 정크 6개를 넣으세요. 그 밤에는 일반 제련 레시피를 비워 두세요. 모듈은 정크 6개를 스크랩 금속 4개로 바꿉니다.
 It does not finish at these numbers.	이 값이면 수확이 끝나지 않습니다.
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	보내 주신 내용은 문의 기록으로 저장됩니다. 답장을 원하면 메시지에 연락처를 적으세요.
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	보내 주신 내용은 문의 기록으로 저장되고, 사본은 사이트를 운영하는 사람에게 이메일로 갑니다. 답장을 원하면 메시지에 연락처를 적으세요.
 It is toxic from 75% and lethal at 100%. The default is 61%.	75% 이상이면 독성이고, 100%면 치명적입니다. 기본값은 61%입니다.
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	전리품을 찾았을 때 일정 확률로 한 번 더 얻습니다. 초기 확률은 약 15~20%이며, 전자 부품 하나당 5%포인트씩 올라 최대 100%가 됩니다.
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	전리품을 얻은 수색마다 스크랩 금속이 약 10% 더 나옵니다. 기본 가격은 80크레딧입니다. 고장난 기계를 분해할 때도 씁니다.

@@ -299,7 +299,7 @@ Injury −50%	Rana −50%
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	Zamontuj moduł pieca (obróbka złomu) i załaduj 6 złomu. Tej nocy zostaw zwykły wytop pusty. Moduł zamienia 6 złomu w 4 złom metalu.
 Ironcraft 10	Ironcraft 10
 It does not finish at these numbers.	Przy tych liczbach się nie skończy.
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	Zapisuje się jako jedna linia na tym serwerze. Chcesz odpowiedź — daj kontakt w wiadomości.
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	Zapisuje się jako jedna linia na tym serwerze, a kopia idzie e-mailem do osoby, która prowadzi stronę. Chcesz odpowiedź — daj kontakt w wiadomości.
 It is toxic from 75% and lethal at 100%. The default is 61%.	Toksyczne od 75 %, śmiertelne przy 100 %. Domyślnie 61 %.
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	ID przedmiotu metal_scanner. Przy łupie szansa na drugi los z puli bazowej (~15–20 % na starcie). +5 % za część elektroniczną, sufit 100 %.
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	ID przedmiotu welder. +10 % złomu przy każdym udanym przeszukaniu. Baza 80 cr. Tnie też zepsute maszyny na złom.

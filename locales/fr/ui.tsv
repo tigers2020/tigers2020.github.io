@@ -299,7 +299,7 @@ Injury −50%	Blessure −50 %
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	Installez le module de four (traitement des rebuts) et chargez 6 rebuts. Laissez la fonte normale vide cette nuit-là. Le module change 6 rebuts en 4 ferrailles.
 Ironcraft 10	Ironcraft 10
 It does not finish at these numbers.	Avec ces chiffres, ça ne finit pas.
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	C'est enregistré en une ligne sur ce serveur. Mettez un contact dans le message si vous voulez une réponse.
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	C'est enregistré en une ligne sur ce serveur, et une copie est envoyée par e-mail à la personne qui tient le site. Mettez un contact dans le message si vous voulez une réponse.
 It is toxic from 75% and lethal at 100%. The default is 61%.	Toxique à partir de 75 %, mortel à 100 %. La valeur par défaut est 61 %.
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	ID d'objet metal_scanner. Sur un butin, chance d'un second tirage du pool de base (~15–20 % au départ). +5 % par pièce électronique, plafond 100 %.
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	ID d'objet welder. +10 % de ferraille à chaque fouille réussie. Base 80 cr. Découpe aussi les machines cassées pour de la ferraille.

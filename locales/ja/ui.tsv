@@ -299,7 +299,7 @@ Injury −50%	負傷 −50%
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	溶鉱炉モジュール（ジャンク処理）を付け、ジャンクを 6 入れる。その夜は通常の製錬を空にする。モジュールはジャンク 6 をスクラップ金属 4 にする。
 Ironcraft 10	アイアンクラフト10
 It does not finish at these numbers.	この数値では終わらない。
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	このサーバーに 1 行で保存される。返信が要るならメッセージに連絡先を書く。
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	このサーバーに 1 行で保存され、写しはサイトの運営者にメールで届く。返信が要るならメッセージに連絡先を書く。
 It is toxic from 75% and lethal at 100%. The default is 61%.	75% から有毒、100% で致死。初期値は 61%。
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	アイテム ID metal_scanner。入手時に基礎プールをもう一度引く確率（初期およそ 15–20%）。電子部品 1 つで +5%、上限 100%。
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	アイテム ID welder。探索が成功するたびにスクラップ金属 +10%。基本 80 cr。壊れた機械もスクラップに切れる。

@@ -299,7 +299,7 @@ Injury −50%	Herida −50%
 Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	Instala el módulo de fragua (procesar chatarra) y carga 6 de chatarra. Deja la fundición normal vacía esa noche. El módulo convierte 6 de chatarra en 4 de chatarra metálica.
 Ironcraft 10	Ironcraft 10
 It does not finish at these numbers.	Con estos números no termina.
-We store submitted feedback on the server. Include your contact details if you'd like a reply.	Se guarda como una línea en este servidor. Pon un contacto en el mensaje si quieres respuesta.
+We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	Se guarda como una línea en este servidor y una copia se envía por correo a quien mantiene el sitio. Pon un contacto en el mensaje si quieres respuesta.
 It is toxic from 75% and lethal at 100%. The default is 61%.	Tóxico desde el 75 % y letal al 100 %. El valor por defecto es 61 %.
 Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	ID de objeto metal_scanner. Si hay botín, posibilidad de un segundo sorteo del fondo base (~15–20 % al inicio). +5 % por pieza electrónica, tope 100 %.
 Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	ID de objeto welder. +10 % de chatarra en cada búsqueda con éxito. Base 80 cr. También corta máquinas rotas para chatarra.
