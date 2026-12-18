@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /locales/
 
 Sitemap: https://probablycalc.com/sitemap.xml
