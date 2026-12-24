@@ -266,12 +266,12 @@ High purity hits toxic/lethal bands. Street grade is usually diluted into the 60
 Highest expected profit on this machine.	Le meilleur bénéfice prévu sur cette machine.
 Highest estimated total profit for these settings.	Le meilleur bénéfice prévu avec ces ingrédients.
 Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	La plus forte puissance de fermentation. Le coût de levure en plus se rembourse souvent en grade et en profit par nuit.
-Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	Tenez 120–129 °C. À 110–119 °C c'est 6× plus lent. Dès 130 °C vous perdez 2 % par seconde. Le {} a besoin d'au moins 1 module.
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	Tenez 120–129 °C. À 110–119 °C c'est 6× plus lent. Dès 130 °C vous perdez 2 % par seconde. Avec 1 module, le {} reste fixé à 160 °C : coupez la chauffe avant 130 °C. Pour tenir 120–129 °C, il faut 2 modules.
 Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	Tenez 40–49 °C, vers 44–46 °C. {} se dégrade au-dessus de 50 °C : 25 % par seconde à 55 °C, 50 % par seconde à 60 °C. Il supporte bien moins la chaleur que {}.
 Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	Tenez 50–55 °C (10 % par seconde). 45–49 °C fait 5 % par seconde. Au-dessus de 55 °C ça s'arrête et {} bout.
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	Tenez 50–78 °C. {} bout à partir de 78,37 °C. {} réagit à environ 15 % par seconde.
 Hold {} and {} at 40–49°C. You lose product from 50°C.	Tenez {} et {} entre 40 et 49 °C. À partir de 50 °C vous perdez du produit.
-Hold {} at 120–129°C. The {} needs at least 1 module.	Tenez {} entre 120 et 129 °C. Le {} a besoin d'au moins 1 module.
+Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	Tenez {} entre 120 et 129 °C. Avec 1 module, le {} reste fixé à 160 °C : coupez-le avant 130 °C. Pour tenir la plage, il faut 2 modules.
 Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	Tenez {} entre 50 et 55 °C, et gardez {} à 10 % du mélange ou moins.
 Hold {} at 50–78°C. {} boils at 78.37°C.	Tenez {} entre 50 et 78 °C. {} bout à 78,37 °C.
 Home	Accueil
@@ -720,3 +720,61 @@ Report an incorrect result or a missing step. Donations go through Buy Me a Coff
 The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	Les calculateurs restent gratuits. Les dons passent par Buy Me a Coffee. Ce site ne voit pas le numéro de carte.
 Donate on Buy Me a Coffee	Donner sur Buy Me a Coffee
 Buy Me a Coffee QR code	QR code Buy Me a Coffee
+Start a new batch	Nouveau lot
+Step done	Étape terminée
+Process steps	Étapes
+Temperatures compared (20–160°C)	Températures comparées (20–160°C)
+1 night	1 nuit
+{} nights	{} nuits
+Power {} kJ	Énergie {} kJ
+{} mL recovered	{} mL récupérés
+Purity {}%	Pureté {}%
+Losses from {}°C	Pertes dès {}°C
+Boils from {}°C	Bout dès {}°C
+Stops above {}°C	S'arrête au-dessus de {}°C
+Burns above {}°C	Brûle au-dessus de {}°C
+Neutralize	Neutraliser
+Dry	Sécher
+Cloth + filter	Tissu + filtre
+Add ingredients	Ajoutez des ingrédients
+From {} × {}	Avec {} × {}
+{} vials	{} fioles
+{} pills	{} pilules
+{} injectors	{} injecteurs
+Extract it	Extraire
+Check	Vérifier
+About {} pills	Env. {} pilules
+Open it	Ouvrir
+From {} × {} bottles	Avec {} × {} flacons
+Needs 1 {} module	Il faut 1 module : {}
+The diluted pill count is an estimate.	Le nombre de pilules diluées est une estimation.
+{} powder uses	{} doses de poudre
+Mix	Mélanger
+Finish	Finition
+Assemble	Assembler
+Clean	Nettoyer
+Under 45% purity is refused	Refusé sous 45% de pureté
+Enter a round count	Entrez un nombre de cartouches
+For {} × {}	Pour {} × {}
+{} uses per 50 mL	{} doses par 50 mL
+Finished	Terminé
+Workbench	Établi
+Expected grade	Qualité prévue
+Best {}	Idéal {}
+One less: {}	Un de moins : {}
+One more: {}	Un de plus : {}
+Row {}, column {}	Ligne {}, colonne {}
+Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	Choisissez la cartouche et la quantité. Pureté et chauffe suivent l'équipement ci-dessous. Les pièces électroniques et la ferraille sont celles posées sur la presse.
+Before	Avant
+After	Après
+Total	Total
+The container before this step and after it.	Le contenu du récipient avant et après cette étape.
+Microbes die once the mix is 40% alcohol or more.	Les microbes meurent dès 40% d'alcool dans le mélange.
+Steps done	Étapes finies
+Gear · click to view	Équipement · cliquez pour voir
+Growth stages · click to view	Stades de croissance · cliquez pour voir
+Prints and reloading · click to view	Impressions et rechargement · cliquez pour voir
+Click an icon and its details appear here.	Cliquez une icône : ses détails s'affichent ici.
+The machine sits on the left, materials on the right. Click a step to see the instructions.	La machine est à gauche, les matériaux à droite. Cliquez une étape pour voir la méthode.
+Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	Cochez la case ou appuyez sur « Étape terminée » pour marquer l'étape. Décochez-la pour annuler.
+Click a step on the counter or in the list to see the instructions.	Cliquez une étape sur le comptoir ou dans la liste pour voir la méthode.

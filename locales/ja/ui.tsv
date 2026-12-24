@@ -266,12 +266,12 @@ High purity hits toxic/lethal bands. Street grade is usually diluted into the 60
 Highest expected profit on this machine.	この機械で予想利益が一番高いもの。
 Highest estimated total profit for these settings.	この材料で予想利益が一番高いもの。
 Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	発酵力が一番高い。酵母の追加コストは、等級と一晩の利益で元が取れることが多い。
-Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	120–129°C を保つ。110–119°C では 6 倍遅い。130°C から毎秒 2% 失う。{}にはモジュールが少なくとも 1 つ必要。
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	120–129°C を保つ。110–119°C では 6 倍遅い。130°C から毎秒 2% 失う。モジュールが 1 つだと{}は 160°C 固定なので、130°C になる前に加熱を切る。120–129°C を保つにはモジュールが 2 つ必要。
 Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	40–49°C、目安は 44–46°C。{}は 50°C を超えると分解する。55°C で毎秒 25%、60°C で毎秒 50%。{}より熱にずっと弱い。
 Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	50–55°C を保つ（毎秒 10%）。45–49°C は毎秒 5%。55°C を超えると止まり、{}が沸騰する。
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	50–78°C に保つ。{} は 78.37°C から沸騰する。{} は毎秒およそ 15% 反応する。
 Hold {} and {} at 40–49°C. You lose product from 50°C.	{} と {} は 40–49°C に保つ。50°C から産物が減る。
-Hold {} at 120–129°C. The {} needs at least 1 module.	{} は 120–129°C に保つ。{} のモジュールが 1 つ以上必要。
+Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	{} は 120–129°C に保つ。モジュールが 1 つだと {} は 160°C 固定なので、130°C になる前に切る。温度を保つには 2 つ必要。
 Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	{} は 50–55°C に保ち、{} は混合物の 10% 以下。
 Hold {} at 50–78°C. {} boils at 78.37°C.	{} は 50–78°C に保つ。{} の沸点は 78.37°C。
 Home	ホーム
@@ -720,3 +720,61 @@ Report an incorrect result or a missing step. Donations go through Buy Me a Coff
 The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	計算機は無料のままです。寄付は Buy Me a Coffee で受けます。このサイトはカード番号を見ません。
 Donate on Buy Me a Coffee	Buy Me a Coffee で寄付
 Buy Me a Coffee QR code	Buy Me a Coffee の QR コード
+Start a new batch	新しいバッチ
+Step done	この工程を完了
+Process steps	工程
+Temperatures compared (20–160°C)	温度の比較（20–160°C）
+1 night	1晩
+{} nights	{}晩
+Power {} kJ	電力 {} kJ
+{} mL recovered	{} mL 回収
+Purity {}%	純度 {}%
+Losses from {}°C	{}°Cから損失
+Boils from {}°C	{}°Cから沸騰
+Stops above {}°C	{}°Cを超えると停止
+Burns above {}°C	{}°Cを超えると燃える
+Neutralize	中和
+Dry	乾燥
+Cloth + filter	布 + フィルター
+Add ingredients	材料を入れてください
+From {} × {}	{} × {} から
+{} vials	バイアル {}本
+{} pills	錠剤 {}錠
+{} injectors	注射器 {}本
+Extract it	抽出
+Check	確認
+About {} pills	錠剤 約{}錠
+Open it	開封
+From {} × {} bottles	{} × {}本 から
+Needs 1 {} module	{}モジュールが1個必要です
+The diluted pill count is an estimate.	希釈後の錠剤数は推定値です。
+{} powder uses	火薬 {}回分
+Mix	混合
+Finish	仕上げ
+Assemble	組立
+Clean	洗浄
+Under 45% purity is refused	純度45%未満は拒否されます
+Enter a round count	弾数を入れてください
+For {} × {}	{} × {} 用
+{} uses per 50 mL	50 mLあたり{}回分
+Finished	完成
+Workbench	作業台
+Expected grade	予想グレード
+Best {}	推奨 {}
+One less: {}	1つ減らす：{}
+One more: {}	1つ増やす：{}
+Row {}, column {}	{}行 {}列
+Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	弾種と弾数を選んでください。純度と加熱は下の機材に従います。電子部品とスクラップはプレスに付けた数です。
+Before	前
+After	後
+Total	合計
+The container before this step and after it.	この工程の前と後の容器の中身です。
+Microbes die once the mix is 40% alcohol or more.	アルコールが40%以上になると微生物は死にます。
+Steps done	終わった手順
+Gear · click to view	装備 · 押して見る
+Growth stages · click to view	成長段階 · 押して見る
+Prints and reloading · click to view	印刷と装填 · 押して見る
+Click an icon and its details appear here.	アイコンを押すと、詳しい情報がここに出る。
+The machine sits on the left, materials on the right. Click a step to see the instructions.	機械は左、材料は右。手順を押すとやり方が出る。
+Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	チェックを入れるか「この工程を完了」を押すと、手順が完了になる。チェックを外すと元に戻る。
+Click a step on the counter or in the list to see the instructions.	カウンターの上か一覧の手順を押すと、やり方が出る。

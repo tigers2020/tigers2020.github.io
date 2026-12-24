@@ -266,12 +266,12 @@ High purity hits toxic/lethal bands. Street grade is usually diluted into the 60
 Highest expected profit on this machine.	Самая высокая ожидаемая прибыль на этой машине.
 Highest estimated total profit for these settings.	Самая высокая ожидаемая прибыль с этими ингредиентами.
 Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	Самая высокая сила брожения. Доплата за дрожжи часто окупается сортом и прибылью за ночь.
-Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	Держите 120–129 °C. При 110–119 °C в 6 раз медленнее. С 130 °C теряете 2 % в секунду. {} нужен хотя бы 1 модуль.
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	Держите 120–129 °C. При 110–119 °C в 6 раз медленнее. С 130 °C теряете 2 % в секунду. С 1 модулем {} всегда греет до 160 °C, поэтому выключите нагрев до 130 °C. Чтобы удерживать 120–129 °C, нужны 2 модуля.
 Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	Держите 40–49 °C, около 44–46 °C. {} разрушается выше 50 °C: 25 % в секунду при 55 °C и 50 % в секунду при 60 °C. Жар он переносит куда хуже, чем {}.
 Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	Держите 50–55 °C (10 % в секунду). 45–49 °C — 5 % в секунду. Выше 55 °C реакция стоит, и {} кипит.
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	Держите 50–78 °C. {} кипит с 78,37 °C. {} реагирует примерно на 15 % в секунду.
 Hold {} and {} at 40–49°C. You lose product from 50°C.	Держите {} и {} при 40–49 °C. С 50 °C продукт теряется.
-Hold {} at 120–129°C. The {} needs at least 1 module.	Держите {} при 120–129 °C. Для {} нужен хотя бы 1 модуль.
+Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	Держите {} при 120–129 °C. С 1 модулем {} всегда греет до 160 °C, поэтому выключите нагрев до 130 °C. Чтобы удерживать температуру, нужны 2 модуля.
 Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	Держите {} при 50–55 °C, а {} — не выше 10 % смеси.
 Hold {} at 50–78°C. {} boils at 78.37°C.	Держите {} при 50–78 °C. {} кипит при 78,37 °C.
 Home	Главная
@@ -720,3 +720,61 @@ Report an incorrect result or a missing step. Donations go through Buy Me a Coff
 The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	Калькуляторы остаются бесплатными. Пожертвования идут через Buy Me a Coffee. Этот сайт не видит номер карты.
 Donate on Buy Me a Coffee	Поддержать на Buy Me a Coffee
 Buy Me a Coffee QR code	QR-код Buy Me a Coffee
+Start a new batch	Новая партия
+Step done	Шаг готов
+Process steps	Этапы
+Temperatures compared (20–160°C)	Сравнение температур (20–160°C)
+1 night	1 ночь
+{} nights	Ночей: {}
+Power {} kJ	Энергия {} кДж
+{} mL recovered	Возврат {} мл
+Purity {}%	Чистота {}%
+Losses from {}°C	Потери от {}°C
+Boils from {}°C	Кипит от {}°C
+Stops above {}°C	Останавливается выше {}°C
+Burns above {}°C	Горит выше {}°C
+Neutralize	Нейтрализация
+Dry	Сушка
+Cloth + filter	Ткань + фильтр
+Add ingredients	Добавьте сырьё
+From {} × {}	Из: {} × {}
+{} vials	Флаконов: {}
+{} pills	Таблеток: {}
+{} injectors	Инъекторов: {}
+Extract it	Экстракция
+Check	Проверка
+About {} pills	Таблеток: ок. {}
+Open it	Открыть
+From {} × {} bottles	Из: {} × {} бут.
+Needs 1 {} module	Нужен 1 модуль: {}
+The diluted pill count is an estimate.	Число разбавленных таблеток — оценка.
+{} powder uses	Порций пороха: {}
+Mix	Смешивание
+Finish	Отделка
+Assemble	Сборка
+Clean	Очистка
+Under 45% purity is refused	Чистота ниже 45% не принимается
+Enter a round count	Введите число патронов
+For {} × {}	Для: {} × {}
+{} uses per 50 mL	Порций на 50 мл: {}
+Finished	Готово
+Workbench	Верстак
+Expected grade	Ожидаемый класс
+Best {}	Лучше {}
+One less: {}	Меньше на один: {}
+One more: {}	Больше на один: {}
+Row {}, column {}	Ряд {}, столбец {}
+Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	Выберите патрон и количество. Чистота и нагрев зависят от оборудования ниже. Электроника и лом — то, что установлено на прессе.
+Before	До
+After	После
+Total	Всего
+The container before this step and after it.	Содержимое ёмкости до и после этого шага.
+Microbes die once the mix is 40% alcohol or more.	Микробы гибнут, когда спирта в смеси 40% и больше.
+Steps done	Готовые шаги
+Gear · click to view	Снаряжение · нажмите, чтобы открыть
+Growth stages · click to view	Стадии роста · нажмите, чтобы открыть
+Prints and reloading · click to view	Печать и снаряжение патронов · нажмите, чтобы открыть
+Click an icon and its details appear here.	Нажмите значок, и подробности появятся здесь.
+The machine sits on the left, materials on the right. Click a step to see the instructions.	Машина слева, материалы справа. Нажмите шаг, чтобы увидеть способ.
+Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	Поставьте галочку или нажмите «Шаг готов», чтобы отметить шаг. Снимите галочку, чтобы отменить.
+Click a step on the counter or in the list to see the instructions.	Нажмите шаг на прилавке или в списке, чтобы увидеть способ.

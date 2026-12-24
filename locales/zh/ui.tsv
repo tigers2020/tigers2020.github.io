@@ -266,12 +266,12 @@ High purity hits toxic/lethal bands. Street grade is usually diluted into the 60
 Highest expected profit on this machine.	这台机器上预期利润最高的一项。
 Highest estimated total profit for these settings.	用这些原料时预期利润最高的一项。
 Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	发酵力最高。额外的酵母成本常常能在等级和每晚利润上赚回来。
-Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	保持 120–129°C。110–119°C 时慢 6 倍。130°C 起每秒损失 2%。{}至少需要 1 个模块。
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	保持 120–129°C。110–119°C 时慢 6 倍。130°C 起每秒损失 2%。只有 1 个模块时，{}固定在 160°C，要在到 130°C 之前关掉加热。想稳在 120–129°C 需要 2 个模块。
 Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	保持 40–49°C，大约 44–46°C。{}在 50°C 以上分解：55°C 时每秒 25%，60°C 时每秒 50%。它比{}怕热得多。
 Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	保持 50–55°C（每秒 10%）。45–49°C 是每秒 5%。超过 55°C 就停，并且{}沸腾。
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	保持 50–78°C。{} 从 78.37°C 起沸腾。{} 大约每秒反应 15%。
 Hold {} and {} at 40–49°C. You lose product from 50°C.	把 {} 和 {} 保持在 40–49°C。从 50°C 起就会损失产物。
-Hold {} at 120–129°C. The {} needs at least 1 module.	把 {} 保持在 120–129°C。{} 至少要有 1 个模块。
+Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	把 {} 保持在 120–129°C。只有 1 个模块时，{} 固定在 160°C，要在到 130°C 之前关掉。想稳住温度需要 2 个模块。
 Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	把 {} 保持在 50–55°C，并且 {} 不超过混合物的 10%。
 Hold {} at 50–78°C. {} boils at 78.37°C.	把 {} 保持在 50–78°C。{} 的沸点是 78.37°C。
 Home	主页
@@ -720,3 +720,61 @@ Report an incorrect result or a missing step. Donations go through Buy Me a Coff
 The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	计算器继续免费。捐赠在 Buy Me a Coffee 完成。本站看不到卡号。
 Donate on Buy Me a Coffee	在 Buy Me a Coffee 捐赠
 Buy Me a Coffee QR code	Buy Me a Coffee 二维码
+Start a new batch	开始新一批
+Step done	完成此步骤
+Process steps	工序
+Temperatures compared (20–160°C)	温度对比（20–160°C）
+1 night	1晚
+{} nights	{}晚
+Power {} kJ	耗电 {} kJ
+{} mL recovered	回收 {} mL
+Purity {}%	纯度 {}%
+Losses from {}°C	{}°C 起有损失
+Boils from {}°C	{}°C 起沸腾
+Stops above {}°C	超过 {}°C 停止反应
+Burns above {}°C	超过 {}°C 会烧焦
+Neutralize	中和
+Dry	干燥
+Cloth + filter	布 + 滤芯
+Add ingredients	请放入原料
+From {} × {}	{} × {}
+{} vials	{} 瓶
+{} pills	{} 片
+{} injectors	{} 支注射器
+Extract it	萃取
+Check	检查
+About {} pills	约 {} 片
+Open it	开封
+From {} × {} bottles	{} × {} 瓶
+Needs 1 {} module	需要 1 个{}模块
+The diluted pill count is an estimate.	稀释后的药片数为估算值。
+{} powder uses	火药 {} 次用量
+Mix	混合
+Finish	收尾
+Assemble	组装
+Clean	清洗
+Under 45% purity is refused	纯度低于 45% 会被拒收
+Enter a round count	请输入弹药数量
+For {} × {}	{} × {}
+{} uses per 50 mL	每 50 mL {} 次用量
+Finished	完成
+Workbench	工作台
+Expected grade	预计等级
+Best {}	最佳 {}
+One less: {}	减少一个：{}
+One more: {}	增加一个：{}
+Row {}, column {}	第 {} 行，第 {} 列
+Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	选择弹种和数量。纯度和加热取决于下方设备。电子零件和废料是装在压弹机上的数量。
+Before	之前
+After	之后
+Total	合计
+The container before this step and after it.	此步骤之前和之后容器中的成分。
+Microbes die once the mix is 40% alcohol or more.	酒精达到 40% 以上时，微生物会死亡。
+Steps done	已完成的步骤
+Gear · click to view	装备 · 点击查看
+Growth stages · click to view	成长阶段 · 点击查看
+Prints and reloading · click to view	打印与装填 · 点击查看
+Click an icon and its details appear here.	点击图标，详细信息会显示在这里。
+The machine sits on the left, materials on the right. Click a step to see the instructions.	机器在左，材料在右。点击步骤查看做法。
+Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	勾选方框或按“完成此步骤”即可标记完成。取消勾选即可撤销。
+Click a step on the counter or in the list to see the instructions.	点击柜台上或列表里的步骤即可查看做法。

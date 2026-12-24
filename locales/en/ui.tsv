@@ -267,12 +267,12 @@ High purity hits toxic/lethal bands. Street grade is usually diluted into the 60
 Highest expected profit on this machine.	Highest expected profit on this machine.
 Highest estimated total profit for these settings.	Highest estimated total profit for these settings.
 Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.
-Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.
 Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.
 Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.
 Hold {} and {} at 40–49°C. You lose product from 50°C.	Hold {} and {} at 40–49°C. You lose product from 50°C.
-Hold {} at 120–129°C. The {} needs at least 1 module.	Hold {} at 120–129°C. The {} needs at least 1 module.
+Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.
 Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	Hold {} at 50–55°C, and keep {} at or below 10% of the mix.
 Hold {} at 50–78°C. {} boils at 78.37°C.	Hold {} at 50–78°C. {} boils at 78.37°C.
 Home	Home
@@ -744,3 +744,61 @@ Report an incorrect result or a missing step. Donations go through Buy Me a Coff
 The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.
 Donate on Buy Me a Coffee	Donate on Buy Me a Coffee
 Buy Me a Coffee QR code	Buy Me a Coffee QR code
+Start a new batch	Start a new batch
+Step done	Step done
+Process steps	Process steps
+Temperatures compared (20–160°C)	Temperatures compared (20–160°C)
+1 night	1 night
+{} nights	{} nights
+Power {} kJ	Power {} kJ
+{} mL recovered	{} mL recovered
+Purity {}%	Purity {}%
+Losses from {}°C	Losses from {}°C
+Boils from {}°C	Boils from {}°C
+Stops above {}°C	Stops above {}°C
+Burns above {}°C	Burns above {}°C
+Neutralize	Neutralize
+Dry	Dry
+Cloth + filter	Cloth + filter
+Add ingredients	Add ingredients
+From {} × {}	From {} × {}
+{} vials	{} vials
+{} pills	{} pills
+{} injectors	{} injectors
+Extract it	Extract it
+Check	Check
+About {} pills	About {} pills
+Open it	Open it
+From {} × {} bottles	From {} × {} bottles
+Needs 1 {} module	Needs 1 {} module
+The diluted pill count is an estimate.	The diluted pill count is an estimate.
+{} powder uses	{} powder uses
+Mix	Mix
+Finish	Finish
+Assemble	Assemble
+Clean	Clean
+Under 45% purity is refused	Under 45% purity is refused
+Enter a round count	Enter a round count
+For {} × {}	For {} × {}
+{} uses per 50 mL	{} uses per 50 mL
+Finished	Finished
+Workbench	Workbench
+Expected grade	Expected grade
+Best {}	Best {}
+One less: {}	One less: {}
+One more: {}	One more: {}
+Row {}, column {}	Row {}, column {}
+Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.
+Before	Before
+After	After
+Total	Total
+The container before this step and after it.	The container before this step and after it.
+Microbes die once the mix is 40% alcohol or more.	Microbes die once the mix is 40% alcohol or more.
+Steps done	Steps done
+Gear · click to view	Gear · click to view
+Growth stages · click to view	Growth stages · click to view
+Prints and reloading · click to view	Prints and reloading · click to view
+Click an icon and its details appear here.	Click an icon and its details appear here.
+The machine sits on the left, materials on the right. Click a step to see the instructions.	The machine sits on the left, materials on the right. Click a step to see the instructions.
+Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	Tick the box or press Step done to mark a step complete. Clear the tick to undo it.
+Click a step on the counter or in the list to see the instructions.	Click a step on the counter or in the list to see the instructions.

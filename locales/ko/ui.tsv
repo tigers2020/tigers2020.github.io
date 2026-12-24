@@ -9,16 +9,16 @@ With 0 AgeWells, bottles age on a shelf. With 1 or more, they age in an AgeWell.
 0 uses 50% of the mush. For a DNA-edited cap, enter the extract mL scanned after heating.	0이면 머시의 50%입니다. DNA를 바꾼 캡은 가열 후 스캔한 추출물 mL를 넣으세요.
 10 cr · power 2	10크레딧 · 발효 능력 2
 10mm frame	10mm 프레임
-120–129°C · never 130°C	120~129°C · 130°C 금지
+120–129°C · never 130°C	120–129°C · 130°C 금지
 20 cr · power 4	20크레딧 · 발효 능력 4
 26–160°C · 16×	26–160°C · 16배
 26–160°C · 1×	26–160°C · 1배
 26–160°C · 4×	26–160°C · 4배
 4 {} modules are the safe choice. 99% or more is Lab Pure. 3 modules reach 99% only when the mix is perfectly clean; any impurity drops it below that.	{} 모듈 4개가 안전합니다. 99% 이상이면 실험실 순수입니다. 모듈 3개는 혼합물이 완전히 깨끗할 때만 99%가 되고, 불순물이 있으면 그 아래로 떨어집니다.
 40–49°C · never 50°C	40–49°C · 50°C 금지
-40–49°C · {} breaks down from 50°C	40~49°C · {} 50°C부터 분해
-50–55°C · {} ≤10% · legal	50~55°C · {} ≤10% · 합법
-50–78°C · legal	50~78°C · 합법
+40–49°C · {} breaks down from 50°C	40–49°C · {} 50°C부터 분해
+50–55°C · {} ≤10% · legal	50–55°C · {} ≤10% · 합법
+50–78°C · legal	50–78°C · 합법
 A 2nd {} module alone doesn't raise the grade (97% is still Pharma). Install the 2nd and 3rd back to back.	{} 2번째만으로는 등급이 오르지 않습니다(97% = 여전히 제약 등급). 2·3번째는 연달아 넣으세요.
 A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned after heating in 'Measured {}' and the count uses that.	DNA를 바꾼 캡은 {}이 {}의 50%와 달라질 수 있습니다. 가열 후 스캔한 mL를 '{} 실측'에 넣으면 그 값으로 개수를 셉니다.
 A Mouse Trap (50 cr) with Processed Cheese has a 50% nightly catch (ages 3–7). Empty traps are 1%. The trap uses up the cheese when it catches a rat. If it misses, there's still a 25% chance the cheese is used up.	쥐덫(50크레딧)에 가공 치즈를 넣으면 밤마다 50% 확률로 생후 3~7일 쥐를 잡습니다. 빈 덫은 1%입니다. 쥐를 잡으면 치즈가 사라지고, 놓치면 25% 확률로 치즈가 사라집니다.
@@ -226,14 +226,14 @@ High purity hits toxic/lethal bands. Street grade is usually diluted into the 60
 Highest expected profit on this machine.	현재 재배기 설정에서 예상 총이익이 가장 높습니다.
 Highest estimated total profit for these settings.	현재 입력값에서 예상 총이익이 가장 높습니다.
 Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	발효 능력이 가장 높습니다. 효모값은 더 들지만 발효가 빨라 하룻밤당 이익이 높아질 수 있습니다.
-Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. The {} needs at least 1 module.	120~129°C로 맞추세요. 110~119°C에서는 6배 느립니다. 130°C부터는 초당 2%가 사라집니다. {} 모듈이 1개 이상 있어야 합니다.
-Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	40~49°C 범위를 유지하세요. 권장 온도는 44~46°C입니다. {}은 50°C부터 분해됩니다. 55°C에서는 초당 25%, 60°C에서는 초당 50%가 사라집니다. {}보다 열에 훨씬 약합니다.
-Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	50~55°C를 유지하세요. 이 구간은 초당 10%이고, 45~49°C는 초당 5%입니다. 55°C를 넘으면 반응이 멈추고 {}이 끓습니다.
-Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	50~78°C로 맞추세요. 78.37°C부터 {}이 끓습니다. {}는 초당 약 15% 반응합니다.
-Hold {} and {} at 40–49°C. You lose product from 50°C.	{}와 {}는 40~49°C로 맞추세요. 50°C부터 손해가 납니다.
-Hold {} at 120–129°C. The {} needs at least 1 module.	{}은 120~129°C로 맞추세요. {} 모듈이 1개 이상 필요합니다.
-Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	{}는 50~55°C로 맞추고, {}은 전체의 10% 이하여야 합니다.
-Hold {} at 50–78°C. {} boils at 78.37°C.	{}은 50~78°C로 맞추세요. {}의 끓는점은 78.37°C입니다.
+Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	120–129°C로 맞추세요. 110–119°C에서는 6배 느립니다. 130°C부터는 초당 2%가 사라집니다. {} 모듈이 1개면 160°C로 고정되므로 130°C가 되기 전에 가열을 끄세요. 120–129°C를 유지하려면 모듈이 2개 필요합니다.
+Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	40–49°C 범위를 유지하세요. 권장 온도는 44–46°C입니다. {}은 50°C부터 분해됩니다. 55°C에서는 초당 25%, 60°C에서는 초당 50%가 사라집니다. {}보다 열에 훨씬 약합니다.
+Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	50–55°C를 유지하세요. 이 구간은 초당 10%이고, 45–49°C는 초당 5%입니다. 55°C를 넘으면 반응이 멈추고 {}이 끓습니다.
+Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	50–78°C로 맞추세요. 78.37°C부터 {}이 끓습니다. {}는 초당 약 15% 반응합니다.
+Hold {} and {} at 40–49°C. You lose product from 50°C.	{}와 {}는 40–49°C로 맞추세요. 50°C부터 손해가 납니다.
+Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	{}은 120–129°C로 맞추세요. {} 모듈이 1개면 160°C로 고정되므로 130°C가 되기 전에 끄세요. 온도를 유지하려면 모듈이 2개 필요합니다.
+Hold {} at 50–55°C, and keep {} at or below 10% of the mix.	{}는 50–55°C로 맞추고, {}은 전체의 10% 이하여야 합니다.
+Hold {} at 50–78°C. {} boils at 78.37°C.	{}은 50–78°C로 맞추세요. {}의 끓는점은 78.37°C입니다.
 Home-grown items can differ through genetic traits ({} +2 mL, active ingredients ×0.75, etc.).	직접 키운 개체는 유전 형질({} +2 mL, 유효 성분 ×0.75 등)로 양이 달라질 수 있습니다.
 Hover over or select a step to see the instructions. Selecting the instructions leaves the checkbox as it is.	단계에 마우스를 올리거나 누르면 방법이 펼쳐집니다. 펼친 글을 눌러도 체크되지는 않습니다.
 Hover, tap or focus an icon — diet, growth and notes appear in the panel below.	아이콘에 마우스를 올리거나 누르면 아래에 자세한 정보가 나옵니다. Tab 키로 아이콘을 선택해도 볼 수 있습니다.
@@ -332,8 +332,8 @@ On the {}, choose '{}'. Putting in {} {} gives {} {}.	{}에서 '{}'를 고르세
 On the {}, choose '{}'. {} {} fills {} {}, at 4 mL each.	{}에서 '{}'를 고르세요. {} {}를 넣으면 {} {}개가 나오고, 하나당 4 mL입니다.
 On the {}, choose '{}'. {} {} makes {} pills undiluted, and about {} pills diluted to {} purity.	{}에서 '{}'를 고르세요. {} {}를 넣으면, 희석하지 않았을 때 {}알이 나옵니다. 순도 {}로 희석하면 약 {}알입니다.
 On the {}, choose '{}'. {} {} makes {} pills, and each pill is 5 mL.	{}에서 '{}'를 고르세요. {} {}를 넣으면 {}알이 나오고, 한 알은 5 mL입니다.
-On the {}, hold 40–49°C. {} {} reacts at about 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}에서 40~49°C를 유지하세요. {} {}는 초당 약 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
-On the {}, hold 44–46°C. {} reacts at 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}에서 44~46°C로 맞추세요. {}는 초당 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
+On the {}, hold 40–49°C. {} {} reacts at about 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}에서 40–49°C를 유지하세요. {} {}는 초당 약 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
+On the {}, hold 44–46°C. {} reacts at 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}에서 44–46°C로 맞추세요. {}는 초당 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
 Once installed they're stuck (needs a {}). Max 4 per machine, 250 credits in the shop. On the Chemist start the cartel gives 1 module a week if you meet the count and stay within 5 points under the purity target. The order below multiplies the wiki effects by the grade multiplier and the yield. If {} are scarce, install the first {} module first.	한 번 넣으면 빠지지 않습니다 ({} 필요). 기계당 최대 4개, 상점 250 크레딧. 화학자 시작에서는 개수를 채우고 순도가 목표보다 5포인트 이상 낮지 않으면, 카르텔이 매주 모듈 1개를 줍니다. 아래 순서는 위키 효과에 등급 배수와 수율을 곱한 값입니다. {}가 부족하면 {} 1번째를 먼저 넣으세요.
 One average rat eats ~950 kcal by day 10 (~25 cr of Pilk) for ~174 meat value → ~149 profit.	평균적인 쥐 한 마리는 10일째까지 약 950 kcal를 먹습니다. 필크 비용은 약 25크레딧이고 고기의 가치는 약 174크레딧입니다. 먹이값을 빼면 약 149크레딧이 남습니다.
 One {} module locks the target at 160°C. It will not stop at {}°C. Set the temperature with 2 modules.	{} 모듈 1개는 목표가 160°C로 고정됩니다. {}°C에서 멈추지 못하고 지나칩니다. 온도를 맞추려면 모듈 2개가 필요합니다.
@@ -720,3 +720,61 @@ Report an incorrect result or a missing step. Donations go through Buy Me a Coff
 The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	계산기는 무료입니다. 후원은 Buy Me a Coffee에서 받습니다. 이 사이트는 카드 번호를 보지 않습니다.
 Donate on Buy Me a Coffee	Buy Me a Coffee에서 후원
 Buy Me a Coffee QR code	Buy Me a Coffee QR
+Start a new batch	새 배치 시작
+Step done	이 단계 완료
+Process steps	공정 단계
+Temperatures compared (20–160°C)	온도 비교 (20–160°C)
+1 night	1밤
+{} nights	{}밤
+Power {} kJ	전력 {} kJ
+{} mL recovered	{} mL 회수
+Purity {}%	순도 {}%
+Losses from {}°C	{}°C부터 손실
+Boils from {}°C	{}°C부터 끓음
+Stops above {}°C	{}°C를 넘으면 멈춤
+Burns above {}°C	{}°C를 넘으면 탐
+Neutralize	중화
+Dry	말리기
+Cloth + filter	천 + 필터
+Add ingredients	재료를 넣으세요
+From {} × {}	{} {}개로
+{} vials	바이알 {}개
+{} pills	알약 {}알
+{} injectors	주사기 {}개
+Extract it	추출
+Check	확인
+About {} pills	알약 약 {}알
+Open it	개봉
+From {} × {} bottles	{} {}병으로
+Needs 1 {} module	{} 모듈이 1개 필요합니다
+The diluted pill count is an estimate.	희석한 알약 수는 추정치입니다.
+{} powder uses	화약 {}회분
+Mix	혼합
+Finish	마감
+Assemble	조립
+Clean	세척
+Under 45% purity is refused	순도 45% 미만은 거절됩니다
+Enter a round count	발수를 넣으세요
+For {} × {}	{} {}발에
+{} uses per 50 mL	50 mL당 {}회분
+Finished	완성
+Workbench	작업대
+Expected grade	예상 등급
+Best {}	권장 {}
+One less: {}	{} 하나 빼기
+One more: {}	{} 하나 더하기
+Row {}, column {}	{}행 {}열
+Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	만들 탄과 발수를 넣으세요. 순도·가열은 아래 장비를 따릅니다. 전자부품과 스크랩은 장전기에 올린 개수입니다.
+Before	하기 전
+After	끝난 뒤
+Total	합계
+The container before this step and after it.	이 단계를 하기 전과 끝난 뒤의 용기 안입니다.
+Microbes die once the mix is 40% alcohol or more.	알코올이 40% 이상이면 미생물이 죽습니다.
+Steps done	끝낸 단계
+Gear · click to view	장비 · 클릭해서 보기
+Growth stages · click to view	성장 단계 · 클릭해서 보기
+Prints and reloading · click to view	인쇄 · 장전 · 클릭해서 보기
+Click an icon and its details appear here.	아이콘을 누르면 자세한 정보가 여기에 나옵니다.
+The machine sits on the left, materials on the right. Click a step to see the instructions.	기계는 왼쪽, 재료는 오른쪽입니다. 단계를 누르면 방법이 나옵니다.
+Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	체크박스나 '이 단계 완료' 버튼을 누르면 단계가 끝난 것으로 표시됩니다. 체크박스를 다시 누르면 지워집니다.
+Click a step on the counter or in the list to see the instructions.	작업대 위의 그림이나 목록의 단계를 누르면 방법이 펼쳐집니다.
