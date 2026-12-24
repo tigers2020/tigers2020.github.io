@@ -1,14 +1,14 @@
 acid	Acide
 agewell	Casier Millésime
 alcohol	Alcool
-ammo_press	Ammo Reloading Press
+ammo_press	Presse de rechargement
 base	Basique
 basewater	Eau basique
 blender	Mixeur
 bloomberry	Floraisin
 caffeine	Caféine
 caffeine_pill	Caféine
-charcoal	Charcoal
+charcoal	Charbon
 chem_finisher	Poste de finition
 coffee_bean	Grains de café
 coffee_mush	Bouillie de grains de café
@@ -18,7 +18,7 @@ dream_dust	Poussière onirique
 dream_extract	Extrait onirique
 dream_mush	Bouillie onirique
 evaporator	Évaporateur
-extract	Extract
+extract	Extrait
 fat	Graisse/huile
 fillerweed	Pâlaitue
 g_cut	Produit coupé
@@ -30,7 +30,7 @@ g_starch	Poudre d'amidon
 g_street	Basique
 ghostwater	Eau spectrale
 gloomberry_wine	Vin de fauraisin
-gunpowder	Gunpowder
+gunpowder	Poudre
 gutterflow	Jus d'égout
 heating_plate	Plaque chauffante
 high_water	Eau raffinée
@@ -46,7 +46,7 @@ microbes	Microbes
 mini_alcohol	Mini bouteille d'alcool
 module	Module de chimie
 module_extractor	Extracteur de modules (basique)
-mush	Mush
+mush	Bouillie
 nightmare_cap	Amanite cauchemardesque
 nightmare_dust	Poussière cauchemardesque
 nightmare_mush	Bouillie cauchemardesque
@@ -56,7 +56,7 @@ nomore_injector	Zéromore
 nutrifruit	Nutrifruit
 phanta	Fantyl
 phanta_pill	Fantyl
-pipette	Precision Pipette
+pipette	Pipette de précision
 plant_matter	Matière végétale
 production_wine	Vin de table
 protein	Protéines
@@ -65,11 +65,11 @@ reducing	Agent réducteur
 reserve	Vin de réserve
 restricted_pack	Matériel chimique (interdit)
 rustwater	Eau-de-rouille
-saltpeter	Saltpeter
+saltpeter	Salpêtre
 scanner	Spectromètre (scanner chimique)
 solvent_module	Module de récupération de solvant évaporé
 stabilizer	Agent stabilisant
-sulfur	Sulfur
+sulfur	Soufre
 super_yeast	Super levure
 synthetic_yeast	Levure synthétique
 undrinkable	Tord-boyaux imbuvable

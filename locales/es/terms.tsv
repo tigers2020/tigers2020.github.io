@@ -1,14 +1,14 @@
 acid	Ácido
 agewell	Madurabién
 alcohol	Alcohol
-ammo_press	Ammo Reloading Press
+ammo_press	Prensa de recarga
 base	Base
 basewater	Aguabase
 blender	Mezcladora
 bloomberry	Bayaúva
 caffeine	Cafeína
 caffeine_pill	Pastilla de cafeína
-charcoal	Charcoal
+charcoal	Carbón
 chem_finisher	Estación de acabado
 coffee_bean	Granos de café
 coffee_mush	Pasta de granos de café
@@ -18,7 +18,7 @@ dream_dust	Onírica
 dream_extract	Extracto de amanita onírica
 dream_mush	Pasta de amanita onírica
 evaporator	Vaporizador
-extract	Extract
+extract	Extracto
 fat	Grasa/Aceite
 fillerweed	Borrajilla
 g_cut	Cortada
@@ -30,7 +30,7 @@ g_starch	Almidonada
 g_street	Aceptable
 ghostwater	Aguaspectral
 gloomberry_wine	Vino de malaúva
-gunpowder	Gunpowder
+gunpowder	Pólvora
 gutterflow	Aguarrón
 heating_plate	Placa calefactora
 high_water	Aguaclara
@@ -46,7 +46,7 @@ microbes	Bacterias
 mini_alcohol	Botellita de alcohol
 module	Módulo de equipamiento químico
 module_extractor	Extractor de módulos (básico)
-mush	Mush
+mush	Pasta
 nightmare_cap	Amanita sombría
 nightmare_dust	Vial de onírica sombría
 nightmare_mush	Pasta de amanita sombría
@@ -56,7 +56,7 @@ nomore_injector	Noplus
 nutrifruit	Nutrifruta
 phanta	Phanta
 phanta_pill	Phanta
-pipette	Precision Pipette
+pipette	Pipeta de precisión
 plant_matter	Materia vegetal
 production_wine	Cosechero
 protein	Proteínas
@@ -65,11 +65,11 @@ reducing	Agente reductor
 reserve	Reserva
 restricted_pack	Suministros químicos (acceso restringido)
 rustwater	Aguarrumbre
-saltpeter	Saltpeter
+saltpeter	Salitre
 scanner	Espectrómetro de composición (escáner químico)
 solvent_module	Módulo de recuperación de disolvente del vaporizador
 stabilizer	Agente estabilizante
-sulfur	Sulfur
+sulfur	Azufre
 super_yeast	Superlevadura
 synthetic_yeast	Levadura sintética
 undrinkable	Imbebible

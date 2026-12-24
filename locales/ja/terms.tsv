@@ -1,14 +1,14 @@
 acid	酸
 agewell	熟成装置
 alcohol	アルコール
-ammo_press	Ammo Reloading Press
+ammo_press	装弾プレス
 base	塩基
 basewater	ベースウォーター
 blender	ブレンダー
 bloomberry	ブルームベリー
 caffeine	カフェイン
 caffeine_pill	カフェイン錠剤
-charcoal	Charcoal
+charcoal	木炭
 chem_finisher	化学フィニッシャー
 coffee_bean	コーヒー豆
 coffee_mush	つぶしたコーヒー豆
@@ -18,7 +18,7 @@ dream_dust	ドリームダスト
 dream_extract	ドリームキノコのエキス
 dream_mush	つぶしたドリームキノコ
 evaporator	エバポレーター
-extract	Extract
+extract	エキス
 fat	脂肪分/油分
 fillerweed	フィラーウィード
 g_cut	希釈製品
@@ -30,7 +30,7 @@ g_starch	でん粉グレード
 g_street	路上基準
 ghostwater	ゴーストウォーター
 gloomberry_wine	グルームベリーワイン
-gunpowder	Gunpowder
+gunpowder	火薬
 gutterflow	ガターフロー
 heating_plate	加熱プレート
 high_water	高品質な水
@@ -46,7 +46,7 @@ microbes	微生物
 mini_alcohol	小型アルコール瓶
 module	化学備品モジュール
 module_extractor	モジュール取り出し機（基本）
-mush	Mush
+mush	つぶした素材
 nightmare_cap	ナイトメアキノコ
 nightmare_dust	「ナイトメアダスト」の小瓶
 nightmare_mush	つぶしたナイトメアキノコ
@@ -56,7 +56,7 @@ nomore_injector	Nomore
 nutrifruit	ニュートリフルーツ
 phanta	ファンタ
 phanta_pill	ファンタ
-pipette	Precision Pipette
+pipette	精密ピペット
 plant_matter	植物性物質
 production_wine	市販ワイン
 protein	タンパク質
@@ -65,11 +65,11 @@ reducing	還元剤
 reserve	レゼルヴ
 restricted_pack	化学用品（制限）
 rustwater	ラストウォーター
-saltpeter	Saltpeter
+saltpeter	硝石
 scanner	組成スペクトロメーター（化学スキャナー）
 solvent_module	エバポレーターモジュール（溶剤回収）
 stabilizer	安定剤
-sulfur	Sulfur
+sulfur	硫黄
 super_yeast	超酵母
 synthetic_yeast	合成酵母
 undrinkable	飲用不可

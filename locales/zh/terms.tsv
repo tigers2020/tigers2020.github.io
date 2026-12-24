@@ -1,14 +1,14 @@
 acid	酸
 agewell	催陈器
 alcohol	酒精
-ammo_press	Ammo Reloading Press
+ammo_press	弹药装填机
 base	碱
 basewater	基础水
 blender	搅拌机
 bloomberry	荧光莓
 caffeine	咖啡因
 caffeine_pill	咖啡因药片
-charcoal	Charcoal
+charcoal	木炭
 chem_finisher	化学制剂成型机
 coffee_bean	咖啡豆
 coffee_mush	咖啡豆糊
@@ -18,7 +18,7 @@ dream_dust	梦尘
 dream_extract	梦帽菇萃取液
 dream_mush	梦帽菇糊
 evaporator	蒸发器
-extract	Extract
+extract	萃取液
 fat	脂肪/油脂
 fillerweed	填料草
 g_cut	掺兑级
@@ -30,7 +30,7 @@ g_starch	淀粉级
 g_street	街头标准
 ghostwater	幽灵水
 gloomberry_wine	阴光莓果酿
-gunpowder	Gunpowder
+gunpowder	火药
 gutterflow	沟渠水
 heating_plate	加热板
 high_water	优质水
@@ -46,7 +46,7 @@ microbes	微生物
 mini_alcohol	小瓶酒精
 module	化学设备模组
 module_extractor	模组提取器（基础）
-mush	Mush
+mush	糊
 nightmare_cap	梦魇帽菇
 nightmare_dust	一小瓶“梦魇尘”
 nightmare_mush	梦魇帽菇糊
@@ -56,7 +56,7 @@ nomore_injector	奥克莫吸
 nutrifruit	营养果
 phanta	芬太
 phanta_pill	芬太
-pipette	Precision Pipette
+pipette	精密移液管
 plant_matter	植物质
 production_wine	量产酒液
 protein	蛋白质
@@ -65,11 +65,11 @@ reducing	还原剂
 reserve	臻品窖藏
 restricted_pack	化学用品（管制）
 rustwater	铁锈水
-saltpeter	Saltpeter
+saltpeter	硝石
 scanner	成分光谱仪（化学扫描仪）
 solvent_module	蒸发器溶剂回收模组
 stabilizer	稳定剂
-sulfur	Sulfur
+sulfur	硫
 super_yeast	超级酵母
 synthetic_yeast	合成酵母
 undrinkable	难以下咽

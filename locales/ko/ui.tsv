@@ -1,11 +1,11 @@
 +1 fruit module	열매 +1 모듈
-+17 g/night. Average + full feed ≈407 g on night 10 (peak). 400 g = one Raw Meat (Standard).	+17 g/밤. 유전 형질이 평균 수준이고 먹이를 충분히 주면 10일째 약 407 g입니다(최대). 400 g이면 보통 생고기 1개입니다.
-+75 g/night when Hunger ≥400 (× Growth Rate). Average genes ≈155 g on day 2.	허기가 400 이상이면 밤마다 75 g이 늘고, 성장률 배율을 적용합니다. 유전 형질이 평균 수준이면 2일째 약 155 g입니다.
+Gains 17 g a night. With average genes and enough food, it peaks at about 407 g on day 10. 400 g usually gives one Raw Meat (Standard).	밤마다 17 g씩 늡니다. 유전 형질이 평균이고 먹이가 충분하면 10일째에 약 407 g으로 가장 무겁습니다. 400 g이면 보통 생고기 1개가 나옵니다.
+Gains 75 g a night (× Growth Rate) while Hunger is 400 or higher. With average genes, it weighs about 155 g on day 2.	허기 수치가 400 이상이면 밤마다 75 g × 성장률만큼 늡니다. 유전 형질이 평균이면 2일째에 약 155 g입니다.
 0	0개
 With 0 AgeWells, bottles age on a shelf. With 1 or more, they age in an AgeWell. Energy use is calculated per machine.	에이지웰이 0대이면 선반에서 숙성합니다. 1대 이상이면 설정한 기간 동안 에이지웰에서 숙성합니다. 에너지 사용량은 병 수와 관계없이, 기계 대수와 숙성 밤 수로 계산합니다.
-0 is a shelf. 1 or more spends those nights in an AgeWell. Power is once per machine.	0이면 선반에서 숙성합니다. 1 이상이면 설정한 기간 동안 에이지웰에서 숙성합니다. 에너지 사용량은 병 수와 관계없이, 기계 대수와 숙성 밤 수로 계산합니다.
-0 locks 99°C and 1 locks 160°C. From 2 you set the temperature. 3 and 4 heat 4× and 16×. Phanta needs at least 1.	0개는 99°C, 1개는 160°C에 고정됩니다. 2개부터 온도를 맞춥니다. 모듈 3개와 4개를 달면 가열 속도가 각각 4배와 16배가 됩니다. 판타는 1개 이상이 필요합니다.
-0 to 4 modules keep 65, 80, 90, 95, then 100%.	0~4개면 수율이 65·80·90·95·100%입니다.
+With 0, bottles age on a shelf. With 1 or more, they age in an AgeWell. Energy use is counted per machine, not per bottle.	0이면 선반에서, 1 이상이면 에이지웰에서 숙성합니다. 에너지 사용량은 병 수와 관계없이 기계 대수와 밤 수로 계산합니다.
+With no modules the temperature is fixed at 99°C, and with one at 160°C. From two modules on you can set it yourself, and three or four heat 4 or 16 times as fast. Phanta needs at least one.	모듈이 없으면 99°C, 1개면 160°C로 고정됩니다. 2개부터 온도를 직접 맞출 수 있고, 3개와 4개는 가열 속도가 4배와 16배입니다. 판타를 만들려면 1개 이상 필요합니다.
+With 0, 1, 2, 3 or 4 modules, you keep 65, 80, 90, 95 or 100%.	모듈이 0·1·2·3·4개일 때 수율은 65·80·90·95·100%입니다.
 0 uses 50% of the mush. For a DNA-edited cap, enter the extract mL scanned after heating.	0이면 머시의 50%입니다. DNA를 바꾼 캡은 가열 후 스캔한 추출물 mL를 넣으세요.
 10 cr · power 2	10크레딧 · 발효 능력 2
 10mm frame	10mm 프레임
@@ -21,23 +21,23 @@ With 0 AgeWells, bottles age on a shelf. With 1 or more, they age in an AgeWell.
 50–78°C · legal	50–78°C · 합법
 A 2nd {} module alone doesn't raise the grade (97% is still Pharma). Install the 2nd and 3rd back to back.	{} 2번째만으로는 등급이 오르지 않습니다(97% = 여전히 제약 등급). 2·3번째는 연달아 넣으세요.
 A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned after heating in 'Measured {}' and the count uses that.	DNA를 바꾼 캡은 {}이 {}의 50%와 달라질 수 있습니다. 가열 후 스캔한 mL를 '{} 실측'에 넣으면 그 값으로 개수를 셉니다.
-A Mouse Trap (50 cr) with Processed Cheese has a 50% nightly catch (ages 3–7). Empty traps are 1%. The trap uses up the cheese when it catches a rat. If it misses, there's still a 25% chance the cheese is used up.	쥐덫(50크레딧)에 가공 치즈를 넣으면 밤마다 50% 확률로 생후 3~7일 쥐를 잡습니다. 빈 덫은 1%입니다. 쥐를 잡으면 치즈가 사라지고, 놓치면 25% 확률로 치즈가 사라집니다.
-A current converter starts at 1.5. Each electronic part takes off 0.1, up to 5.	전류 변환기 기본 1.5. 전자 부품 하나마다 0.1씩 내려가고, 최대 5개입니다.
-A current converter starts at 1.5. Fermentation itself uses no power.	전류 변환기 기본 1.5. 발효 자체는 전력을 쓰지 않습니다.
-A fan-made calculator. It gathers the amounts for chemistry, brewing and hydroponics, and the step guides for junker, aquafarmer, rat wrangler and gunsmith. This is not an official site. Figures follow game version 1.0.0.12 and can change with a game patch.	팬이 만든 계산기입니다. 화학·양조·수경 재배 계산기와 고물 처리·양식·쥐 사육·총기 제작 공략을 한곳에 모았습니다. 공식 사이트가 아닙니다. 수치는 게임 버전 1.0.0.12 기준이며, 게임 패치로 달라질 수 있습니다.
+A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	쥐덫(50크레딧)에 가공 치즈를 넣으면 밤마다 50% 확률로 생후 3~7일 된 쥐가 잡힙니다. 미끼가 없으면 1%입니다. 쥐가 잡히면 치즈가 사라지고, 잡히지 않아도 25% 확률로 사라집니다.
+A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	전류 변환기의 단가는 기본 1.5입니다. 전자 부품 1개마다 0.1씩 내려가고, 최대 5개까지 달 수 있습니다.
+The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	기본값 1.5는 전류 변환기의 기본 단가입니다. 발효 자체에는 전력이 들지 않습니다.
+A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	팬이 만든 사이트입니다. 화학·양조·수경 재배 계산기와 고물상·양식업자·쥐 사육사·총기공 가이드를 모았습니다. 공식 사이트가 아닙니다. 따로 적지 않은 수치는 게임 버전 1.0.0.12 기준이며, 패치로 달라질 수 있습니다.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	먹이를 먹은 성체 암컷은 매일 밤 15% 확률로 알을 낳습니다. 먹이를 먹은 수컷이 있으면 수정되고 다음 날 치어가 됩니다. 번식용 개체는 마킹 펜으로 표시하고, 자동 도축에서 번식 개체 유지를 켜세요.
-A frame is not a gun yet. Magazines and other prints will not assemble it. Print quality carries into base stats.	프레임만으로는 총이 아닙니다. 탄창·개머리판 등 다른 출력물은 조립에 쓸 수 없습니다. 인쇄 품질이 기본 스탯에 남습니다.
+A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	프레임만으로는 총이 아니며, 탄창 같은 다른 인쇄품으로는 완성할 수 없습니다. 인쇄 품질은 총의 기본 스탯에 반영됩니다.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	허가증이 있으면 해당 등급의 총과 탄약은 밀수품으로 취급되지 않지만, 밀수품 할증은 절반만 적용됩니다. 허가증을 진열장에 놓으면 총기를 사려는 손님이 찾아올 확률이 높아집니다.
 A {} with 0 modules only reaches 99°C, so you cannot make {}. Install at least 1 module.	{} 모듈이 0개이면 99°C까지만 올라가서 {}를 만들 수 없습니다. 모듈이 1개 이상 필요합니다.
 The {} with {} installed modules can reach up to {} purity. A clean batch can reach {} at 99% with three finisher modules.	{} 모듈이 {}개이면 장비 기준 최대 순도는 {}입니다. 불순물이 없는 혼합물은 모듈 3개로 {} 등급(99%)에 도달하고, 모듈 4개면 장비 오염으로 빠지는 순도가 없습니다.
 About	소개
-About this fan site	소개
-About {} to evaporate. A {} removes up to {} a night. That takes {} nights.	증발할 액체가 약 {}입니다. {}는 하룻밤에 {}까지입니다. {}박이 필요합니다.
+About this fan site	팬 사이트 소개
+About {} to evaporate. A {} removes up to {} a night. That takes {} nights.	증발시킬 액체는 약 {}입니다. {}는 하룻밤에 최대 {}까지 처리하므로 {}밤이 걸립니다.
 Ad	광고
-Add only {} {}. Use just one of them, 1 mL at a time, and scan each time. If it overflows, add the same amount of the other. They cancel equally, up to 10% a second and at least 1 mL.	{} {}만 넣으세요. 둘 중 하나만 쓰고, 1 mL씩 넣은 뒤 매번 성분 분석기로 확인하세요. 산이나 염기를 너무 많이 넣었다면, 초과한 양만큼 다른 쪽을 넣어 중화하세요. 같은 양만큼 지워지고, 초당 최대 10%, 최소 1 mL입니다.
-Add {} of about {}. Add a little at a time until {} reads 0. Whatever is left stops that much {} from reacting.	{}을 약 {} 넣으세요. {}가 0이 될 때까지 조금씩 넣습니다. 남아 있으면 그 양만큼 {}는 반응하지 못합니다.
+Add only {} {}, 1 mL at a time, and scan after each addition. Use just one of the two. If you add too much, cancel the excess with the same amount of the other. They react one to one, up to 10% a second and at least 1 mL.	{} {}만 넣으세요. 둘 중 하나만 1 mL씩 넣고, 넣을 때마다 성분 분석기로 확인하세요. 너무 많이 넣었다면 초과한 양만큼 다른 쪽을 넣어 중화하세요. 둘은 같은 양씩 사라지며, 초당 최대 10%, 최소 1 mL씩 반응합니다.
+Add {}, about {} in total. Add it a little at a time until {} reads 0. Whatever is left keeps the same amount of {} from reacting.	{}을 약 {} 넣으세요. {}가 0이 될 때까지 조금씩 넣습니다. 남아 있으면 그 양만큼 {}는 반응하지 못합니다.
 Add {} {} a little at a time, and scan after each addition.	{} {}를 조금씩 넣고, 넣을 때마다 스캔하세요.
-Add {} {}, 1 mL at a time, and scan after each addition. Use only one of them. If it overflows, add the same amount of the other. They cancel equally, up to 10% a second and at least 1 mL.	{} {}를 1 mL씩 넣고, 넣을 때마다 성분 분석기로 확인하세요. 둘 중 하나만 쓰세요. 산이나 염기를 너무 많이 넣었다면, 초과한 양만큼 다른 쪽을 넣어 중화하세요. 같은 양만큼 지워지고, 초당 최대 10%, 최소 1 mL입니다.
+Add {} {}, 1 mL at a time, and scan after each addition. Use only one of the two. If you add too much, cancel the excess with the same amount of the other. They react one to one, up to 10% a second and at least 1 mL.	{} {}를 1 mL씩 넣고, 넣을 때마다 성분 분석기로 확인하세요. 둘 중 하나만 쓰세요. 너무 많이 넣었다면 초과한 양만큼 다른 쪽을 넣어 중화하세요. 둘은 같은 양씩 사라지며, 초당 최대 10%, 최소 1 mL씩 반응합니다.
 Add {} {}. That is 0.75× the {}. If you use {} instead, add 0.25× the {} and heat to at least 80°C. The yield is then 12.5%.	{} {}를 넣으세요. {}의 0.75배입니다. 물로 하려면 {}을 {}의 0.25배로 넣고 80°C 이상으로 올리세요. 그때 수율은 12.5%입니다.
 Add {} {}. That is 0.75× the {}. You cannot remove the excess.	{} {}를 넣으세요. {}의 0.75배입니다. 넘치면 빼낼 수 없습니다.
 Add {} {}. That is 1:1 with the {}. Too little lowers the yield, and you cannot remove the excess.	{} {}를 넣으세요. {}과 1:1입니다. 모자라면 수율이 떨어지고, 넘치면 빼낼 수 없습니다.
@@ -46,14 +46,14 @@ Add {} {}. That is 5× the {}, so the yield is 50%. A {} is only 70% {}, so pour
 Add {} {}. That is 5× the {}.	{} {}를 넣으세요. {}의 5배입니다.
 Adolescent	청소년
 Adult	성체
-Adult 1,400 g (day 10) · elder 2,400 g (day 18) · old age day 36	성어 1,400 g (10일) · 노령 2,400 g (18일) · 노환 36일
-Adult 3,500 g (day 18) · elder 5,000 g (day 34) · old age day 80	성어 3,500 g (18일) · 노령 5,000 g (34일) · 노환 80일
+Adult 1,400 g (day 10) · elder 2,400 g (day 18) · old age day 36	10일째 성체 1,400 g · 18일째 노령 2,400 g · 36일째부터 노환 판정
+Adult 3,500 g (day 18) · elder 5,000 g (day 34) · old age day 80	18일째 성체 3,500 g · 34일째 노령 5,000 g · 80일째부터 노환 판정
 Adult 450 g (day 10) · elder 600 g (day 16) · old age day 33	10일째 성체 450 g · 16일째 600 g · 33일째부터 노환 판정
 Adult 450 g (day 8) · elder 600 g (day 13) · old age day 27	8일째 성체 450 g · 13일째 600 g · 27일째부터 노환 판정
-On a successful search, a Wire Cutter has a 10% chance to add Wire, and a Screwdriver has a 10% chance to add Metal Screws. A Crowbar helps clear debris and pry things open.	전리품을 얻은 수색에서는 와이어 커터로 전선을, 드라이버로 나사를 각각 10% 확률로 더 얻을 수 있습니다. 지렛대는 잔해나 막힌 입구를 여는 데 씁니다.
+When a search finds something, a Wire Cutter has a 10% chance to add Wire, and a Screwdriver a 10% chance to add Metal Screws. A Crowbar clears debris and pries things open.	전리품을 찾은 수색에서 와이어 커터는 전선을, 드라이버는 나사를 각각 10% 확률로 하나 더 줍니다. 지렛대는 잔해를 치우거나 막힌 입구를 여는 데 씁니다.
 After blending, enter the '{}' line from the {} as 'Measured'. Don't enter the container total.	블렌딩 후 {}의 '{}' 줄 값을 '실측'에 넣으면 추정 대신 그 값으로 계산합니다. 용기 총량을 넣으면 안 됩니다.
-You get five search attempts per visit by default. Pack a Flashlight, Scav Scanner, Plasma Cutter, Wire Cutter, and Screwdriver in a Toolbox before you leave. A Flashlight lowers injury risk. A Scav Scanner can add extra loot. A Plasma Cutter increases scrap.	영업이 끝난 뒤 손전등(부상 감소), 폐품 스캐너(전리품 추가), 플라즈마 절단기(스크랩 +10%), 와이어 커터, 드라이버를 공구 상자에 넣고 폐기장으로 가세요. 기본 시도는 5회입니다.
-After the reaction finishes, strain through the {} with {}, then {}. You get {} of about {}.	반응이 끝난 뒤에 {}에 {}을 넣고 거른 다음, {}로 거르세요. 그러면 {}이 약 {} 나옵니다.
+After hours, put a Flashlight (fewer injuries), Scav Scanner (extra loot), Plasma Cutter (+10% scrap), Wire Cutter and Screwdriver in a Toolbox and go to the dump. You get five searches per visit by default.	영업이 끝나면 손전등(부상 감소), 폐품 스캐너(전리품 추가), 플라즈마 절단기(스크랩 +10%), 와이어 커터, 드라이버를 공구 상자에 넣고 폐기장으로 가세요. 기본으로 5번 뒤질 수 있습니다.
+After the reaction finishes, strain through the {} with {}, then {}. This leaves {}, about {}.	반응이 끝난 뒤에 {}에 {}을 넣고 거른 다음, {}로 거르세요. 그러면 {}이 약 {} 나옵니다.
 After the reaction, strain through the {} with {}, then {}.	반응이 끝난 뒤에 {}에 {}을 넣고 거른 다음, {}로 거르세요.
 After the reaction, strain through the {} with {}, then {}. About {} of {} is removed.	반응이 끝난 뒤에 {}에 {}을 넣고 거른 다음, {}로 거르세요. {}이 약 {} 빠집니다.
 AgeWell efficiency	에이지웰 효능
@@ -63,47 +63,47 @@ Aging	숙성
 Aging and power	숙성과 전력
 Alcohol only	알코올만
 Always female. Caviar / sturgeon roe. Surgery tools can take eggs from a living fish.	철갑상어는 모두 암컷입니다. 수술 도구로 살아 있는 개체에서 알을 채취할 수 있습니다.
-Always locks to Gloomberry Wine. The wiki lists no price — set the synthetic cost yourself.	합성 효모를 사용하면 ‘글룸베리’ 와인이 만들어집니다. 위키에 가격이 없어 단가는 직접 넣으세요.
+Always makes Gloomberry Wine. The wiki lists no price for Synthetic Yeast, so enter what you paid.	항상 글룸베리 와인이 됩니다. 위키에 합성 효모의 가격이 없으니 비용을 직접 입력하세요.
 Amounts	넣을 양
 An unmodded {} loses 35%. Check the module count matches your setup.	{} 모듈 0개는 35%를 잃습니다. 설정이 실제와 같은지 확인하세요.
 Aquafarmer	양식업자
-Assemble frames with Gun Parts	총기 부품으로 프레임을 조립
+Assemble frames with Gun Parts	총기 부품으로 프레임 완성하기
 Auto loom	직조
-Auto loom is Kotton machines only. Each is performance -50 and efficiency -100. One is enough to make fabric.	직조는 코튼 기계만. 1개당 성능 -50, 효능 -100. 천은 하나면 바뀝니다.
-Base Dream Cap. Neutralizer → Meal Cap; Nightmare module → Nightmare Cap (perf/eff penalties).	기본 드림 캡. 중화 모듈이면 식사 캡, 악몽 모듈이면 악몽 캡(성능·효능 패널티).
-Base Kotton fiber. Auto loom turns it into fabric (−50 perf, −100 eff).	기본은 코튼 섬유. 오토룸이 있으면 천으로 바뀌고 성능 −50, 효능 −100.
+Auto Looms only work on Kotton machines. Each one gives performance −50 and efficiency −100. One is enough to make fabric.	직조 모듈은 코튼 재배기에서만 씁니다. 1개당 성능 −50, 효능 −100입니다. 1개만 달아도 천이 나옵니다.
+Grows Dream Caps. A Neutralizer module turns them into Meal Caps, and a Nightmare module into Nightmare Caps, which lowers performance and efficiency.	기본은 드림 캡입니다. 중화 모듈을 달면 식사 캡, 나이트메어 모듈을 달면 나이트메어 캡이 나옵니다. 나이트메어 모듈은 성능과 효능을 낮춥니다.
+Grows Kotton fiber. An Auto Loom module turns it into fabric, with −50 performance and −100 efficiency.	기본은 코튼 섬유입니다. 직조 모듈(오토룸)을 달면 천이 나오고, 성능이 50, 효능이 100 낮아집니다.
 Before heating, add {} {}. That is 1/8 of the {}. What is left comes out later in the {}.	가열하기 전에 {} {}를 넣으세요. {}의 1/8입니다. 남은 양은 나중에 {}에서 빠집니다.
 Bioreactor · power 2	바이오리액터 · 발효 능력 2
 Blend the caps into mush, process the extract, and package it in vials. Modules affect yield and maximum purity.	블렌더로 갈아 머시를 만든 다음, 증발기로 남은 액체를 제거하고 화학 마감기로 바이알에 담습니다. 장비 모듈이 손실과 최대 순도를 바꿉니다.
 This profit estimate applies to later harvests. The first harvest also includes the 40-credit seed cost.	두 번째 수확부터 적용되는 이익입니다. 첫 수확에는 씨앗값 40크레딧이 듭니다.
-BloomBerry. First harvest includes the 40 cr seed; later profit assumes the bush stays.	블룸베리. 첫 수확에는 씨앗값 40크레딧이 듭니다. 이후 이익은 두 번째 수확부터 적용됩니다.
-Born at 5 g with 125 Hunger. First night already gains +75 g as Juvenile.	출생 5 g, 허기 125. 첫날 밤이 지나면 새끼 단계로 넘어가며 75 g이 붙습니다.
+Grows BloomBerries. The first harvest also pays for the 40-credit seed; the profit shown is for the harvests after that, from the same bush.	블룸베리를 키웁니다. 첫 수확에는 씨앗값 40크레딧이 들고, 표시된 이익은 두 번째 수확부터의 값입니다.
+Born at 5 g with 125 Hunger. After the first night it becomes a juvenile and gains 75 g.	태어날 때 무게는 5 g, 허기 수치는 125입니다. 첫날 밤이 지나면 새끼 단계가 되면서 75 g이 늡니다.
 Bottles	병 수
-Branch dream-line extract into Nightmare. Purity uses the same equipment rules as Dream.	드림 캡 추출물을 나이트메어 더스트 공정에 사용합니다. 순도 계산에는 같은 장비 규칙이 적용됩니다.
-Breed rats in a cage for meat. The start kit is an Animal Cage (with feed dispenser), three pairs, a Meat Cleaver, labeler, immunity serum and Nutrifruit.	케이지에서 쥐를 키워 고기로 팝니다. 시작 키트는 동물 케이지(사료 디스펜서 포함), 암수 3쌍, 고기 식칼, 라벨러, 면역 혈청, 뉴트리프루트입니다.
+Use dream cap extract to make Nightmare Dust. Purity follows the same equipment rules.	드림 캡 추출물을 나이트메어 더스트 공정에 사용합니다. 순도 계산에는 같은 장비 규칙이 적용됩니다.
+Breed rats in a cage and sell the meat. You start with an Animal Cage (with a feed dispenser), three pairs of rats, a Meat Cleaver, a labeler, Immunity Serum and Nutrifruit.	케이지에서 쥐를 키워 고기를 팝니다. 사료 급이기가 달린 동물 케이지, 쥐 암수 3쌍, 고기 식칼, 라벨러, 면역 혈청, 뉴트리프루트를 가지고 시작합니다.
 Breeds. Meat in the diet speeds growth by about 25%. Industrial Feed alone can slow growth by up to 25%. If Gutterflow Pellets make up more than 25% of a regular tilapia's diet, its meat drops to Trash Grade.	번식합니다. 먹이에 고기를 섞으면 성장 속도가 약 25% 빨라집니다. 산업 사료만 주면 최대 25% 느려집니다. 일반 틸라피아는 전체 먹이 중 거터플로 펠릿 비중이 25%를 넘으면 살코기가 쓰레기 등급으로 떨어집니다.
 Brewing berry bush	양조용 베리 나무
 Brewing recipes	양조 레시피
 Bucket	버킷
-Butcher	도축
+Butcher	도축하기
 Butcher and sell	도축과 판매
-Buy from Dr. Jackson (50% if you lack one). No roll on injury/empty searches. Only one scanner counts. Fits in a Toolbox.	잭슨 박사에게서 삽니다. 미보유 시 진열 확률 50%. 다쳤거나 전리품을 얻지 못한 수색에는 효과가 없습니다. 스캐너는 하나만 적용됩니다. 공구 상자에 넣어도 됩니다.
-Buyers · dump	손님 · 덤프
+Dr. Jackson sells it; if you don't own one, it is in stock 50% of the time. It does nothing on searches that end in injury or find nothing. Only one scanner counts, and it works from inside a Toolbox.	잭슨 박사가 팝니다. 가지고 있지 않으면 50% 확률로 진열됩니다. 다치거나 아무것도 찾지 못한 수색에는 효과가 없습니다. 스캐너는 하나만 적용되고, 공구 상자에 넣어도 됩니다.
+Customers · dump	손님 · 폐기장
 Caffeine feedstock	카페인 원료
 Caffeine in each bean	커피 원두 1개당 카페인
-Cage, rats and food	케이지에 쥐와 먹이
+Check the cage, rats and food	케이지와 쥐, 먹이 확인하기
 Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	화학 제품의 제조량과 예상 가치를 계산하고, 양조와 수경 재배의 이익을 비교하세요. 고물 처리·양식·쥐 사육·총기 제작 공략도 볼 수 있습니다.
 Calories split into large, normal, small, and tiny fillets. If at least 25 kcal remain, you get one Fish Scrap. Use the knife on the live fish, then on the carcass to get fillets. Gutter Tilapia still cleans the water and returns less meat.	열량에 따라 대형·보통·소형·초소형 필레가 나오고, 25 kcal 이상 남으면 생선 찌꺼기 1개입니다. 살아 있는 물고기를 도축한 뒤 손질해 필레를 얻으세요. 거터 틸라피아는 물을 정화하지만 얻는 살코기의 양은 적습니다.
-Cancel leftover {} with the same amount of {}. Extra {} is removed by the same amount of {}. After the reaction, filter the debris with {}.	남은 {}은 같은 양의 {}로 지우세요. {}를 더 넣었으면 같은 양의 {}으로 지우세요. 찌꺼기는 반응이 끝난 뒤에 {}으로 거르세요.
+Neutralize any leftover {} with the same amount of {}. If you added too much {}, neutralize it with the same amount of {}. After the reaction, filter out the debris with {}.	남은 {}은 같은 양의 {}로 중화하세요. {}를 너무 많이 넣었으면 같은 양의 {}으로 중화하세요. 찌꺼기는 반응이 끝난 뒤에 {}으로 거르세요.
 Carnivore	육식
 Carnivore. Charges its RAS battery and adjacent batteries each night.	육식. 매일 밤 자기 RAS 배터리와 인접 배터리를 충전합니다.
-Catch & feed tips	포획·먹이 팁
+Catching and feeding	포획과 먹이
 Check berries with a magnifying glass, put them in the bottle, and fill to at least 749 mL. One water ration is 750 mL.	확대경으로 베리 상태를 본 뒤 병에 넣고, 749 mL 이상이 되도록 물을 채웁니다. 물 배급 한 통은 750 mL입니다.
 Check ingredients, containers, droppers and machine surfaces with the {}; discard contaminated bottles.	재료·용기·드로퍼·기계 표면까지 모두 {}로 확인하고, 오염된 병은 버리세요.
 Check leftovers	잔여 확인
-Check the 3D Printer, seat an Energy Cell, then insert a chip — it picks the product, materials and modules. Starters can be Shabby with stuck Eco + Corrupted modules.	3D 프린터 상태를 보고 에너지 셀을 넣으세요. 칩이 제품·재료·필요 모듈을 정합니다. 시작 프린터는 상태가 조악하고, 절약 모듈과 손상 모듈이 박혀 있을 수 있습니다.
+Check the 3D Printer's condition and insert an Energy Cell. The chip decides the product, the materials and the modules you need. Your first printer may be shabby, with Eco and Corrupted modules stuck inside.	3D 프린터의 상태를 확인하고 에너지 셀을 넣으세요. 어떤 제품을 만들고 재료와 모듈이 무엇이 필요한지는 칩에 따라 정해집니다. 처음 받는 프린터는 조악한 상태이고, 절약 모듈과 손상된 모듈이 끼어 있을 수 있습니다.
 Chemistry calculator and guide	화학 계산기와 제조 공정
-Clear leftover acid	남은 산 지우기
+Neutralize leftover acid	남은 산 중화하기
 Select a crop to see its expected harvest. Select Help again, or select a crop, to return to the comparison.	작물 아이콘을 누르면 예상 수확량을 볼 수 있습니다. 도움말 카드를 다시 누르거나 작물을 고르면 비교로 돌아갑니다.
 Select a machine to configure its modules. Place the modules in the bay and edit their numbers. Those settings apply to every recipe that uses it.	장비 아이콘을 누르면 모듈 배치와 수치를 바꿀 수 있습니다. 바꾼 설정은 모든 제품의 공정 계산에 적용됩니다.
 Select a machine to configure its modules.	기계 아이콘을 누르면 모듈 칸이 열립니다.
@@ -113,53 +113,53 @@ Select a yeast to see its estimated profit. Select Help again, or select a yeast
 Click an icon to open that calculator — a short process summary sits below.	제품 아이콘을 누르면 해당 제품의 계산기와 공정 요약이 표시됩니다.
 Close	닫기
 Use harvested Coffee Beans to make Caffeine Pills at the chemistry workbench.	수확한 커피 원두는 화학 작업대에서 카페인 알약 원료로 쓸 수 있습니다.
-Coffee bean harvest. Use the beans to make Caffeine Pills at the chemistry workbench.	수확한 커피 원두. 화학 작업대에서 카페인 알약 원료로 쓸 수 있습니다.
+Grows coffee beans, which you can turn into Caffeine Pills at the chemistry workbench.	커피 원두를 수확합니다. 화학 작업대에서 카페인 알약 원료로 쓸 수 있습니다.
 Coffee beans → pills	커피콩 → 알약
-Confirm six rats and the Livestock Feed Dispenser in the cage. The default target is about 85% full (about 425 of 500). Growth slows when Hunger drops below 400.	케이지에 쥐 6마리와 급이기를 확인하세요. 급이기의 기본 목표 수치는 85%(500 중 약 425)입니다. 허기 수치가 400 미만이면 성장이 느려집니다.
-Confirm three pairs and mark keepers with the Marking Pen. Mature from day 3. Pregnancy lasts 3 nights; litter about 3 (±1).	암수 3쌍인지 보고, 남길 번식쌍에 마킹 펜을 쓰세요. 생후 3일부터 번식할 수 있습니다. 임신은 3밤, 한 배에 약 3마리(±1)입니다.
+Check that the cage has six rats and a Livestock Feed Dispenser. The dispenser's default target is 85% (about 425 of 500). Growth slows when Hunger drops below 400.	케이지에 쥐 6마리와 급이기가 있는지 확인하세요. 급이기의 기본 목표는 85%(500 중 약 425)입니다. 허기 수치가 400 아래로 떨어지면 성장이 느려집니다.
+Check that you have three pairs, and mark the ones you'll keep with the Marking Pen. Rats can breed from day 3. Pregnancy lasts 3 nights, with a litter of about 3 (±1).	암수 3쌍이 맞는지 보고, 남길 번식쌍을 마킹 펜으로 표시하세요. 생후 3일부터 번식할 수 있습니다. 임신 기간은 3밤이고, 한 번에 약 3마리(±1)를 낳습니다.
 Contact	문의
-Control crowding and hygiene	밀도·위생 관리
-Could not send. Try again.	보내지 못했습니다. 다시 시도해 주세요.
-Select a crop to compare yield and profit. Open Help for module, health, and energy tips.	작물 아이콘을 눌러 수확량과 이익을 비교하세요. 도움말에서 모듈·건강·전기료 계산법을 볼 수 있습니다.
+Control crowding and hygiene	밀집도와 위생 관리하기
+Your message couldn't be sent. Please try again.	보내지 못했습니다. 다시 시도해 주세요.
+Click a crop to compare harvest and profit. Help explains modules, health and power.	작물 아이콘을 눌러 수확량과 이익을 비교하세요. 도움말에서 모듈·건강·전기료 계산법을 볼 수 있습니다.
 Crop modules	작물 모듈
 Crops · click to view	작물 · 클릭해서 보기
-Cuts: 400→200→100→50 g. Diseased rats butcher at 75% weight. Never put rat meat in the cage or dispenser (prions).	도축: 400→200→100→50 g 순. 병든 쥐는 무게 75%로 계산. 쥐고기를 사료 급이기나 케이지에 넣지 마세요. 프리온이 옮을 수 있습니다.
+Meat is cut into 400, 200, 100 and 50 g pieces. Diseased rats count as 75% of their weight. Never put rat meat in the cage or the dispenser, because it can spread prions.	고기는 400, 200, 100, 50 g 조각으로 나옵니다. 병든 쥐는 무게의 75%로 계산합니다. 쥐고기를 급이기나 케이지에 넣지 마세요. 프리온이 옮을 수 있습니다.
 Day 0 · no breeding	0일 · 번식 불가
-Day 11+ · losing weight	11일+ · 감량
+Day 11 on · losing weight	11일부터 · 체중 감소
 Days 1–2 · no breeding	1–2일 · 번식 불가
 Days 3–4 · can mate	3–4일 · 번식 가능
 Days 5–10 · butcher window	5–10일 · 도축 구간
 Detox injector	해독 주사기
-Different tool bonuses roll separately; duplicate Flashlights/Scanners still count once.	도구별로 추가 보상을 받을지 따로 판정합니다. 손전등이나 스캐너를 여러 개 들어도 한 번만 적용됩니다.
-Diluted pill count is an estimate from the '1 pill = 0.5 mL mixture' rule. Guides don't say what to dilute with.	희석 알약 수는 '알약 1개 = 혼합물 0.5 mL' 규칙에서 계산한 추정치. 희석 재료·방법은 가이드에 명시 없음.
+Each tool rolls for its bonus separately. Carrying two Flashlights or two scanners has no extra effect.	보너스 확률은 도구마다 따로 적용됩니다. 손전등이나 스캐너를 여러 개 들어도 효과는 한 번뿐입니다.
+The diluted pill count is an estimate based on 1 pill = 0.5 mL of mixture. The guides don't say what to dilute with.	희석 알약 수는 알약 1개를 혼합물 0.5 mL로 계산한 추정치입니다. 무엇으로 희석하는지는 가이드에 나와 있지 않습니다.
 Diluted pills (toxicity)	희석 알약 (독성 주의)
 Displaying a permit raises gun-buyer odds. Lower Levels want basics, mercenaries mid-tier, Upper Levels high-tier. “Best gun” orders pay market +50%.	허가증을 진열장에 놓으면 총기를 사려는 손님이 찾아올 확률이 높아집니다. 하층 지역 손님은 기본 무기를, 용병은 중급 무기를, 상층 지역 손님은 상급 무기를 찾습니다. ‘최고의 총’ 주문은 시세에 50%를 더해 지급합니다.
 Do this now	지금 할 일
 Does not breed. Luxury fillets. Eats live fish ≤20% of its weight — keep separate from young tilapia.	번식 안 함. 고급 필렛. 자기 무게의 20% 이하 생물을 잡아먹으니 틸라피아와 섞지 마세요.
 Donation	후원
 Double loot · metal detector	추가 전리품 · 금속 탐지기
-Dream / Meal / Nightmare mods	드림 캡 · 식사 캡 · 악몽 캡
-Dream Cap machines only. Each is performance +15, efficiency +15, +2 caps, and Meal Caps.	드림 캡 기계만. 1개당 성능 +15, 효능 +15, 캡 +2, 식사 캡.
-Dream Cap machines only. Each is performance -33 and efficiency -50. A neutralizer makes Meal Caps instead.	악몽 모듈은 드림 캡 재배기에서만 씁니다. 1개당 성능 −33, 효능 −50입니다. 중화 모듈을 함께 달면 식사 캡이 수확됩니다.
+Dream, Meal and Nightmare Caps	드림 캡 · 식사 캡 · 나이트메어 캡
+Only for Dream Cap machines. Each one gives performance +15, efficiency +15 and +2 caps, and the harvest becomes Meal Caps.	드림 캡 재배기 전용입니다. 1개당 성능 +15, 효능 +15, 캡 +2이고, 식사 캡이 수확됩니다.
+Only for Dream Cap machines. Each one gives performance −33 and efficiency −50. If you also fit a Neutralizer, you get Meal Caps instead.	드림 캡 재배기 전용입니다. 1개당 성능 −33, 효능 −50입니다. 중화 모듈을 함께 달면 식사 캡이 수확됩니다.
 Dream Cap → vials	드림 캡 → 바이알
 Dry it in the {} overnight first. If {} is over 10% of the mix, nothing reacts.	먼저 {}에서 하룻밤 말리세요. {}이 전체의 10%를 넘으면 반응이 안 됩니다.
 Dry it in the {} overnight.	{}에 넣고 하룻밤 말리세요.
 Dry it in the {} overnight. The {}, {} and {} together must be 0.1 mL or less before you can package.	{}에 넣고 하룻밤 말리세요. {}과 {}과 {}를 합친 양이 0.1 mL 이하여야 포장할 수 있습니다.
 Dry it in the {} overnight. This removes {} and the leftover {}.	{}에 넣고 하룻밤 말리세요. {}과 남은 {}이 빠집니다.
 Drying	건조
-You get five search attempts per visit. Injury risk rises with each attempt, and a Flashlight cuts that risk in half. Ingots and scrap are also used for in-game printing and cage upgrades.	폐기장 수색은 기본 5회입니다. 수색을 시도할 때마다 부상 확률이 높아지고, 손전등은 그 확률을 절반으로 낮춥니다. 잉곳과 스크랩은 총기 제작과 케이지 확장에도 씁니다.
+You get five searches per visit. The risk of injury rises with each one, and a Flashlight cuts it in half. Ingots and scrap are also used to print guns and expand cages.	폐기장은 한 번 갈 때 5번 뒤질 수 있습니다. 뒤질 때마다 다칠 확률이 높아지고, 손전등이 있으면 그 확률이 절반이 됩니다. 잉곳과 스크랩은 총기 제작과 케이지 확장에도 씁니다.
 Each percentage point of Performance adds 3 mL to nightly capacity. The base capacity is 300 mL. One Performance module is +16%.	성능이 1%포인트 오를 때마다 하룻밤 처리량이 3 mL 늘어납니다. 기본은 300 mL입니다. 성능 모듈 1개는 +16%입니다.
-Each percentage point of Quality recovers 1% of the eligible volume. With a Solvent Recovery Module, only evaporated alcohol is eligible. Without that module, the whole evaporated liquid is eligible. At 0 Quality, nothing is recovered.	품질이 1%포인트 오를 때마다 회수 대상의 1%를 돌려받습니다. 용매 회수 모듈이 있으면 회수 대상은 알코올이고, 없으면 증발한 액체 전체입니다. 품질이 0이면 회수량도 0입니다.
-Each 125 AgeWell quality adds one more aging step per night. Performance and efficiency cut the 24 kJ base. The floor is 1 kJ.	에이지웰 품질이 125 오를 때마다 하룻밤에 숙성도가 한 단계 더 오릅니다. 성능과 효능이 기본 24 kJ를 줄입니다. 최소는 1 kJ입니다.
-Each 125 adds one more aging step per night.	품질이 125 오를 때마다 하룻밤에 숙성도가 한 단계 더 오릅니다.
-Efficiency changes energy use in 1 kJ increments. About 16.67 points of Efficiency change energy use by 1 kJ. The base is 6 kJ. Negative Efficiency raises energy use.	16.67%마다 전력이 1 kJ 바뀝니다. 기본 6 kJ. 음수면 전력이 오릅니다.
+Each point of Quality recovers 1% of the evaporated liquid. With a Solvent Recovery Module only the alcohol counts; without one, all of the liquid does. At 0 Quality, nothing is recovered.	품질 1%포인트마다 증발한 액체의 1%를 돌려받습니다. 용매 회수 모듈이 있으면 알코올만, 없으면 증발한 액체 전체가 대상입니다. 품질이 0이면 돌려받는 양이 없습니다.
+Every 125 points of AgeWell Quality add one aging step per night. Performance and Efficiency lower the base 24 kJ, down to a minimum of 1 kJ.	에이지웰 품질이 125 오를 때마다 하룻밤에 숙성도가 한 단계 더 오릅니다. 성능과 효능을 올리면 전력이 기본 24 kJ에서 최소 1 kJ까지 줄어듭니다.
+Every 125 points add one aging step per night.	품질이 125 오를 때마다 하룻밤에 숙성도가 한 단계 더 오릅니다.
+Every 16.67 points of Efficiency change energy use by 1 kJ. The base is 6 kJ, and negative Efficiency raises it.	효능 16.67%포인트마다 전력이 1 kJ씩 바뀝니다. 기본은 6 kJ이고, 효능이 음수면 전력이 더 듭니다.
 Each bean	커피 원두 1개당
 Each cap	캡 하나
-Each {} holds {} of {} and {} of {}. Blend {} × {} and you get about {} of {}. {} is about {}, and {} is about {}.	{}는 하나당 {}의 {}와 {}의 {}를 가지고 있습니다. {} {}개를 갈면 {}가 약 {} 나옵니다. {}은 약 {}이고, {}은 약 {}입니다.
-Each {} holds {}. Blend {} × {} and you get about {} of {}. It holds {} of {} and {} of {}.	{}는 하나당 {}를 가지고 있습니다. {} {}개를 갈면 {}가 약 {} 나옵니다. {} {}와 {} {}가 들어 있습니다.
+Each {} contains {} of {} and {} of {}. Blend {} × {} to get about {} of {}. {} is about {}, and {} is about {}.	{}에는 하나당 {}의 {}와 {}의 {}가 들어 있습니다. {} {}개를 갈면 {}가 약 {} 나옵니다. {}은 약 {}이고, {}은 약 {}입니다.
+Each {} contains {}. Blend {} × {} to get about {} of {}, containing {} of {} and {} of {}.	{}에는 하나당 {}가 들어 있습니다. {} {}개를 갈면 {}가 약 {} 나오고, 그 안에 {} {}와 {} {}가 들어 있습니다.
 Eel	뱀장어
 Efficiency	효능
-Efficiency changes power. 100 brings a night down to 1 kJ.	효능이 높을수록 하룻밤에 필요한 에너지가 줄어듭니다. 효능 100이면 하룻밤 에너지 사용량이 1 kJ까지 내려갑니다.
+The higher the Efficiency, the less power a night takes. At 100, a night takes 1 kJ.	효능이 높을수록 하룻밤에 필요한 에너지가 줄어듭니다. 효능 100이면 하룻밤 에너지 사용량이 1 kJ까지 내려갑니다.
 Elder	노령
 Electric Eel	전기뱀장어
 Enter an amount.	금액을 적어 주세요.
@@ -167,53 +167,53 @@ Enter how many ingredients you have: the result sits on top and the amounts sit 
 Estimated extract (50% of mush)	추정 추출물 (머시의 50%)
 Estimated value	예상 가치
 Estimated {} (ref.)	추정 {} (참고)
-Estimates use the wiki's size averages (Small 20.5 g / Normal 32.5 g / Large 75 g). Real items vary in weight with growing conditions.	추정치는 위키의 크기별 대표값(작음 20.5 g / 보통 32.5 g / 큼 75 g)입니다. 실제 개체는 재배 상태에 따라 무게가 다릅니다.
+Estimates use the wiki's size averages (Small 20.5 g / Normal 32.5 g / Large 75 g). Real items vary in weight with growing conditions.	추정치는 위키의 크기별 대표값(소형 20.5 g / 보통 32.5 g / 대형 75 g)입니다. 실제 개체는 재배 상태에 따라 무게가 다릅니다.
 Evaporate	증발
-Expand and repair the cage	케이지 확장·수리
+Expand and repair the cage	케이지 넓히고 수리하기
 Expected profit	예상 이익
 Expected purity (0 = max)	예상 순도 (0=최대)
 Expected purity / grade	예상 순도 / 등급
 Feed	먹이
-Feed ingots, scrap, wire, filament and recycler output into crafting or material buyers. Compacted blocks and spools are the packed form of the same materials. Junkers also buy substances cheap — only sell surplus.	잉곳·스크랩·전선·필라멘트와 재활용기 산출을 재료 손님이나 제작에 넘기세요. 압축 블록과 스풀은 같은 재료를 묶은 것입니다. 물질을 사려는 고물상에게는 남는 분만 파세요.
+Use ingots, scrap, wire, filament and what the Recycler gives you for crafting, or sell them to customers who want materials. Compacted blocks and spools are the same materials in packed form. Junkers buy materials too, but at low prices, so sell them only what you don't need.	잉곳, 스크랩, 전선, 필라멘트와 재활용기에서 나온 재료는 제작에 쓰거나 재료를 찾는 손님에게 파세요. 압축 블록과 스풀은 같은 재료를 묶은 것입니다. 고물상은 싸게 사 가므로 남는 것만 파세요.
 Feedback	피드백
-Feedback or a donation	피드백 또는 후원
+Feedback or donation	피드백 또는 후원
 Ferment	발효
 Fermentation does not start.	발효가 시작되지 않습니다.
 Fiber · loom module	섬유 · 직조 모듈
 Figures from probablystolen.wiki.gg/wiki/Chemistry (main), the component pages, xpjournal.com, treyexgaming.com, prodigygamers.com and others. Game version 1.0.0.12 — may change with game patches. Value = base price × grade multiplier (contraband and retail markups excluded). Icons and hero art are Probably Stolen game assets (fan tool use; rights stay with the owners).	수치 출처: probablystolen.wiki.gg/wiki/Chemistry (주), 성분 위키, xpjournal.com, treyexgaming.com, prodigygamers.com 외. 게임 버전 1.0.0.12 기준 — 게임 패치로 바뀔 수 있음. 가치 = 기본가 × 등급 배수 (밀수품·소매 할증 제외). 아이콘·히어로 이미지는 Probably Stolen 게임 자산(팬 도구 용도, 저작권은 원작자 소유).
 Figures from the gunsmithing guide and wiki.gg Gunsmith / Gun Parts / Gun mods. Patches may change them.	수치 출처: probably-stolen.org gunsmithing, wiki.gg Gunsmith / Gun Parts / Gun mods. 패치로 바뀔 수 있습니다.
-Figures from the rat ranching guide and Rat Wrangler wiki (1.0.0.12). Patches may change them.	수치 출처: probablystolen.gamertw.com rat ranching, Rat Wrangler wiki (1.0.0.12). 패치로 바뀔 수 있습니다.
+Figures come from the rat ranching guide and the Rat Wrangler wiki page (version 1.0.0.12). Patches may change them.	수치는 쥐 사육 가이드와 위키의 Rat Wrangler 문서(1.0.0.12)를 따랐습니다. 패치로 바뀔 수 있습니다.
 Figures from wiki Flashlight / Scav Scanner / Plasma Cutter / Scrap Metal and scavenging guides. Patches may change them.	수치 출처: wiki Flashlight / Scav Scanner / Plasma Cutter / Scrap Metal, 폐품 수집 가이드. 패치로 바뀔 수 있습니다.
 Filament pistol	필라멘트 권총
 Fill the feed dispenser	사료 디스펜서 채우기
-Fillerweed machines only. Each is efficiency -25. The +4 count happens once, and no seeds come back.	필러위드 기계만. 1개당 효능 -25. 개수 +4는 한 번이고 씨앗은 안 돌아옵니다.
-Fillerweed production: each is efficiency -25. The +4 count happens once, and no seeds come back.	필러위드 생산 모듈은 1개당 효능 -25. 개수 +4는 한 번이고 씨앗은 안 돌아옵니다.
-Fillerweed. Production module: −25 eff, +4 once, and no seeds return.	필러위드. 생산 모듈은 효능 −25, 개수 +4 한 번, 씨앗은 돌아오지 않습니다.
+Only for Fillerweed machines. Each one gives efficiency −25. The harvest gains 4 only once, and no seeds come back.	필러위드 재배기 전용입니다. 1개당 효능 −25입니다. 수확량은 한 번만 4개 늘고, 씨앗은 돌아오지 않습니다.
+Fillerweed Production modules give efficiency −25 each. The harvest gains 4 only once, and no seeds come back.	필러위드 생산 모듈은 1개당 효능 −25입니다. 수확량은 한 번만 4개 늘고, 씨앗은 돌아오지 않습니다.
+Grows Fillerweed. Production modules cost 25 efficiency each and add 4 to the harvest once. No seeds come back.	필러위드를 키웁니다. 생산 모듈은 1개당 효능을 25 낮추고, 수확량은 한 번만 4개 늘어납니다. 씨앗은 돌아오지 않습니다.
 Filter module	필터 모듈
 Filter only after the reaction is done. Pour it through the {}. {} catches {} and debris, and {} catches {} and minerals.	반응이 끝난 뒤에만 거르세요. {}에 부으세요. {}은 {}과 찌꺼기를 잡고, {}는 {}과 미네랄을 잡습니다.
 Fish · hover for details	물고기 · 자세한 정보
-Fit mods for orders	모드 장착·주문 맞추기
+Fit mods to match each order	주문에 맞게 모드 달기
 Flashlight	손전등
 Flip	반전
-Frame → Gun Part	총기 부품으로 프레임 조립
+Frame finished with a Gun Part	총기 부품으로 프레임 조립
 From dream extract	드림 추출물을 나이트메어 공정에 사용
 Furnace	용광로
 Gear	장비
 Gear · hover for details	장비 · 자세한 정보
-Getting top grade ({})	최고 등급({}) 만들기
+How to reach the top grade ({})	최고 등급({}) 만들기
 Goal: keep feed, water and space stable, spare breeders, and butcher only grown meat fish.	먹이·물·공간을 유지한 채 번식용 개체는 남겨 두고, 다 자란 물고기만 도축하세요.
-Goal: keep food, hygiene and space in check, spare breeders, and butcher around 400 g.	목표: 먹이·위생·공간을 유지하고, 번식쌍을 남긴 채 400 g 전후에서 도축합니다.
+Goal: keep the rats fed, clean and uncrowded, spare your breeders, and butcher the rest at around 400 g.	목표: 먹이와 위생, 공간을 유지하고, 번식쌍은 남긴 채 나머지를 400 g쯤에서 도축합니다.
 Goal: match chip, modules and materials, assemble frames with Parts, then fit mods to beat order stats.	칩·모듈·재료를 맞춰 인쇄하고, 프레임은 총기 부품으로 조립한 뒤 주문에서 요구하는 능력치에 맞게 개조하세요.
-Goal: turn junk and scrap into ingots, strip ruined machines by hand or in the Deconstructor, and put leftover junk and prints through the Recycler.	목표: 정크와 스크랩을 잉곳으로 바꾸고, 폐기계는 손이나 분해기로 벗긴 뒤, 남는 정크와 인쇄품은 재활용기에 넣습니다.
+Goal: turn junk and scrap into ingots, strip ruined machines by hand or in the Deconstructor, and recycle the junk and printed items you have left.	목표: 정크와 스크랩을 잉곳으로 바꾸고, 폐기계는 손이나 분해기로 벗기고, 남는 정크와 인쇄품은 재활용기에 넣습니다.
 Grade	등급
 Graft Tilapia	그래프트 틸라피아
-Grind coffee beans, extract and finish into caffeine pills. Ties into hydro coffee harvests.	커피 원두를 갈아 추출·정제해 카페인 알약으로 만듭니다. 수경 재배로 수확한 커피 원두를 원료로 쓸 수 있습니다.
+Grind coffee beans, extract the caffeine and press it into pills. Beans grown in hydroponics work too.	커피 원두를 갈아 카페인을 추출하고 알약으로 만듭니다. 수경 재배로 수확한 원두도 쓸 수 있습니다.
 Growth stages · hover for details	성장 단계 · 자세한 정보
 Gunsmith	총기공
 Gutter Tilapia	거터 틸라피아
-Half is kept, truncated, then applied to the count. Halves round away from zero.	품질을 절반으로 나눈 뒤 소수점 아래를 버리고, 그 값을 수확량에 적용합니다. 결과가 정확히 .5이면 0에서 멀어지는 정수로 반올림합니다. −1.5는 −2가 됩니다.
-Halves Dumping Ground minor/major injury chances. Base 40 cr. Dr. Jackson modules stock: 50% if you don’t own one.	폐기장 수색에서 경상·중상 확률을 절반으로 줄입니다. 기본가 40크레딧. 미보유 시 잭슨 박사의 진열 목록에 등장할 확률 50%.
-Hand tool set	핸드 툴 세트
+Half of this value, with decimals dropped, is applied to the harvest. A result ending in exactly .5 rounds away from zero, so −1.5 becomes −2.	품질을 절반으로 나눈 뒤 소수점 아래를 버리고, 그 값을 수확량에 적용합니다. 결과가 정확히 .5이면 0에서 멀어지는 정수로 반올림합니다. −1.5는 −2가 됩니다.
+Halves the chance of minor and major injuries at the Dumping Ground. Base value 40 credits. If you don't own one, Dr. Jackson has it in stock 50% of the time.	폐기장을 뒤질 때 경상과 중상을 입을 확률을 절반으로 줄입니다. 기본가는 40크레딧입니다. 가지고 있지 않으면 50% 확률로 잭슨 박사가 팝니다.
+Hand tools	손 공구
 Harvest	수확
 Health	건강
 Heat	가열
@@ -222,13 +222,13 @@ Heat · react	가열 · 반응
 Heat-up	가열 시간
 Help	도움말
 Help · tips	도움말 · 팁
-High purity hits toxic/lethal bands. Street grade is usually diluted into the 60s. Diluent and pill counts are estimates.	순도가 높으면 게임에서 독성 또는 치명 효과가 발생합니다. 길거리 표준은 보통 60%대로 희석합니다. 희석액과 알약 수는 추정치입니다.
-Highest expected profit on this machine.	현재 재배기 설정에서 예상 총이익이 가장 높습니다.
+High purity is toxic or lethal in the game, so street-grade pills are usually diluted to 60–69%. Diluent amounts and pill counts are estimates.	순도가 높으면 게임에서 독성이나 치명 효과가 나타나므로, 길거리 표준은 보통 60%대로 희석합니다. 희석액과 알약 수는 추정치입니다.
+Highest expected total profit with these machine settings.	현재 재배기 설정에서 예상 총이익이 가장 높습니다.
 Highest estimated total profit for these settings.	현재 입력값에서 예상 총이익이 가장 높습니다.
-Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	발효 능력이 가장 높습니다. 효모값은 더 들지만 발효가 빨라 하룻밤당 이익이 높아질 수 있습니다.
+The strongest yeast. It costs more, but the better grade and higher profit per night often make up for it.	발효 능력이 가장 높습니다. 효모값은 더 들지만, 등급이 오르고 발효가 빨라져 하룻밤당 이익이 더 클 때가 많습니다.
 Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	120–129°C로 맞추세요. 110–119°C에서는 6배 느립니다. 130°C부터는 초당 2%가 사라집니다. {} 모듈이 1개면 160°C로 고정되므로 130°C가 되기 전에 가열을 끄세요. 120–129°C를 유지하려면 모듈이 2개 필요합니다.
-Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	40–49°C 범위를 유지하세요. 권장 온도는 44–46°C입니다. {}은 50°C부터 분해됩니다. 55°C에서는 초당 25%, 60°C에서는 초당 50%가 사라집니다. {}보다 열에 훨씬 약합니다.
-Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	50–55°C를 유지하세요. 이 구간은 초당 10%이고, 45–49°C는 초당 5%입니다. 55°C를 넘으면 반응이 멈추고 {}이 끓습니다.
+Hold 40–49°C, ideally 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It is far more sensitive to heat than {}.	40–49°C 범위를 유지하세요. 권장 온도는 44–46°C입니다. {}은 50°C부터 분해됩니다. 55°C에서는 초당 25%, 60°C에서는 초당 50%가 사라집니다. {}보다 열에 훨씬 약합니다.
+Hold 50–55°C, where 10% reacts a second. At 45–49°C it is 5%. Above 55°C the reaction stops and {} boils.	50–55°C를 유지하세요. 이 구간에서는 초당 10%, 45–49°C에서는 초당 5% 반응합니다. 55°C를 넘으면 반응이 멈추고 {}이 끓습니다.
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	50–78°C로 맞추세요. 78.37°C부터 {}이 끓습니다. {}는 초당 약 15% 반응합니다.
 Hold {} and {} at 40–49°C. You lose product from 50°C.	{}와 {}는 40–49°C로 맞추세요. 50°C부터 손해가 납니다.
 Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	{}은 120–129°C로 맞추세요. {} 모듈이 1개면 160°C로 고정되므로 130°C가 되기 전에 끄세요. 온도를 유지하려면 모듈이 2개 필요합니다.
@@ -243,271 +243,246 @@ Hover, tap or focus an icon — materials, modules and notes appear in the panel
 How to read the results	숫자를 읽는 법
 How to use	사용법
 Hydroponics	수경 재배
-Hydroreed machines only. Each is efficiency -15. Filter count is this module count.	하이드로리드 기계만. 1개당 효능 -15. 필터 개수는 이 모듈 수입니다.
-Hydroreed. Filter module count becomes filters, with −15 efficiency.	하이드로리드. 필터 모듈 수만큼 필터가 나오고 효능 −15.
-Hydroreed: each is efficiency -15. Filter count is this module count.	하이드로리드는 1개당 효능 -15. 필터 개수는 이 모듈 수입니다.
-I: 300 cr · deliver @ Security 20 · revoke <0 · Low. II: 600/50/30 · Medium. III: 900/80/60 · High.	I단계: 300크레딧 · 지급은 보안 평판 20 이상 · 회수는 0 미만 · 하급 무기용. II단계: 600크레딧 · 평판 50 이상 · 30 미만이면 회수 · 중급. III단계: 900크레딧 · 평판 80 이상 · 60 미만이면 회수 · 상급.
+Only for Hydroreed machines. Each one gives efficiency −15. You get one filter per module.	하이드로리드 재배기 전용입니다. 1개당 효능 −15입니다. 필터는 모듈 수만큼 나옵니다.
+Grows Hydroreed. You get as many filters as you have Filter modules, and each module costs 15 efficiency.	하이드로리드를 키웁니다. 필터 모듈 수만큼 필터가 나오고, 모듈 1개당 효능이 15 낮아집니다.
+Hydroreed Filter modules give efficiency −15 each. You get one filter per module.	하이드로리드 필터 모듈은 1개당 효능 −15입니다. 필터는 모듈 수만큼 나옵니다.
+Class I: 300 credits, needs Security 20, revoked below 0, low-class weapons. Class II: 600 credits, needs 50, revoked below 30, medium class. Class III: 900 credits, needs 80, revoked below 60, high class.	I단계: 300크레딧, 보안 평판 20 이상, 0 미만이면 회수, 하급 무기. II단계: 600크레딧, 50 이상, 30 미만이면 회수, 중급 무기. III단계: 900크레딧, 80 이상, 60 미만이면 회수, 상급 무기.
 Ignores waste. Removes heavy metal, chemical and physical contaminants. No pellet penalty. Less meat per feed.	수조 노폐물의 영향을 받지 않습니다. 물에서 오염 물질을 제거합니다. 펠릿 불이익은 없습니다. 같은 양의 먹이를 줘도 얻는 살코기는 더 적습니다.
 Infant	갓 태어난 쥐
 Ingredients	재료
 Injury −50%	부상 확률 50% 감소
-Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	용광로에 정크 처리 모듈을 끼우고 정크 6개를 넣으세요. 그 밤에는 일반 제련 레시피를 비워 두세요. 모듈은 정크 6개를 스크랩 금속 4개로 바꿉니다.
-It does not finish at these numbers.	이 값이면 수확이 끝나지 않습니다.
-We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	보내 주신 내용은 문의 기록으로 저장되고, 사본은 사이트를 운영하는 사람에게 이메일로 갑니다. 답장을 원하면 메시지에 연락처를 적으세요.
+Install the Junk Processing module in the furnace and load 6 Junk. Leave the normal smelting slot empty that night. The module turns 6 Junk into 4 Scrap Metal.	용광로에 정크 처리 모듈을 끼우고 정크 6개를 넣으세요. 그날 밤에는 일반 제련 칸을 비워 두어야 합니다. 정크 6개가 스크랩 금속 4개로 바뀝니다.
+With these numbers, the crop never finishes growing.	이 설정으로는 수확이 끝나지 않습니다.
+Your feedback is stored on the server, and a copy is emailed to the person who runs the site. Add your contact details if you'd like a reply.	보내 주신 내용은 서버에 저장되고, 사본이 운영자에게 이메일로 전달됩니다. 답장을 원하면 메시지에 연락처를 적어 주세요.
 It is toxic from 75% and lethal at 100%. The default is 61%.	75% 이상이면 독성이고, 100%면 치명적입니다. 기본값은 61%입니다.
-Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	전리품을 찾았을 때 일정 확률로 한 번 더 얻습니다. 초기 확률은 약 15~20%이며, 전자 부품 하나당 5%포인트씩 올라 최대 100%가 됩니다.
-Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	전리품을 얻은 수색마다 스크랩 금속이 약 10% 더 나옵니다. 기본 가격은 80크레딧입니다. 고장난 기계를 분해할 때도 씁니다.
-Junk Processing module: 6 Junk → 4 Scrap (only if smelting is empty). Smelt: Scrap/Ore ×2 → Ingot ×1. Blast: Scrap ×3 → Ingot ×2.	정크 처리 모듈: 정크 6개 → 스크랩 4개(제련을 비운 밤만). 제련: 스크랩이나 광석 ×2 → 잉곳 ×1. 송풍 모듈이면 스크랩 ×3 → 잉곳 ×2.
+When a search finds something, the scanner has a chance to add a second item from the standard loot pool. It starts at about 15–20% and gains 5 points per Electronic Part, up to 100%.	전리품을 찾았을 때 일정 확률로 하나를 더 얻습니다. 처음에는 약 15~20%이고, 전자 부품을 하나 달 때마다 5%포인트씩 올라 최대 100%가 됩니다.
+When a search finds something, you get about 10% more Scrap Metal. Base value 80 credits. It also cuts broken machines into scrap.	전리품을 찾은 수색에서 스크랩 금속이 약 10% 더 나옵니다. 기본가는 80크레딧입니다. 고장 난 기계를 분해할 때도 씁니다.
+The Junk Processing module turns 6 Junk into 4 Scrap on nights when nothing is set to smelt. Smelting turns 2 Scrap or Ore into 1 Ingot. With the Blast module, 3 Scrap become 2 Ingots.	정크 처리 모듈은 제련할 것이 없는 밤에 정크 6개를 스크랩 4개로 바꿉니다. 제련하면 스크랩이나 광석 2개가 잉곳 1개가 됩니다. 송풍 모듈이 있으면 스크랩 3개로 잉곳 2개가 나옵니다.
 Junk · smelt	정크 · 제련
-Junk → scrap (module night)	정크 처리
-Junk, scrap and the furnace, plus ruined machines, the Recycler and the Deconstructor from the 11 December 2026 update. The starting-kit numbers are the wiki's beta table. That page's infobox still says Coming Soon.	고물·스크랩·용광로에, 12월 11일 업데이트의 폐기계·재활용기·분해기를 더했습니다. 시작 키트 숫자는 위키의 베타 표입니다. 그 문서의 정보 상자는 아직 Coming Soon이라고 적혀 있습니다.
+Process junk into scrap	정크를 스크랩으로 바꾸기
+Junk, scrap and the furnace, plus the ruined machines, Recycler and Deconstructor from the 11 December 2026 update. The starting kit follows the wiki's beta table, on a page that still says Coming Soon.	정크와 스크랩, 용광로에 더해 2026년 12월 11일 업데이트로 추가된 폐기계, 재활용기, 분해기까지 다룹니다. 시작 키트는 위키의 베타 표를 따랐고, 그 문서에는 아직 Coming Soon이라고 적혀 있습니다.
 Junker	고물상
-Just carry it after hours (Toolbox is fine). Useless with Careful Scavenger. Extra copies do not stack.	영업 종료 후 사용하는 소지품 칸에 있으면 됩니다. 공구 상자에 넣어도 됩니다. 신중한 수색가 특성이면 부상이 없어 효과가 없습니다. 같은 도구를 여러 개 들어도 효과가 겹치지 않습니다.
+Carry it with you after hours; inside a Toolbox is fine. With Careful Scavenger you never get hurt, so it does nothing. Extra copies don't stack.	영업 종료 후 소지품에 들어 있기만 하면 됩니다. 공구 상자에 넣어도 됩니다. ‘신중한 수색가’ 특성이 있으면 다치지 않으므로 필요 없습니다. 여러 개 들어도 효과가 겹치지 않습니다.
 Juvenile	새끼
-Kotton machines only. Each is performance -50 and efficiency -100. One is enough to make fabric.	코튼 기계만. 1개당 성능 -50, 효능 -100. 천은 하나면 바뀝니다.
+Only for Kotton machines. Each one gives performance −50 and efficiency −100. One is enough to make fabric.	코튼 재배기 전용입니다. 1개당 성능 −50, 효능 −100입니다. 1개만 달아도 천이 나옵니다.
 Language	언어
-Large	큼
+Large	대형
 Leave 0 to count 125 mL per bottle.	0으로 두면 한 병당 125 mL로 계산합니다.
 Leave 0 to use the estimate.	0으로 두면 추정치를 씁니다.
 Load Industrial Fish Feed. Hungry omnivores and carnivores eat roe, fry, and small fish. If Gutterflow Pellets make up more than 25% of a regular tilapia's diet, its meat drops to Trash Grade.	산업용 물고기 사료를 급이기에 넣으세요. 배고픈 잡식어와 육식어는 알·치어·작은 물고기를 잡아먹습니다. 거터플로 펠릿은 싸지만 잡식어만 먹습니다. 일반 틸라피아는 전체 먹이 중 거터플로 펠릿 비중이 25%를 넘으면 살코기가 쓰레기 등급으로 떨어집니다.
-Load filament, scrap or ingots and leave output room, then wait nights. High progress jobs span multiple nights. If it stalls, recheck chip, amounts, modules, power and space.	필라멘트, 스크랩, 잉곳과 출력 공간을 맞춘 뒤 밤을 넘기세요. 큰 작업은 진행도가 높아 여러 밤이 걸립니다. 멈추면 칩·수량·모듈·전력·공간을 다시 보세요.
-Load materials and print overnight	재료 넣고 밤새 인쇄
-Load two Scrap Metal (or two Metal Ore) and sleep. Ore makes a higher-purity ingot. Use Flux only when the purity upgrade is worth it.	스크랩 금속 2개 또는 광석 2개를 넣고 하룻밤 두세요. 광석으로 제련하면 더 순도 높은 금속이 나옵니다. 플럭스는 순도를 올려 얻는 이익이 플럭스 비용보다 클 때만 쓰세요.
+Load filament, scrap or ingots, leave room for the output, and end the day. Jobs with high progress take several nights. If printing stops, check the chip, amounts, modules, power and space.	필라멘트나 스크랩, 잉곳을 넣고 출력 칸을 비워 둔 뒤 밤을 넘기세요. 진행도가 큰 작업은 여러 밤이 걸립니다. 인쇄가 멈추면 칩, 재료 수량, 모듈, 전력, 빈 공간을 확인하세요.
+Load materials and print overnight	재료를 넣고 밤새 인쇄하기
+Load 2 Scrap Metal or 2 Metal Ore and leave it overnight. Ore makes a purer ingot. Use Flux only when the higher purity is worth its cost.	스크랩 금속 2개 또는 광석 2개를 넣고 하룻밤 두세요. 광석으로 제련하면 더 순도 높은 금속이 나옵니다. 플럭스는 순도를 올려 얻는 이익이 플럭스 비용보다 클 때만 쓰세요.
 Locked at 160°C · 1×	160°C에 고정 · 1배
 Locked at 99°C · 1×	99°C에 고정 · 1배
-Lower-level junkers sell Scrap 3-4, Wire 2-3, Filament 2-3, and Electronics 1-2. The Day 2 visit offers a 33% wholesale discount.	하층 지역의 고물상: 스크랩 3–4, 전선 2–3, 필라멘트 2–3, 전자 부품 1–2. 둘째 날 소개 방문은 도매 할인 33%입니다.
+Junkers from the Lower Level sell 3–4 Scrap, 2–3 Wire, 2–3 Filament and 1–2 Electronic Parts. On their introductory visit on day 2, you get a 33% wholesale discount.	하층 지역의 고물상은 스크랩 3–4개, 전선 2–3개, 필라멘트 2–3개, 전자 부품 1–2개를 팝니다. 2일차에 처음 찾아올 때는 도매가로 33% 싸게 살 수 있습니다.
 Machines	기계
 Make {}	{} 만들기
-Mark keepers with the Marking Pen or labeler now. Mating uses the lower Fertility of the pair.	이 시점부터 번식쌍을 마킹 펜이나 라벨로 표시하세요. 번식력은 양쪽 중 낮은 쪽을 씁니다.
-Material loop	재료 구하기와 판매
+Mark the rats you want to breed now, with the Marking Pen or the labeler. A pair uses the lower of its two Fertility values.	번식시킬 쥐를 이때 마킹 펜이나 라벨러로 표시하세요. 번식력은 암수 중 낮은 쪽을 따릅니다.
+Finding and selling materials	재료 구하기와 판매
 Max purity {}%	최대 순도 {}%
 Meal Cap	식사 캡
 Measured	실측
-Your measurement differs from the estimate by {}. Likely causes: (1) items differ in weight ({} scales with weight — use the 'Total weight' field) (2) you entered the container total (incl. {} etc.) instead of the {} '{}' line (3) {} module count differs from your setup (4) genetic traits of home-grown items. Calculation uses the measured value.	실측이 추정과 {} 다릅니다. 가능한 원인: ① 개체마다 무게가 다릅니다. {}의 양은 무게에 비례하므로 ‘총 무게’ 칸을 쓰세요. ② {}의 ‘{}’ 항목 대신 용기 총량({} 등 포함)을 넣었습니다. ③ {} 모듈 수가 실제와 다릅니다. ④ 직접 키운 개체의 유전 형질이 다릅니다. 계산은 측정값을 사용합니다.
+Your measurement differs from the estimate by {}. Possible reasons: (1) Items vary in weight. {} depends on weight, so use the 'Total weight' field. (2) You entered the container total (including {} and so on) instead of the {} line '{}'. (3) Your {} module count is different. (4) Home-grown items can have different genetic traits. The calculation uses your measured value.	실측이 추정과 {} 다릅니다. 가능한 원인: ① 개체마다 무게가 다릅니다. {}의 양은 무게에 비례하므로 ‘총 무게’ 칸을 쓰세요. ② {}의 ‘{}’ 항목 대신 용기 총량({} 등 포함)을 넣었습니다. ③ {} 모듈 수가 실제와 다릅니다. ④ 직접 키운 개체의 유전 형질이 다릅니다. 계산은 측정값을 사용합니다.
 Measured extract differs from 50% of the mush by {}. DNA-edited caps can change the active ingredient. Units use the measured extract.	추출물 실측이 머시 50%와 {} 다릅니다. DNA를 바꾼 캡은 유효 성분이 달라질 수 있습니다. 개수는 실측 추출물로 셉니다.
 Measured per item	1개당 실측
 Measured {}	{} 실측
 Measured ÷ estimate	실측 ÷ 추정
-Meat (dispenser)	고기(디스펜서)
-Use the Meat Cleaver once on the live rat and once on the carcass. Auto Butcher can cut by weight (default at or above 400 g) or by age, and it can leave marked breeders. You get one Raw Meat per 400 g. Any remaining weight is cut into 200 g, 100 g, and 50 g portions.	고기 식칼은 살아 있는 쥐에 한 번, 사체에 한 번 사용합니다. 자동 도축은 무게(기본 400 g 이상)나 나이로 고르고, 번식 개체 유지와 병든 개체 도태를 켤 수 있습니다. 400 g당 날고기 하나가 나오고, 남은 무게는 200 g, 100 g, 50 g 조각이 됩니다.
+Meat (dispenser)	고기(급이기)
+Use the Meat Cleaver once on the live rat and once on the carcass. Auto Butcher can pick rats by weight (400 g or more by default) or by age. It can also spare marked breeders and cull sick rats. You get one Raw Meat per 400 g, and the rest is cut into 200, 100 and 50 g pieces.	고기 식칼은 살아 있는 쥐에 한 번, 사체에 한 번 씁니다. 자동 도축은 무게(기본 400 g 이상)나 나이를 기준으로 고르고, 표시한 번식쌍은 남기고 병든 쥐는 골라내게 할 수 있습니다. 400 g마다 생고기 1개가 나오고, 나머지는 200, 100, 50 g 조각이 됩니다.
 Meat in the diet speeds Tilapia by +25%; Industrial Feed alone can slow growth by up to −25%.	고기를 먹이면 틸라피아 성장이 25% 빨라지고, 산업 사료만 쓰면 최대 25% 느려집니다.
-Melee Batch (250) adds one melee print only — ignored by firearm/Parts chips, and it burns extra power/time. Thursday Retired Gunsmith sells modules.	근접 일괄 모듈(250크레딧)은 근접 무기 칩에만 제작 수량을 하나 늘립니다. 총기 칩과 총기 부품에는 효과가 없고, 전력을 더 쓰며 제작 시간도 늘어납니다. 목요일에 은퇴한 총기공이 모듈을 팝니다.
+The Melee Batch module (250 credits) adds one more item to melee weapon prints only. It does nothing for gun or Gun Part chips, and it uses more power and time. The Retired Gunsmith sells modules on Thursdays.	근접 일괄 모듈(250크레딧)은 근접 무기를 인쇄할 때만 수량을 하나 늘립니다. 총기나 총기 부품 칩에는 효과가 없고, 전력과 시간이 더 듭니다. 은퇴한 총기공이 목요일마다 모듈을 팝니다.
 Message	메시지
 Enter a message of up to 2,000 characters.	메시지가 너무 깁니다.
-Metal Ingots come from the furnace (Junker loop). Electronic Parts (Common) from dumps/traders; filament base value is 12 cr.	잉곳은 용광로(고물 처리)에서 옵니다. 전자 부품(일반)은 폐기장이나 손님에게서 구하고, 필라멘트 기본가는 12크레딧입니다.
-Metal+CNC. Metal Ingot ×1 + Scrap ×1 → Ironcraft Frame (progress 70). Assemble with a Gun Part.	금속 모듈과 CNC. 금속 잉곳 1개와 스크랩 1개로 아이언크래프트 프레임이 나옵니다(진행도 70). 총기 부품으로 조립합니다.
-Metal+CNC. Metal Ingot ×1 → Nestfire Frame (progress 60). Use a Gun Part on the frame in inventory to finish.	금속 모듈과 CNC. 금속 잉곳 1개로 네스트파이어 프레임이 나옵니다(진행도 60). 인벤토리에서 총기 부품을 프레임에 사용하면 완성된 총기가 됩니다.
+Make Metal Ingots in the furnace (see the Junker guide). Electronic Parts (Common) come from the dump or from customers. Filament has a base value of 12 credits.	금속 잉곳은 용광로에서 만듭니다(고물상 가이드 참고). 전자 부품(일반)은 폐기장이나 손님에게서 구합니다. 필라멘트의 기본가는 12크레딧입니다.
+Needs the Metal and CNC modules. 1 Metal Ingot and 1 Scrap make an Ironcraft frame (progress 70). Finish it with a Gun Part.	금속 모듈과 CNC 모듈이 필요합니다. 금속 잉곳 1개와 스크랩 1개로 아이언크래프트 프레임이 나옵니다(진행도 70). 총기 부품으로 완성합니다.
+Needs the Metal and CNC modules. 1 Metal Ingot makes a Nestfire frame (progress 60). Use a Gun Part on the frame in your inventory to finish the gun.	금속 모듈과 CNC 모듈이 필요합니다. 금속 잉곳 1개로 네스트파이어 프레임이 나옵니다(진행도 60). 소지품에서 프레임에 총기 부품을 쓰면 총이 완성됩니다.
 Mix the sizes. An empty field counts as 0.	크기를 섞어 넣습니다. 빈 칸은 0입니다.
-Module order, temperatures, and how to feed scanner measurements into the calculator.	모듈 순서, 온도, 성분 분석기의 측정값을 계산기에 넣는 방법입니다.
+Module order, temperatures, and how to enter scanner readings in the calculator.	모듈을 끼우는 순서와 온도, 성분 분석기의 측정값을 계산기에 넣는 방법입니다.
 Moldy	곰팡이
-Mouse Trap + cheese: 50% nightly catch ages 3–7 (empty 1%). Fish pellets do not feed rats. Cage >55% full = overcrowding tier 1.	쥐덫에 치즈를 넣으면 매일 밤 50% 확률로 생후 3~7일 된 쥐를 잡습니다. 빈 덫은 1%입니다. 거터플로 펠릿과 산업 사료는 쥐가 먹지 않습니다. 케이지가 55%를 넘으면 밀집 1단계입니다.
+A Mouse Trap with cheese has a 50% chance each night to catch a rat aged 3–7 days; an empty one has 1%. Rats don't eat Gutterflow Pellets or Industrial Fish Feed. Above 55% full, the cage reaches overcrowding tier 1.	쥐덫에 치즈를 넣으면 매일 밤 50% 확률로 생후 3~7일 된 쥐가 잡힙니다. 빈 덫은 1%입니다. 쥐는 거터플로 펠릿과 산업 사료를 먹지 않습니다. 케이지가 55% 넘게 차면 밀집 1단계입니다.
 Name	이름
 Needs clean water (twice as sensitive to waste). Skin → Tilapia Skin Graft (medical); roe is medical too.	깨끗한 물이 필요합니다. 수조 노폐물로 인한 피해를 두 배로 받습니다. 껍질은 의료용 이식편으로 쓰고, 알도 의료용입니다.
-Nestfire/Ironcraft frames are not guns. Use a Gun Part on the frame in inventory — both are consumed and the firearm appears. Magazines will not assemble it.	네스트파이어와 아이언크래프트 프레임은 아직 총이 아닙니다. 인벤토리에서 총기 부품을 프레임에 사용하면 둘 다 소모되고 완성된 총기가 나옵니다. 탄창으로는 조립할 수 없습니다.
+Nestfire and Ironcraft frames are not guns yet. Use a Gun Part on the frame in your inventory: both are used up, and you get the finished gun. A magazine won't do it.	네스트파이어와 아이언크래프트 프레임은 아직 총이 아닙니다. 소지품에서 프레임에 총기 부품을 쓰면 둘 다 사라지고 완성된 총이 나옵니다. 탄창으로는 완성할 수 없습니다.
 Neutralize protein	단백질 맞추기
 Neutralize {}	{} 중화
 Neutralizer	중화
-Neutralizer is Dream Cap machines only. Each is performance +15, efficiency +15, +2 caps, and Meal Caps.	중화는 드림 캡 기계만. 1개당 성능 +15, 효능 +15, 캡 +2, 식사 캡.
-Nightmare	악몽
-Nightmare is Dream Cap machines only. Each is performance -33 and efficiency -50. A neutralizer makes Meal Caps instead.	악몽 모듈은 드림 캡 재배기에서만 씁니다. 1개당 성능 −33, 효능 −50입니다. 중화 모듈을 함께 달면 식사 캡이 수확됩니다.
-Nights	밤
-How many nights the bottle ages after fermentation. Each aging step adds 3 credits to the base value.	발효가 끝난 뒤 숙성하는 기간입니다. 하룻밤마다 기본 가격이 3 오릅니다.
-No module. Filament ×2 → 1 pistol (progress 50) or ×3 → 2 (progress 60). Chip ≈250/400 cr.	모듈 없음. 필라멘트 ×2면 권총 1정(진행 50), ×3이면 2정(진행 60)입니다. 칩은 약 250크레딧 또는 400크레딧입니다.
+Neutralizers only work on Dream Cap machines. Each one gives performance +15, efficiency +15 and +2 caps, and the harvest becomes Meal Caps.	중화 모듈은 드림 캡 재배기에서만 씁니다. 1개당 성능 +15, 효능 +15, 캡 +2이고, 식사 캡이 수확됩니다.
+Nightmare	나이트메어
+Nightmare modules only work on Dream Cap machines. Each one gives performance −33 and efficiency −50. If you also fit a Neutralizer, you get Meal Caps instead.	나이트메어 모듈은 드림 캡 재배기에서만 씁니다. 1개당 성능 −33, 효능 −50입니다. 중화 모듈을 함께 달면 식사 캡이 수확됩니다.
+Nights	걸리는 밤
+How many nights the bottle ages after fermentation. Each aging step adds 3 credits to the base value.	발효가 끝난 뒤 숙성할 밤 수입니다. 숙성도가 한 단계 오를 때마다 기본가가 3크레딧 오릅니다.
+Needs no module. 2 Filament make 1 pistol (progress 50), and 3 make 2 (progress 60). The chips cost about 250 and 400 credits.	모듈이 필요 없습니다. 필라멘트 2개로 권총 1정(진행도 50), 3개로 2정(진행도 60)이 나옵니다. 칩은 각각 약 250크레딧과 400크레딧입니다.
 No yeast	효모 없음
-NoMore (naloxone) injector process. Match blender/finisher modules and measured mL.	노모어(날록손) 주사기 공정입니다. 블렌더·화학 마감기 모듈과 실측 mL를 맞춰 넣으세요.
-None: filament/scrap chips (.22 mags, sights). Metal (300): combat blades, 10mm mags. Metal+CNC (400): frames & Parts.	없음: 필라멘트나 스크랩 칩(.22 탄창, 조준기). 금속(300): 전투용 칼날, 10mm 탄창. 금속+CNC(400): 프레임, 총기 부품.
+Nomore (naloxone) injector process. Match blender/finisher modules and measured mL.	노모어(날록손) 주사기 공정입니다. 블렌더·화학 마감기 모듈과 실측 mL를 맞춰 넣으세요.
+Without modules you can print filament and scrap chips, such as .22 magazines and sights. Metal (300 credits) adds combat blades and 10mm magazines. Metal plus CNC (400 credits) adds frames and Gun Parts.	모듈이 없으면 .22 탄창이나 조준기처럼 필라멘트나 스크랩을 쓰는 칩만 인쇄합니다. 금속 모듈(300크레딧)이 있으면 전투용 칼날과 10mm 탄창을, CNC 모듈(400크레딧)까지 있으면 프레임과 총기 부품을 인쇄합니다.
 Normal	보통
 Normal berries	보통 베리
 Note for this screen	이 화면의 설명
-Number fields accept a decimal point (. or ,); clicking selects the old value. A red border means it can't be read as a number.	소수 구분 기호로 마침표(.) 또는 쉼표(,)를 쓸 수 있습니다. 입력란을 누르면 기존 값이 선택됩니다. 숫자로 인식할 수 없는 값에는 빨간 테두리가 표시됩니다.
-Numbers for this batch	이번 작업의 예상 결과
-Nutrients outside the crop range cut health: 1 per work point when short, 0.5 when over. Type that result here.	양분이 부족하면 작업 1점당 건강이 1, 너무 많으면 0.5씩 줄어듭니다. 이를 반영한 건강 수치를 입력하세요.
-Nutrients outside the crop range cut health: 1 per work point when short, 0.5 when over. Type that result into Health.	양분이 부족하면 작업 1점당 건강이 1, 너무 많으면 0.5씩 줄어듭니다. 이를 반영한 건강 수치를 건강 칸에 입력하세요.
-Nutrifruit machines only. Each is performance -10, efficiency -10 and +1 fruit.	뉴트리프루트 기계만. 1개당 성능 -10, 효능 -10, 열매 +1.
-Nutrifruit. Its module is −10 perf/eff and +1 fruit (count keeps even at low health).	뉴트리프루트. 전용 모듈은 성능/효능 −10에 열매 +1(건강이 낮아도 개수 유지).
-Nutrifruit: each module is performance -10, efficiency -10 and +1 fruit.	뉴트리프루트는 1개당 성능 -10, 효능 -10, 열매 +1.
+You can type decimals with a point (.) or a comma (,). Clicking a field selects its value. A red border means the value can't be read as a number.	소수점은 마침표(.)와 쉼표(,) 어느 쪽으로 써도 됩니다. 입력란을 누르면 기존 값이 선택됩니다. 숫자로 읽을 수 없는 값에는 빨간 테두리가 나타납니다.
+Expected results for this batch	이번 작업의 예상 결과
+Too few nutrients lower health by 1 per work point, and too many by 0.5. Enter the resulting health here.	양분이 부족하면 작업 1점당 건강이 1, 너무 많으면 0.5씩 줄어듭니다. 이를 반영한 건강 수치를 입력하세요.
+Too few nutrients lower health by 1 per work point, and too many by 0.5. Enter the resulting health in the Health field.	양분이 부족하면 작업 1점당 건강이 1, 너무 많으면 0.5씩 줄어듭니다. 이를 반영한 건강 수치를 건강 칸에 입력하세요.
+Only for Nutrifruit machines. Each one gives performance −10, efficiency −10 and +1 fruit.	뉴트리프루트 재배기 전용입니다. 1개당 성능 −10, 효능 −10, 열매 +1입니다.
+Grows Nutrifruit. Each Nutrifruit module adds 1 fruit for −10 performance and −10 efficiency. The count holds even at low health.	뉴트리프루트를 키웁니다. 전용 모듈은 1개당 성능과 효능을 10씩 낮추고 열매를 1개 늘립니다. 건강이 낮아도 개수는 줄지 않습니다.
+Nutrifruit modules give performance −10, efficiency −10 and +1 fruit each.	뉴트리프루트 모듈은 1개당 성능 −10, 효능 −10, 열매 +1입니다.
 Omnivore	잡식
 On the {}, choose '{}' (not Oxymore). {} {} makes {} injectors, at 4 mL each.	{}에서 '{}'를 고르세요. Oxymore는 고르지 마세요. {} {}를 넣으면 {}개가 나오고, 하나당 4 mL입니다.
-On the {}, choose '{}'. Putting in {} {} gives {} {}.	{}에서 '{}'를 고르세요. {} {}를 넣으면 {} {}개가 나옵니다.
+On the {}, choose '{}'. {} {} makes {} {}.	{}에서 '{}'를 고르세요. {} {}를 넣으면 {} {}개가 나옵니다.
 On the {}, choose '{}'. {} {} fills {} {}, at 4 mL each.	{}에서 '{}'를 고르세요. {} {}를 넣으면 {} {}개가 나오고, 하나당 4 mL입니다.
 On the {}, choose '{}'. {} {} makes {} pills undiluted, and about {} pills diluted to {} purity.	{}에서 '{}'를 고르세요. {} {}를 넣으면, 희석하지 않았을 때 {}알이 나옵니다. 순도 {}로 희석하면 약 {}알입니다.
 On the {}, choose '{}'. {} {} makes {} pills, and each pill is 5 mL.	{}에서 '{}'를 고르세요. {} {}를 넣으면 {}알이 나오고, 한 알은 5 mL입니다.
-On the {}, hold 40–49°C. {} {} reacts at about 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}에서 40–49°C를 유지하세요. {} {}는 초당 약 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
-On the {}, hold 44–46°C. {} reacts at 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	{}에서 44–46°C로 맞추세요. {}는 초당 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
-Once installed they're stuck (needs a {}). Max 4 per machine, 250 credits in the shop. On the Chemist start the cartel gives 1 module a week if you meet the count and stay within 5 points under the purity target. The order below multiplies the wiki effects by the grade multiplier and the yield. If {} are scarce, install the first {} module first.	한 번 넣으면 빠지지 않습니다 ({} 필요). 기계당 최대 4개, 상점 250 크레딧. 화학자 시작에서는 개수를 채우고 순도가 목표보다 5포인트 이상 낮지 않으면, 카르텔이 매주 모듈 1개를 줍니다. 아래 순서는 위키 효과에 등급 배수와 수율을 곱한 값입니다. {}가 부족하면 {} 1번째를 먼저 넣으세요.
-One average rat eats ~950 kcal by day 10 (~25 cr of Pilk) for ~174 meat value → ~149 profit.	평균적인 쥐 한 마리는 10일째까지 약 950 kcal를 먹습니다. 필크 비용은 약 25크레딧이고 고기의 가치는 약 174크레딧입니다. 먹이값을 빼면 약 149크레딧이 남습니다.
-One {} module locks the target at 160°C. It will not stop at {}°C. Set the temperature with 2 modules.	{} 모듈 1개는 목표가 160°C로 고정됩니다. {}°C에서 멈추지 못하고 지나칩니다. 온도를 맞추려면 모듈 2개가 필요합니다.
-Only the chemical module fits here. How many you place sets the loss, the heat or the purity cap.	장착한 화학 모듈 수에 따라 장비의 수율, 가열 성능, 최대 순도가 달라집니다.
+On the {}, hold 40–49°C. {} {} reacts at about 10% a second, at least 2 mL at a time. Turn off the heat once none is left. From 50°C {} turns into {}, and from 60°C {} breaks down.	{}에서 40–49°C를 유지하세요. {} {}는 초당 약 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
+On the {}, hold 44–46°C. {} reacts at 10% a second, at least 2 mL at a time. Turn off the heat once none is left. From 50°C {} turns into {}, and from 60°C {} breaks down.	{}에서 44–46°C로 맞추세요. {}는 초당 10%씩 반응하고, 한 번에 최소 2 mL는 반응합니다. 남은 양이 0 mL가 되면 가열을 끄세요. 50°C부터 {}는 {}이 되고, 60°C부터 {}이 분해됩니다.
+Installed modules can't be taken out without a {}. Each machine holds up to 4, and the shop sells them for 250 credits. If you start as a Chemist, the cartel gives you 1 module a week as long as you deliver the full count and stay within 5 points of the purity target. The order below ranks the wiki's effects by grade multiplier and yield. If {} are scarce, install the first {} module first.	한 번 끼운 모듈은 빠지지 않습니다({} 필요). 기계당 최대 4개이고, 상점 가격은 250크레딧입니다. 화학자로 시작했다면 납품 개수를 채우고 순도가 목표보다 5포인트 넘게 낮지 않을 때 카르텔이 매주 모듈을 1개 줍니다. 아래 순서는 위키의 효과에 등급 배수와 수율을 곱해 정했습니다. {}가 부족하면 {} 첫 번째 모듈을 먼저 끼우세요.
+By day 10, an average rat eats about 950 kcal. That is about 25 credits of Pilk for about 174 credits of meat, leaving about 149.	평균적인 쥐 한 마리는 10일째까지 약 950 kcal를 먹습니다. 필크로 먹이면 약 25크레딧이 들고 고기 가치는 약 174크레딧이므로, 약 149크레딧이 남습니다.
+With one {} module the target is fixed at 160°C, so it goes straight past {}°C. You need 2 modules to set the temperature.	{} 모듈이 1개면 목표 온도가 160°C로 고정되어, {}°C에서 멈추지 않고 지나칩니다. 온도를 맞추려면 모듈이 2개 필요합니다.
+Only chemistry modules fit here. The number you install sets the yield, the heating or the maximum purity.	장착한 화학 모듈 수에 따라 장비의 수율, 가열 성능, 최대 순도가 달라집니다.
 Open {} bottle(s) of {}. You get about {} of {}, plus the same amount of {}.	{} {}병을 여세요. {}가 약 {} 나오고, {}도 같은 양이 들어 있습니다.
 Open · measure	개봉 · 측정
 Optional	선택
 Other amount	다른 금액
 Other food	일반 먹이
 Out of range	도달 불가
-Pack scav tools, then dump	폐기장 수색 도구를 챙긴 뒤 수색
+Pack your tools and search the dump	도구를 챙겨 폐기장 뒤지기
 Package	포장
 Harvest, water use, energy use, and profit scale with the number of machines.	같은 설정의 재배기를 여러 대 돌리면 수확량·물 사용량·에너지 사용량·이익이 재배기 수만큼 늘어납니다.
 Pawn shop calculators and guides	전당포 계산기와 가이드
-Peat (dispenser only)	피트 (디스펜서만)
+Peat (dispenser only)	피트(급이기 전용)
 Per night	하룻밤
 Performance	성능
-Performance and efficiency cut the 24 kJ base. The floor is 1 kJ.	성능과 효능이 기본 24 kJ를 줄입니다. 최소 1 kJ.
-Performance is the sum of the module percents. Every 25 points of Performance adds 1 unit of work per night.	성능은 모듈 퍼센트를 더한 값입니다. 성능을 25포인트 올릴 때마다 하룻밤 작업량이 1점 늘어납니다.
-Performance, efficiency and quality are shared modules on every machine. Specialist counts change nights, power and harvest for that crop only.	성능·효능·품질 설정은 모든 재배기에 적용됩니다. 전용 모듈 설정은 해당 작물의 재배 기간, 전기료, 수확량에만 적용됩니다.
-Performance, efficiency and quality are shared modules on every machine. The specialist counts below change nights, power and harvest for that crop only.	성능·효능·품질 설정은 모든 재배기에 적용됩니다. 아래 전용 모듈 설정은 해당 작물의 재배 기간, 전기료, 수확량에만 적용됩니다.
-Permits and buyers	허가증·손님
-Pick a kind, then press a free cell. Press a placed module to edit its numbers or remove it.	종류를 고른 뒤 빈 칸을 누르세요. 놓은 모듈을 누르면 숫자를 고치거나 뺄 수 있습니다.
-Picked-up bean is 44.8 mL mush and 8.0 mL caffeine before blender loss. Base 25.8 / 4.4, then production +10 / +2 mL and Potent +25%.	집어 든 커피 원두는 손실 전에 머시 44.8 mL, 카페인 8.0 mL입니다. 기준 25.8 / 4.4에 생산 +10 / +2 mL, 강함 +25%입니다.
-Picked-up cap is 14.4 mL before blender loss. Base 17.2, then production +2 mL and Weak −25%.	집어 든 캡 머시 14.4 mL (손실 전). 기준 17.2에 생산 +2 mL, 허약 −25%.
-Picked-up cap is 15.0 mL before blender loss. Base 18 mL, then production +2 mL and Weak −25%.	집어 든 캡 머시 15.0 mL (손실 전). 기준 18 mL에 생산 +2 mL, 허약 −25%.
-Picked-up cap is 22.0 mL before blender loss. 3 caps with 0 modules is 42.9 mL.	집어 든 캡 머시 22.0 mL (손실 전). 3개·모듈 0이면 42.9 mL.
-Picked-up cap is 48.8 mL before blender loss. Base 63.1, then production +2 mL and Weak −25%.	집어 든 캡 머시 48.8 mL (손실 전). 기준 63.1에 생산 +2 mL, 허약 −25%.
+Performance and Efficiency lower the base 24 kJ, down to a minimum of 1 kJ.	성능과 효능을 올리면 전력이 기본 24 kJ에서 최소 1 kJ까지 줄어듭니다.
+Performance is the sum of your modules' percentages. Every 25 points add 1 unit of work per night.	성능은 모듈 퍼센트를 더한 값입니다. 성능을 25포인트 올릴 때마다 하룻밤 작업량이 1점 늘어납니다.
+Performance, Efficiency and Quality apply to every machine. Crop module counts change the nights, power and harvest for that crop only.	성능·효능·품질 설정은 모든 재배기에 적용됩니다. 전용 모듈 설정은 해당 작물의 재배 기간, 전기료, 수확량에만 적용됩니다.
+Performance, Efficiency and Quality apply to every machine. The crop modules below change the nights, power and harvest for that crop only.	성능·효능·품질 설정은 모든 재배기에 적용됩니다. 아래 전용 모듈 설정은 해당 작물의 재배 기간, 전기료, 수확량에만 적용됩니다.
+Permits and buyers	허가증과 손님
+Choose a module, then click an empty cell. Click an installed module to edit its numbers or remove it.	모듈 종류를 고른 뒤 빈 칸을 누르세요. 놓은 모듈을 누르면 수치를 고치거나 뺄 수 있습니다.
+The bean you pick up gives 44.8 mL of mush and 8.0 mL of caffeine before blender loss: 25.8 and 4.4 mL base, +10 and +2 mL from Production, then +25% from Potent.	집어 든 커피 원두에서는 손실 전 머시 44.8 mL, 카페인 8.0 mL가 나옵니다. 기준 25.8 mL와 4.4 mL에 생산 +10 mL와 +2 mL, 강함 +25%를 적용한 값입니다.
+The cap you pick up gives 14.4 mL of mush before blender loss: 17.2 mL base, +2 mL from Production, then −25% from Weak.	집어 든 캡에서는 손실 전 머시 14.4 mL가 나옵니다. 기준 17.2 mL에 생산 +2 mL와 허약 −25%를 적용한 값입니다.
+The cap you pick up gives 15.0 mL of mush before blender loss: 18 mL base, +2 mL from Production, then −25% from Weak.	집어 든 캡에서는 손실 전 머시 15.0 mL가 나옵니다. 기준 18 mL에 생산 +2 mL와 허약 −25%를 적용한 값입니다.
+The cap you pick up gives 22.0 mL of mush before blender loss. 3 caps with 0 modules give 42.9 mL.	집어 든 캡에서는 손실 전 머시 22.0 mL가 나옵니다. 모듈 없이 3개를 갈면 42.9 mL입니다.
+The cap you pick up gives 48.8 mL of mush before blender loss: 63.1 mL base, +2 mL from Production, then −25% from Weak.	집어 든 캡에서는 손실 전 머시 48.8 mL가 나옵니다. 기준 63.1 mL에 생산 +2 mL와 허약 −25%를 적용한 값입니다.
 Picking the wrong recipe in the {} gives {}.	{}에서 레시피를 잘못 고르면 {}이 됩니다.
 Pills if undiluted	순수 상태 알약 수
-Power the furnace with an Energy Cell or connect it to the grid. Keep the output slot clear.	용광로를 두고 에너지 셀을 장착하거나 전력망에 연결하세요. 전원이 없거나 결과물 칸이 막혀 있으면 작업이 진행되지 않습니다.
+Place the furnace and power it with an Energy Cell or the grid. It stops if it has no power or the output slot is full.	용광로를 두고 에너지 셀을 장착하거나 전력망에 연결하세요. 전원이 없거나 결과물 칸이 막혀 있으면 작업이 진행되지 않습니다.
 Place the RAS and power it	RAS 배치와 전원
 Place the two Shabby RAS units (each with a water tank and a 50-charge Energy Cell). Low water kills roe and fry. You also get two Ghostwater jugs.	낡은 순환 수조 두 대를 두세요. 각 수조에는 물탱크와 충전량 50인 에너지 셀이 있습니다. 물이 부족하면 알과 치어가 죽습니다. 시작 장비에는 고스트워터 물통 두 개도 들어 있습니다.
 Plasma Cutter	플라즈마 절단기
 Pour it through the {} and filter the debris with {}. Each 1 mL of {} becomes 0.4 mL of debris and 0.6 mL of {}.	{}에 {}을 넣고 찌꺼기를 거르세요. {} 1 mL마다 찌꺼기 0.4 mL와 {} 0.6 mL가 나옵니다.
 Pour it through the {} and remove the {} with the {}.	{}에 {}을 넣고 {}를 거르세요.
 Power	전력
-Power and chip the printer	프린터 전원·칩
+Power the printer and insert a chip	프린터에 전원과 칩 넣기
 Power bill	전력비
 Power price	전력 단가
 Print guns, parts and mods on a 3D Printer, then sell under a weapon permit. The start kit is a printer, Liberator/Nestfire stock, mods and ammo, a Screwdriver and Class I Permit.	3D 프린터로 총·부품·개조품을 만들고, 게임 내 판매 허가증을 받아 판매할 수 있습니다. 시작 키트는 프린터, 리베레이터와 네스트파이어, 개조품·탄약, 드라이버, 1단계 허가증입니다.
 Print jobs · hover for details	인쇄 · 자세한 정보
-Print: Metal+CNC, Ingot ×1 → Parts ×3 (progress 30). Or dismantle an ordinary gun with a Screwdriver.	인쇄: 금속+CNC, 잉곳 1개로 총기 부품 3개(진행 30). 드라이버로 일반 총을 분해해도 나옵니다.
+With the Metal and CNC modules, 1 ingot prints 3 Gun Parts (progress 30). You can also get them by taking an ordinary gun apart with a Screwdriver.	금속 모듈과 CNC 모듈이 있으면 잉곳 1개로 총기 부품 3개를 인쇄합니다(진행도 30). 일반 총을 드라이버로 분해해도 나옵니다.
 Printer modules	프린터 모듈
 Privacy	개인정보 안내
 Production	생산
 Products · click to open	제품 · 클릭해서 열기
 Profit	이익
-Hydroponics profit = harvest revenue + the value of recovered seeds - seed costs - electricity costs. Net Seed Value is the value of recovered seeds minus the cost of seeds planted. Water volume and the 300-credit machine price stay out of profit.	이익 = 예상 매출 + 회수할 씨앗의 예상 가치 − 심은 씨앗의 비용 − 전기료. 물값과 재배기 구입비 300크레딧은 비용에서 제외합니다.
-Profit = sale base − 14 cr per handful − yeast − power. Yeast 10 / super 20 / reactor 0. Water, empty bottle and machine prices stay out.	이익 = 예상 매출 − 베리값(줌당 14크레딧) − 효모값 − 전기료. 효모 10 / 슈퍼 20 / 리액터 0. 물값·빈 병값·장비값은 비용에서 제외합니다.
-Put only 25 mL of {} in the pot at a time. {} is not used up, so 5× the {} in the pot is {}, which is enough. A {} is only 70% {}, so pour {}.	{}는 한 번에 25 mL만 냄비에 두세요. {}은 반응 중에 소모되지 않으니, 냄비에 있는 {}의 5배인 {}면 충분합니다. {}은 내용물의 70%만 {}이라 {}를 붓습니다.
+Profit = harvest sales + value of recovered seeds − cost of planted seeds − electricity. Net Seed Value is recovered seeds minus planted seeds. Water and the 300-credit machine are not counted.	이익 = 예상 매출 + 돌려받는 씨앗의 가치 − 심은 씨앗값 − 전기료입니다. 물값과 재배기값 300크레딧은 비용에 넣지 않습니다.
+Profit = estimated sales − berries (14 credits per handful) − yeast − power. Yeast costs 10 credits, Super Yeast 20 and a reactor nothing. Water, empty bottles and machines are not counted.	이익 = 예상 매출 − 베리값(한 줌에 14크레딧) − 효모값 − 전기료입니다. 효모값은 일반 10크레딧, 슈퍼 20크레딧이고 리액터는 들지 않습니다. 물, 빈 병, 기계값은 비용에 넣지 않습니다.
+Put only 25 mL of {} in the pot at a time. {} is not used up, so 5× the {} in the pot, {}, is enough. A {} is only 70% {}, so pour {}.	{}는 한 번에 25 mL만 냄비에 넣으세요. {}은 반응 중에 소모되지 않으니, 냄비에 있는 {}의 5배인 {}면 충분합니다. {}은 내용물의 70%만 {}이라 {}를 붓습니다.
 Put the adult male and female Tilapia plus the fertilized roe in a tank. A fed adult male of the same species fertilizes plain roe.	성어 암수 틸라피아와 수정란을 탱크에 넣으세요. 같은 종 수컷이 있어야 알이 수정됩니다.
 Put {} ({}) in the {} and blend. {} comes out to about {}.	{} {}를 {}로 갈아 주세요. {}가 약 {} 나옵니다.
 Quality	품질
-Quality keeps half, truncates it, then applies it to the count. Halves round away from zero.	품질은 절반으로 나눈 뒤 소수점 아래를 버리고, 그 값을 수확량에 적용합니다. 결과가 정확히 .5이면 0에서 멀어지는 정수로 반올림합니다. −1.5는 −2가 됩니다.
+Half of your Quality, with decimals dropped, is applied to the harvest. A result ending in exactly .5 rounds away from zero, so −1.5 becomes −2.	품질은 절반으로 나눈 뒤 소수점 아래를 버리고, 그 값을 수확량에 적용합니다. 결과가 정확히 .5이면 0에서 멀어지는 정수로 반올림합니다. −1.5는 −2가 됩니다.
 Raise tilapia in recirculating tanks for fillets and roe. The start kit is two RAS units, an adult pair, fertilized roe and feed.	순환 수조(RAS)에서 틸라피아를 키워 필레와 알을 팝니다. 순환 수조 2대와 성체 틸라피아 한 쌍, 수정란, 사료를 받고 시작합니다.
 Rat Wrangler	쥐 사육사
 Rat meat = prions	쥐고기 = 프리온
-At 30 Immunity, contaminated meat has about a 70% infection chance. If it reaches the feeder, use Empty to clear the feed.	쥐고기를 사료에 넣으면 프리온에 오염될 수 있습니다. 면역 30에서 감염 확률은 약 70%입니다. 이미 넣었다면 ‘비우기’를 눌러 급이기에 남은 사료를 모두 없애세요.
+Rat meat in the feed can spread prions. At 30 Immunity, the infection chance is about 70%. If some got in, press Empty to clear everything left in the dispenser.	쥐고기를 사료에 넣으면 프리온에 오염될 수 있습니다. 면역 30에서 감염 확률은 약 70%입니다. 이미 넣었다면 ‘비우기’를 눌러 급이기에 남은 사료를 모두 없애세요.
 Record donation	후원 의향 남기기
 Recovered	회수
-Refurbish · assemble	수리 · 조립
+Repair · assemble	수리 · 조립
 Related items	관련 아이템
 Remove	빼기
 Remove {}	{} 제거
-Replace breeders before Elder. Immunity Serum: +75% Immunity for 4 nights (+25% Hunger Rate). Steroid alone can drop Immunity into the danger zone.	번식쌍은 노령이 되기 전에 바꾸세요. 면역 혈청은 4밤 동안 면역 +75%(허기 증가율 +25%)입니다. 스테로이드만 쓰면 면역이 위험 구간으로 떨어질 수 있습니다.
+Replace breeders before they become elders. Immunity Serum gives +75% Immunity for 4 nights, but also +25% Hunger Rate. Using only steroids can push Immunity dangerously low.	번식쌍은 노령이 되기 전에 바꾸세요. 면역 혈청은 4밤 동안 면역을 75% 올리지만, 허기도 25% 빨리 집니다. 스테로이드만 쓰면 면역이 위험할 만큼 낮아질 수 있습니다.
 Reset checks	체크 표시 지우기
 Result	결과
 Rotate	회전
 Run the breeding loop	번식용 개체 관리
 Sale	판매
-Salvage and refurbish	분해·수리
+Take guns apart or repair them	총 분해하고 수리하기
 Save {}: add {} 25 mL at a time (it is not used up)	{} 절약: {}를 25 mL씩 나누어 넣기 (소모되지 않음)
 Scales from 80 g per bean	입력하면 80 g/개 기준 비례 추정
 Scan it. If {} is still left, add the same amount of clean {} and run the reaction again.	스캔해서 {}가 남아 있으면, 같은 양의 깨끗한 {}을 더 넣고 다시 반응시키세요.
 Scav Scanner	폐품 스캐너
 Score	점수
-Score: handfuls (small +2, normal +1, under/over 0, moldy −1, 2+ handfuls +1) + yeast +1 + water (pure/high +1 … gutter −3). 6+=Master, 5=Reserve, 3–4=Production.	점수: 줌 수(작은 베리 +2, 보통 베리 +1, 덜 익거나 너무 익은 베리 0점, 곰팡이 −1, 전체 2줌 이상이면 +1점) + 효모 +1 + 물(순수·고품질 +1 … 거터플로 −3). 6점 이상은 마스터, 5점은 리저브, 3–4점은 프로덕션입니다.
+The score adds up these points. Each handful of berries: small +2, normal +1, under- or overripe 0, moldy −1, plus 1 more if there are at least 2 handfuls. Yeast: +1. Water: from +1 for Pure or High Quality down to −3 for Gutterflow. 6 or more is Master, 5 is Reserve and 3–4 is Production.	점수는 다음을 더한 값입니다. 베리 한 줌마다 작은 베리 +2, 보통 베리 +1, 덜 익거나 너무 익은 베리 0, 곰팡이 핀 베리 −1이고, 모두 2줌 이상이면 +1입니다. 효모를 쓰면 +1, 물은 순수·고품질 +1부터 거터플로 −3까지입니다. 6점 이상은 마스터, 5점은 리저브, 3–4점은 프로덕션입니다.
 Scrap +10%	스크랩 +10%
-Scrap → ingot (smelt night)	스크랩 → 잉곳 (제련 밤)
-Screwdriver on an unwanted ordinary gun → Gun Parts. Parts on a keeper try one condition step (Poor→Fair→Good→Excellent). Repeats raise the success chance.	필요 없는 일반 총을 드라이버로 분해하면 총기 부품이 나옵니다. 남길 총은 총기 부품으로 상태 등급을 한 단계 올리는 데 도전할 수 있습니다(조악→보통→양호→최상). 시도할 때마다 부품이 소모되고, 반복하면 성공 확률이 올라갑니다.
+Smelt scrap into ingots	스크랩을 잉곳으로 제련하기
+Take ordinary guns you don't want apart with a Screwdriver to get Gun Parts. On a gun you want to keep, each Gun Part is one try at raising its condition a step (Poor → Fair → Good → Excellent). Each retry has a better chance.	필요 없는 일반 총을 드라이버로 분해하면 총기 부품이 나옵니다. 남길 총에는 총기 부품을 써서 상태 등급을 한 단계 올려 볼 수 있습니다(조악→보통→양호→최상). 시도할 때마다 부품이 사라지고, 다시 시도할수록 성공률이 오릅니다.
 Secure a scrap supply	스크랩 확보하기
 Security reputation	보안 평판
 Net Seed Value	씨앗 비용·회수 차액
-Sell to material buyers	재료 손님에게 팔기
+Sell to material buyers	재료를 찾는 손님에게 팔기
 Selling purity	판매 순도
-Selling purity {}: {} is toxic from 75% of a 0.5 mL pill, and lethal at 100%. Dilute into the 60s (street grade).	판매 순도 {}: {}는 0.5 mL 알약 기준 75%부터 독성, 100%면 치명입니다. 60%대(길거리 표준)로 희석하세요.
+Selling purity {}: in a 0.5 mL pill, {} is toxic from 75% purity and lethal at 100%. Dilute it to 60–69% (street grade).	판매 순도 {}: 0.5 mL 알약에서 {}는 순도 75%부터 독성, 100%면 치명적입니다. 60%대(길거리 표준)로 희석하세요.
 Send feedback	피드백 보내기
 Sending	보내는 중
-The Wire Cutter and Screwdriver each have a 10% chance to add their bonus item. Those rolls are separate from the Plasma Cutter. A Handy start gives a Shabby cutter.	와이어 커터와 드라이버는 각각 10% 확률로 보너스 아이템을 더 줍니다. 이 판정은 플라즈마 절단기와 따로입니다. 손재주 시작 특성이면 조악한 절단기를 받습니다.
+The Wire Cutter and Screwdriver each have their own 10% chance of a bonus item, separate from the Plasma Cutter. If you start with the Handy trait, you get a shabby Plasma Cutter.	와이어 커터와 드라이버는 플라즈마 절단기와 별개로 각각 10% 확률로 아이템을 하나 더 줍니다. ‘손재주’ 특성으로 시작하면 조악한 플라즈마 절단기를 받습니다.
 Set up the Furnace and power	용광로와 전원 준비
 Settings	설정
-Sex check and mark breeders	암수·번식 표시
+Check the sexes and mark breeders	암수를 확인하고 번식쌍 표시하기
 Shared modules	공통 모듈
-Six adults in a 30-cell cage already hit crowding tier 1 (>55%). At 70%/90% they can kill lighter cage-mates. Clear feces/corpses before 25% with a Cleaner Robot.	성체 기준 30칸 케이지에 6마리면 이미 밀집 1단계(55% 초과)입니다. 밀집도가 약 70% 또는 90%에 이르면 체중이 더 적은 쥐가 죽을 수 있습니다. 분변과 사체가 25%를 넘기 전에 청소 로봇으로 치우세요.
-Slots: Stock, Rail, Magazine, Underbarrel, Barrel, Special×3. Matching caliber alone does not prove a mag fits. Order stats must be strictly above the number — equal fails.	슬롯: 개머리판, 레일, 탄창, 하부, 총열, 특수×3. 구경이 같아도 탄창이 들어가지 않을 수 있습니다. 주문은 화력 같은 수치가 기준보다 커야 하고, 같은 값이면 실패입니다.
-Small	작음
+Six adults already put a 30-cell cage at overcrowding tier 1 (over 55%). At around 70% and 90%, rats may kill lighter cage-mates. Clear feces and corpses with a Cleaner Robot before they reach 25%.	성체 6마리면 30칸 케이지가 이미 밀집 1단계(55% 초과)입니다. 약 70%와 90%부터는 더 가벼운 쥐가 물려 죽을 수 있습니다. 분변과 사체가 25%를 넘기 전에 청소 로봇으로 치우세요.
+The slots are Stock, Rail, Magazine, Underbarrel, Barrel and three Specials. A magazine may not fit even if the caliber matches. When an order asks for a stat such as firepower, yours must be higher than the number; equal is not enough.	슬롯은 개머리판, 레일, 탄창, 하부, 총열, 특수 3칸입니다. 구경이 같아도 탄창이 맞지 않을 수 있습니다. 주문에 화력 같은 수치 조건이 있으면 그 값보다 높아야 하고, 같으면 실패입니다.
+Small	소형
 Small berries	작은 베리
 Small/normal · no seeds	소형·보통 크기 · 씨앗 미회수
-Schedule junk processing and smelting on separate nights. If both are queued for the same night, smelting takes priority.	같은 밤에는 제련과 정크 처리가 함께 돌지 않습니다. 일반 제련이 먼저 진행됩니다.
-If junk processing and smelting are queued for the same night, smelting takes priority. Use Flux when the higher purity is worth its cost. Keep the furnace powered and the output slot clear.	같은 밤에는 일반 제련이 정크 처리보다 먼저 진행됩니다. 플럭스는 순도를 올려 얻는 이익이 클 때만 쓰세요. 용광로에 전원을 공급하고, 결과물이 나올 칸을 비워 두세요.
+Smelting and junk processing don't run on the same night. If both are set, smelting goes first.	제련과 정크 처리는 같은 밤에 함께 돌아가지 않습니다. 둘 다 넣어 두면 제련이 먼저입니다.
+If both are set for the same night, smelting goes first. Use Flux only when the higher purity is worth its cost. Keep the furnace powered and the output slot clear.	같은 밤에는 일반 제련이 정크 처리보다 먼저 진행됩니다. 플럭스는 순도를 올려 얻는 이익이 클 때만 쓰세요. 용광로에 전원을 공급하고, 결과물이 나올 칸을 비워 두세요.
 Sources	출처
-With the default settings, Standard Yeast takes two nights to ferment. Age the bottle on a shelf or in an AgeWell.	기본 효모. 병·물·베리를 맞춘 뒤, 기본 설정에서는 발효에 2박이 걸립니다. 숙성은 선반 또는 에이지웰.
+Standard Yeast ferments in two nights with the default settings. Afterwards, age the bottle on a shelf or in an AgeWell.	기본 효모입니다. 기본 설정에서는 발효에 2밤이 걸립니다. 발효가 끝난 병은 선반이나 에이지웰에서 숙성하세요.
 Starting rent is higher and cash is 150. Figures from the Aquafarmer wiki and aquaculture guides.	초기 임대료가 더 높고 시작 현금은 150입니다. 수치는 양식 위키와 양식 안내를 기준으로 했습니다.
-Starts 10×3 at 100 durability. Drop a metal ingot to add a row (up to 10×8, +20 max durability). Scrap repairs 50% of max. Below 20 durability, escapes begin.	기본 10×3, 내구도 100. 금속 잉곳을 사용해 케이지를 한 줄 넓히면(최대 10×8) 최대 내구도가 20 오릅니다. 스크랩으로 수리하면 최대 내구도의 절반만큼 회복합니다. 내구도 20 미만이면 탈출이 시작됩니다.
+The cage starts at 10×3 with 100 durability. Use a Metal Ingot on it to add a row (up to 10×8) and 20 maximum durability. Scrap restores half of the maximum. Below 20 durability, rats start to escape.	케이지는 10×3칸, 내구도 100으로 시작합니다. 금속 잉곳을 쓰면 한 줄씩 넓어지고(최대 10×8) 최대 내구도가 20 오릅니다. 스크랩으로 수리하면 최대 내구도의 절반이 회복됩니다. 내구도가 20 미만이면 쥐가 탈출하기 시작합니다.
 Step-by-step guide	단계별 가이드
-Still +75 g/night. Average genes ≈305 g on day 4. Mature from day 3.	밤마다 75 g이 계속 늘습니다. 유전 형질이 평균이면 생후 4일째 약 305 g이 됩니다. 생후 3일째부터 번식할 수 있습니다.
+Still gains 75 g a night. With average genes, it weighs about 305 g on day 4. Rats can breed from day 3.	밤마다 75 g이 계속 늘습니다. 유전 형질이 평균이면 생후 4일째 약 305 g이 됩니다. 생후 3일째부터 번식할 수 있습니다.
 Stock the pair and roe	암수·알 넣기
 Strain	거르기
 Sturgeon	철갑상어
-Sum of the module percents. Every 25 points of Performance adds 1 unit of work per night.	모듈 퍼센트를 더한 값입니다. 성능을 25포인트 올릴 때마다 하룻밤 작업량이 1점 늘어납니다.
-Synthetic yeast always locks to Gloomberry Wine. The wiki lists no price — set the synthetic cost yourself.	합성 효모를 사용하면 ‘글룸베리’ 와인이 만들어집니다. 위키에 가격이 없어 단가는 직접 넣으세요.
+The sum of your modules' percentages. Every 25 points add 1 unit of work per night.	모듈 퍼센트를 더한 값입니다. 성능을 25포인트 올릴 때마다 하룻밤 작업량이 1점 늘어납니다.
+Synthetic Yeast always makes Gloomberry Wine. The wiki lists no price for it, so enter what you paid.	합성 효모를 쓰면 항상 글룸베리 와인이 됩니다. 위키에 합성 효모의 가격이 없으니 비용을 직접 입력하세요.
 Synthetic yeast price	합성 효모 가격
 Synthetic → Gloomberry	합성 → 글룸베리
-Take the Day-2 Junker intro visit (wholesale discount) and the Day-5 scavenger scrap trade. Lower-Level Junkers sell 3–4 Scrap Metal plus wire, filament and electronics.	인트로 2일차 고물상 방문(도매 할인)과 5일차 폐품 수집가의 스크랩 거래를 챙기세요. 하층 손님 중 고물상은 스크랩 금속 3~4개와 전선, 필라멘트, 전자 부품을 팝니다.
-Takes .22 / high-cap / extended mags. Permit I (Low) makes sales legal. Start kit includes Poor and New copies.	.22 탄창, 하이캡, 확장 탄창이 맞습니다. 허가증 I(하급)이 있으면 합법적으로 팔 수 있습니다. 시작 키트에도 조악과 새것 각 1정이 있습니다.
-Takes 10mm / high-cap / extended mags (shared with Sentinel Mk. III). Needs the Metal Printer module first.	10mm, 하이캡, 확장 탄창. 센티넬 Mk. III와 탄창이 호환됩니다. 금속 프린터 모듈이 먼저 필요합니다.
+Buy from the Junker who first visits on day 2 (wholesale discount) and take the scavenger's scrap trade on day 5. Junkers from the Lower Level sell 3–4 Scrap Metal, plus wire, filament and Electronic Parts.	2일차에 처음 오는 고물상의 도매 할인과 5일차 폐품 수집가의 스크랩 거래를 놓치지 마세요. 하층 지역의 고물상은 스크랩 금속 3~4개와 전선, 필라멘트, 전자 부품을 팝니다.
+Takes .22, high-capacity and extended magazines. With a Class I permit (low class) you can sell it legally. The starting kit has one in poor condition and one new.	.22 탄창과 대용량·확장 탄창을 쓸 수 있습니다. I단계 허가증(하급)이 있으면 합법적으로 팔 수 있습니다. 시작 키트에는 조악한 것과 새것이 1정씩 들어 있습니다.
+Takes 10mm, high-capacity and extended magazines, the same ones as the Sentinel Mk. III. You need the Metal Printer module first.	10mm 탄창과 대용량·확장 탄창을 쓰며, 센티넬 Mk. III와 탄창을 함께 쓸 수 있습니다. 금속 프린터 모듈이 먼저 필요합니다.
 Temperatures at a glance	온도 한눈에
 That cell already has a module.	그 칸에는 이미 모듈이 있습니다.
 The '{}' line on the {} — not the container total	{}의 '{}' 줄 값 — 용기 총량 아님
 The '{}' line on the {} — not the container total. Used when entered	{}의 '{}' 줄 값 — 용기 총량 아님. 입력 시 이 값으로 계산
-//! Step-by-step guides for Junker, Aquafarmer, Rat Wrangler and Gunsmith loops.
-//! Numbers come from community/wiki write-ups of the 1.0 Station build (2026-12).
-//! The 11 Dec 2026 update adds the Junker start, ruined machines, Recycler and Deconstructor.
-//! Furnace and dump figures stay on the 1.0.0.12 notes. Kit numbers are the wiki's beta table.
-
-use super::{HelpCard, tip_page};
-use crate::{use_tx, SpriteBench, StationPic, TxText};
-use leptos::prelude::*;
-
-struct FeedIcon {
-    src: &'static str,
-    label: TxText,
-}
-
-struct FishCard {
-    icon: &'static str,
-    name: TxText,
-    diet: TxText,
-    feeds: &'static [FeedIcon],
-    adult: TxText,
-    notes: TxText,
-}
-
-const FEED_MEAT: FeedIcon = FeedIcon {
-    src: 	용광로와 폐기장 수치는 1.0.0.12 기록입니다. 재활용기, 분해기, 폐기계 분해 I–III, 압축 도구는 2026년 12월 11일 업데이트 위키를 12월 13일에 대조했습니다. 그 문서 여러 곳이 아직 Open Beta이고, 시작 직업 정보 상자는 Coming Soon입니다. 여기 시작 키트는 그 위키의 베타 101-Rev2 표입니다. 평판 보너스나 용광로는 그 표에 없습니다.
-The bay is the same 4×4 as the blender. Each module has its own shape. The numbers add up, and a solvent-recovery piece returns alcohol only.	칸은 블렌더와 같은 4×4입니다. 모듈마다 모양이 다릅니다. 숫자는 합쳐지고, 용매 회수 모듈은 알코올만 회수합니다.
+The bay is 4×4, the same as the blender's. Modules come in different shapes, and their numbers add up. A Solvent Recovery Module returns alcohol only.	칸은 블렌더와 같은 4×4입니다. 모듈마다 모양이 다르고, 수치는 모두 더해집니다. 용매 회수 모듈은 알코올만 회수합니다.
 The blended mixture also holds {} and other things besides {}. Enter only the '{}' line.	블렌딩 결과에는 {} 외에 {} 등도 섞여 있습니다. 반드시 '{}' 줄 값만 넣으세요.
 The calculators stay free. The amount is kept as a note and is not charged to a card.	선택한 금액과 메시지만 기록합니다. 이 양식에서는 결제가 이루어지지 않습니다.
 The crop you selected.	선택한 작물
-The full note is under this heading. To correct a figure, send the in-game line from Contact.	잘못된 수치를 발견하면 게임 화면에 나온 값을 문의 페이지에서 알려 주세요.
-The icons above are gear and creature details. The Help card opens this tip page.	위 아이콘에서 자세한 정보와 사용 방법을 확인할 수 있습니다. 도움말 카드는 이 안내를 엽니다.
+Found a wrong number? Send us what the game shows from the Contact page.	틀린 숫자를 발견하면 게임에 나온 값을 문의 페이지로 알려 주세요.
+Click the icons above for details on gear and animals. The Help card opens this page.	위 아이콘을 누르면 장비와 동물의 자세한 정보가 나옵니다. 도움말 카드를 누르면 이 안내가 열립니다.
 Enter the price you paid for Synthetic Yeast. The default is 0 credits.	합성 효모 가격의 기본값은 0크레딧입니다. 합성 효모를 구매했다면 실제 구매가를 입력하세요.
 The tips below cover score, aging, power and profit. Click a yeast icon to go back to the comparison.	아래 팁은 점수, 숙성, 전력, 이익 계산입니다. 효모 아이콘을 누르면 다시 비교로 돌아갑니다.
 The tips below cover shared modules, crop modules and profit. Click a crop icon to go back to the comparison.	아래 팁은 공통 모듈, 작물 전용 모듈, 이익 계산입니다. 작물 아이콘을 누르면 다시 비교로 돌아갑니다.
 The yeast you selected.	선택한 효모
-This changes power. 100 brings a night down to 1 kJ.	효능이 높을수록 하룻밤에 필요한 에너지가 줄어듭니다. 효능 100이면 하룻밤 에너지 사용량이 1 kJ까지 내려갑니다.
-This is the first part of making {} from {}. Sizes can be mixed. Do the five checks below, in order.	먼저 {}을 {}에서 만드세요. 크기는 섞어도 됩니다. 아래 다섯 단계를 순서대로 하세요.
+Higher values use less power. At 100, a night takes 1 kJ.	효능이 높을수록 하룻밤에 필요한 에너지가 줄어듭니다. 효능 100이면 하룻밤 에너지 사용량이 1 kJ까지 내려갑니다.
+Start by making {} from {}. Sizes can be mixed. Follow the five steps below in order.	먼저 {}을 {}에서 뽑아야 합니다. 크기는 섞어도 됩니다. 아래 다섯 단계를 순서대로 하세요.
 This is the tooltip weights added together. If you enter it, the estimate uses weight instead of size, at 0.84 mL per gram.	아이템 툴팁에 적힌 무게를 합친 값입니다. 넣으면 크기 대신 이 무게로 추정하고, 1 g당 0.84 mL입니다.
 Tilapia	틸라피아
 Tilapia: roe (0) → fry (1) → juvenile 50 g (3) → adolescent 200 g (5) → adult 450 g (8) → elder 600 g (13). From day 27 each night has a 50% old-age death roll.	틸라피아: 알(0) → 치어(1) → 유어 50 g(3) → 아성어 200 g(5) → 성어 450 g(8) → 노령 600 g(13). 27일째부터 매일 밤 50% 확률로 노환으로 죽습니다.
 Tips	팁
 Tips · measured values	팁 · 실측 넣는 법
-Tools are not consumed on normal scav (except Hoarder debris piles). Pack them in a Toolbox (4×3) to free bag space.	일반 수색에서는 도구가 소모되지 않습니다. 비축 특성의 잔해 더미만 예외입니다. 공구 상자(4×3)에 넣어 영업 종료 후 가방 칸을 비우세요.
-Top up with traps	함정으로 보충
+Normal searches don't use up tools; only the debris piles from the Hoarder trait do. Pack them in a Toolbox (4×3) to save bag space.	일반 수색에서는 도구가 소모되지 않습니다. ‘비축’ 특성의 잔해 더미만 예외입니다. 공구 상자(4×3)에 담으면 가방 칸을 아낄 수 있습니다.
+Catch more rats with traps	쥐덫으로 쥐 보충하기
 Total weight	총 무게
-Traps · calories	함정 · 칼로리
-Under 180 g takes 2 cage cells. Fast growth, still cannot mate.	180 g 미만은 케이지 2칸. 성장은 빠르지만 아직 짝짓기를 하지 않습니다.
-Under or over	덜 익거나 너무 익은 베리
+Traps · calories	쥐덫 · 칼로리
+Rats under 180 g take up 2 cage cells. They grow fast but can't mate yet.	180 g 미만은 케이지 2칸을 차지합니다. 빨리 자라지만 아직 짝짓기는 하지 않습니다.
+Under- or overripe	덜 익거나 너무 익은 베리
 Units produced	생산 개수
 Update Log	수정 기록
 Use Language (top right) to change the display language.	오른쪽 위 ‘언어’ 메뉴에서 표시 언어를 바꿉니다.
-Use Parts on an owned gun to try one condition step (Poor→…→Excellent). Success or fail still spends Parts; repeats raise the chance.	보유한 총에 총기 부품을 사용하면 상태 등급을 한 단계 올릴 수 있습니다. 성공하든 실패하든 부품이 소모되고, 반복하면 성공률이 오릅니다.
-Usual numbers	원래 숫자
+Use a Gun Part on a gun you own to try to raise its condition by one step, from Poor up to Excellent. The part is used up whether it works or not, and each retry has a better chance.	가지고 있는 총에 총기 부품을 쓰면 상태 등급을 한 단계 올릴 수 있습니다. 성공하든 실패하든 부품은 사라지고, 다시 시도할수록 성공률이 오릅니다.
+Default numbers	기본 수치
 Watch the life stages	성장 단계 보기
 Water	물
 Weapon permits	허가증
@@ -515,27 +490,27 @@ Weight and measured	무게와 실측
 Weight and measured mush	무게와 머시 실측
 What you have	원료 개수
 When measured {} differs from the estimate	{} 실측이 추정과 다를 때
-When to type a measured value	실측을 넣는 법
+When to enter a measured value	측정값을 넣어야 할 때
 When {} is almost gone, fine-tune with {} diluted to about 10% in water.	{}이 거의 사라지면 {}을 물에 약 10%로 희석해서 미세 조정하세요.
 Wild ferment · power 1	야생 발효 · 발효 능력 1
 Wire · screws · crowbar	전선 · 나사 · 지렛대
 With fresh filters, strain with {} first, then with {}, then with {} once more.	새 필터로 {}을 먼저 거르고, 이어서 {}를 거른 다음 한 번 더 {}를 거르세요.
-Without a dispenser, drop loose food every night. Newborns start hungry — one missed night risks starvation.	사료 급이기가 없으면 매일 밤 케이지에 먹이를 넣어야 합니다. 갓 태어난 쥐는 허기 수치가 낮은 상태로 시작합니다. 수치가 낮을수록 더 배고프므로, 하룻밤만 먹이를 놓쳐도 굶어 죽을 수 있습니다.
-If you started with a different specialization, bait a Mouse Trap, then buy Ranching in Wild's Network (750 on Mark Up) for a weekly Rat Rancher.	이 직업으로 시작하지 않았다면 쥐덫에 치즈를 넣고, Wild’s Network의 사육 항목에서 호감도(마크업 트랙) 750을 채우세요. 조건을 충족하면 쥐 사육사가 일주일에 한 번 찾아옵니다.
-If you started with a different specialization, unlock Aquaculture in Wild's Network after completing Water Trading and reaching 400 favor. A retired aquafarmer visits about once a week.	양식업자로 시작하지 않았다면 물 거래 조건을 충족하고, 호감도 400에서 Wild’s Network의 ‘양식’을 해금하세요. 시작 장비를 받고, 은퇴한 양식업자가 매주 방문합니다.
-If you started with a different specialization, buy Retired Gunsmith in Wild's Network for 650 credits. Thursdays bring chips, filament, mods, and modules. More permits unlock rarer chips.	총기공으로 시작하지 않았다면 Wild’s Network에서 ‘은퇴한 총기공’을 650크레딧에 해금하세요. 목요일마다 칩, 필라멘트, 모드, 모듈을 가져옵니다. 허가증이 많을수록 희귀한 칩이 나옵니다.
+Without a feed dispenser, put food in the cage every night. Newborns start hungry, so missing a single night can starve them.	사료 급이기가 없으면 매일 밤 케이지에 먹이를 넣어야 합니다. 갓 태어난 쥐는 배고픈 상태로 시작하므로, 하룻밤만 걸러도 굶어 죽을 수 있습니다.
+If you started as something else, bait a Mouse Trap first, then buy Ranching in Wild's Network once Mark Up reaches 750. A Rat Rancher will then visit once a week.	다른 직업으로 시작했다면 먼저 쥐덫에 치즈를 넣고, Mark Up 트랙의 호감도 750을 채워 Wild’s Network에서 ‘사육’을 해금하세요. 그러면 쥐 사육사가 일주일에 한 번 찾아옵니다.
+If you started as something else, unlock Aquaculture in Wild's Network after completing Water Trading and reaching 400 favor. You get the starting equipment, and a retired aquafarmer visits about once a week.	다른 직업으로 시작했다면 물 거래를 마치고 호감도 400을 채운 뒤 Wild’s Network에서 ‘양식’을 해금하세요. 시작 장비를 받고, 은퇴한 양식업자가 일주일에 한 번쯤 찾아옵니다.
+If you started as something else, buy Retired Gunsmith in Wild's Network for 650 credits. He then comes every Thursday with chips, filament, mods and modules. The more permits you have, the rarer the chips.	다른 직업으로 시작했다면 Wild’s Network에서 ‘은퇴한 총기공’을 650크레딧에 해금하세요. 목요일마다 칩, 필라멘트, 모드, 모듈을 가져옵니다. 허가증이 많을수록 더 희귀한 칩이 나옵니다.
 Work	작업
 Write a message first.	메시지를 먼저 적어 주세요.
 Report an incorrect result, flag a missing step, or leave a donation note.	게임에서 확인한 수치가 계산 결과와 다르거나 공략에 빠진 단계가 있다면 알려 주세요. 후원 의향도 여기에 남길 수 있습니다.
-Yeast cost 0 while using the reactor. Same power as normal yeast, but it occupies the machine.	리액터를 쓰면 효모 비용은 0입니다. 발효 능력은 일반 효모와 같고, 기계 칸을 사용합니다.
-Yeast cost 0. Hardest to start and usually low score — berry and water grades matter more.	효모 비용 0. 시작이 가장 까다롭고 점수가 낮게 나오기 쉽습니다. 베리·물 등급을 더 신경 쓰세요.
-Yeast icons compare profit. Help opens the score, aging and power tips.	효모 아이콘을 눌러 이익을 비교하세요. 도움말에서 점수와 숙성·전력 비용 계산법을 볼 수 있습니다.
+With the reactor, yeast is free. It ferments as strongly as standard yeast, but you need room for the machine.	리액터를 쓰면 효모값이 들지 않습니다. 발효 능력은 일반 효모와 같고, 기계를 놓을 자리가 필요합니다.
+No yeast cost, but it is the hardest to start and usually scores low, so berry and water grades matter more.	효모값이 들지 않지만 발효를 시작하기가 가장 까다롭고 점수도 낮은 편입니다. 베리와 물의 등급에 더 신경 쓰세요.
+Click the yeast icons to compare profit. Help explains score, aging and power.	효모 아이콘을 눌러 이익을 비교하세요. 도움말에서 점수와 숙성·전력 비용 계산법을 볼 수 있습니다.
 Yeast · click to view	효모 · 클릭해서 보기
 Yield {}%	수율 {}%
 does not finish	끝나지 않음
 does not start	발효 안 됨
 injectors	개
-kcal/credit: Pilk & Icecream 37.5 → Peat 32 → Nutrifruit 20. Peat is canned — dispenser only.	칼로리/크레딧: 필크와 베이의 아이스크림 37.5 → 피트 32 → 뉴트리프루트 20. 피트는 통조림이라 디스펜서에만 넣습니다.
+Calories per credit: Pilk and Bei's Icecream 37.5, Peat 32, Nutrifruit 20. Peat is canned, so it only works in a dispenser.	1크레딧당 칼로리는 필크와 베이의 아이스크림이 37.5, 피트가 32, 뉴트리프루트가 20입니다. 피트는 통조림이라 급이기에만 넣을 수 있습니다.
 locked {}°C	고정 {}°C
 max 160°C	최대 160°C
 never	안 끝남
@@ -548,11 +523,11 @@ pills (diluted, estimate)	알 (희석 기준, 추정)
 {} (in portions)	{} (분할)
 {} (removes {})	{} ({} 제거)
 {} a night · {}	하룻밤 {} · {}
-{} a night · {} nights · {}	하룻밤 {} · {}박 · {}
+{} a night · {} nights · {}	하룻밤 {} · {}밤 · {}
 {} bottles	{} 병
-{} breaks from 55°C, {} from 60°C, {} from 70°C, and {} from 100°C.	{}은 55°C, {}은 60°C, {}은 70°C, {}은 100°C부터 상합니다.
-{} c  (base {} × {})	{} c  (기본 {} × {})
-{} can mix small, normal and large in one pot. Estimated {} adds the size averages.	{}는 작음·보통·큼을 한 냄비에 섞을 수 있습니다. 추정 {}는 크기별 대표값을 더한 것입니다.
+{} breaks down from 55°C, {} from 60°C, {} from 70°C and {} from 100°C.	{}은 55°C, {}은 60°C, {}은 70°C, {}은 100°C부터 분해됩니다.
+{} cr  (base {} × {})	{} cr  (기본 {} × {})
+{} can mix small, normal and large in one pot. Estimated {} adds the size averages.	{}는 소형·보통·대형을 한 냄비에 섞을 수 있습니다. 추정 {}는 크기별 대표값을 더한 것입니다.
 {} count	{} 개수
 {} for extraction	추출용 {}
 {} is lethal from 0.25 mL in a 4 mL {} (6.25% purity).	{}은 4 mL {} 중 0.25 mL(순도 6.25%)부터 치명적입니다.
@@ -564,14 +539,14 @@ pills (diluted, estimate)	알 (희석 기준, 추정)
 {} produced	생성된 {}
 {} scales with weight, so entering the summed tooltip weight in 'Total weight' is more accurate.	{}는 무게에 비례하므로, 아이템 툴팁의 무게 합계를 '총 무게'에 넣으면 더 정확합니다.
 {} yield	{} 수율
-{} {} (1/4 of the {}) is full speed. Less is slower, and more is not faster. It is not used up.	{} {} ({}의 1/4)이면 최대 속도입니다. 더 적으면 느리고, 더 많아도 빨라지지 않습니다. 반응 중에는 소모되지 않습니다.
+Add {} {} (1/4 of the {}) for full speed. Less is slower, and more doesn't help. It is not used up.	{} {} ({}의 1/4)이면 최대 속도입니다. 더 적으면 느리고, 더 많아도 빨라지지 않습니다. 반응 중에는 소모되지 않습니다.
 {} · alcohol only	{} · 알코올만
 {} · cannot dry	{} · 증발 불가
-{}, {} and {} can't be removed once overdosed ({} and {} cancel each other). Add little by little and scan.	{}·{}·{}는 넘치면 제거할 수 없습니다({}과 {}는 서로 상쇄 가능). 조금씩 넣고 매번 스캔하세요.
+{}, {} and {} can't be removed if you add too much, except that {} and {} cancel each other out. Add a little at a time and scan.	{}·{}·{}는 너무 많이 넣으면 빼낼 수 없습니다({}과 {}는 서로 중화됩니다). 조금씩 넣고 매번 스캔하세요.
 {}s · ×{}	{}초 · ×{}
 ~{}	약 {}
-© Questing Goose Studio. The name Probably Stolen, its sprites and its pictures stay with their owners. This page only shows those assets as a fan tool.	© Questing Goose Studio. Probably Stolen의 이름, 스프라이트, 그림에 대한 권리는 원작자에게 있습니다. 이 사이트에서는 게임 이미지를 공략과 계산기 화면에 사용합니다.
-−17 g/night and Fertility −15%. From day 14×Longevity: 75% chance of old-age death each night.	매일 밤 17 g이 줄고 번식력이 15% 낮아집니다. 14일에 수명 배율을 곱한 날부터 매일 밤 75% 확률로 노환으로 죽습니다.
+© Questing Goose Studio. The name Probably Stolen, its sprites and its artwork belong to their owners. This fan site only uses game images in its guides and calculators.	© Questing Goose Studio. Probably Stolen의 이름과 스프라이트, 그림에 대한 권리는 원작자에게 있습니다. 이 팬 사이트는 가이드와 계산기에만 게임 이미지를 씁니다.
+Loses 17 g and 15% Fertility every night. From day 14 × Longevity, it has a 75% chance to die of old age each night.	매일 밤 17 g이 줄고 번식력이 15% 낮아집니다. 14일 × 수명 배율이 지나면 매일 밤 75% 확률로 노환으로 죽습니다.
 Revenue and ingredient costs scale with the number of bottles.	예상 매출과 재료비는 병 수에 비례합니다.
 The machine sits on the left, materials on the right. Hover over or select a step to see the instructions.	기계는 왼쪽, 재료는 오른쪽입니다. 단계에 마우스를 올리거나 누르면 방법이 나옵니다.
 lang.en	English
@@ -596,11 +571,11 @@ bottle	병
 Filters	필터
 Grind	갈기
 {count} × {size}	{size} {count}개
-{} small, {} normal	작음 {}, 보통 {}
-huge {}	아주 큼 {}
-large {}	큼 {}
+{} small, {} normal	소형 {}, 보통 {}
+huge {}	특대형 {}
+large {}	대형 {}
 normal {}	보통 {}
-small {}	작음 {}
+small {}	소형 {}
 {} × {} machines = {}	{} × {}대 = {}
 {} (first {})	{} (첫 {})
 Filter	여과
@@ -631,7 +606,7 @@ CNC Module	CNC 모듈
 Crowbar	지렛대
 Electronic Parts	전자 부품
 Flux	플럭스
-Gun Parts	총 부품
+Gun Parts	총기 부품
 Gutterflow Pellet	거터플로 펠릿
 Immunity Serum	면역 혈청
 Industrial Fish Feed	산업 사료
@@ -693,7 +668,7 @@ Fill it to 749 mL	최소 749 mL가 되도록 물을 채우세요
 Furnace and dump tools: flashlight, scanner, cutter.	용광로와 폐기장 도구: 손전등, 스캐너, 절단기.
 Home	메인
 Machine modules	기계 모듈
-Metal · CNC · Batch	금속 · CNC · 일괄
+Metal · CNC · Batch	금속 · CNC · 근접 일괄
 Pick a yeast and start it	효모를 고르고 시작하세요
 Probably Stolen	Probably Stolen
 Product icons, process notes, and amount calculator.	제품 아이콘, 공정 메모, 양 계산.
@@ -716,8 +691,8 @@ cr/kJ	cr/kJ
 {} modules	{} 모듈
 {} performance	{} 성능
 {} quality	{} 품질
-Report an incorrect result or a missing step. Donations go through Buy Me a Coffee.	숫자가 다르거나 단계가 빠졌으면 적어 주세요. 후원은 Buy Me a Coffee입니다.
-The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	계산기는 무료입니다. 후원은 Buy Me a Coffee에서 받습니다. 이 사이트는 카드 번호를 보지 않습니다.
+Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	틀린 숫자나 빠진 단계가 있으면 알려 주세요. 후원은 Buy Me a Coffee에서 받습니다.
+The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	계산기는 무료입니다. 후원은 Buy Me a Coffee에서 받으며, 이 사이트는 카드 번호를 볼 수 없습니다.
 Donate on Buy Me a Coffee	Buy Me a Coffee에서 후원
 Buy Me a Coffee QR code	Buy Me a Coffee QR
 Start a new batch	새 배치 시작
@@ -753,8 +728,8 @@ Mix	혼합
 Finish	마감
 Assemble	조립
 Clean	세척
-Under 45% purity is refused	순도 45% 미만은 거절됩니다
-Enter a round count	발수를 넣으세요
+Purity below 45% is refused	순도 45% 미만은 거절됩니다
+Enter the number of rounds	발수를 넣으세요
 For {} × {}	{} {}발에
 {} uses per 50 mL	50 mL당 {}회분
 Finished	완성
@@ -764,17 +739,315 @@ Best {}	권장 {}
 One less: {}	{} 하나 빼기
 One more: {}	{} 하나 더하기
 Row {}, column {}	{}행 {}열
-Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	만들 탄과 발수를 넣으세요. 순도·가열은 아래 장비를 따릅니다. 전자부품과 스크랩은 장전기에 올린 개수입니다.
+Choose the ammo and how many rounds you want. Purity and heating follow the equipment settings below. Electronic Parts and scrap are the ones you put in the press.	만들 탄약과 발수를 고르세요. 순도와 가열에는 아래 장비 설정을 적용합니다. 전자 부품과 스크랩은 장전기에 넣은 개수입니다.
 Before	하기 전
 After	끝난 뒤
 Total	합계
-The container before this step and after it.	이 단계를 하기 전과 끝난 뒤의 용기 안입니다.
+What is in the container before and after this step.	이 단계를 하기 전과 끝낸 뒤에 용기에 든 내용물입니다.
 Microbes die once the mix is 40% alcohol or more.	알코올이 40% 이상이면 미생물이 죽습니다.
 Steps done	끝낸 단계
 Gear · click to view	장비 · 클릭해서 보기
 Growth stages · click to view	성장 단계 · 클릭해서 보기
-Prints and reloading · click to view	인쇄 · 장전 · 클릭해서 보기
+Prints and reloading · click to view	인쇄와 장전 · 클릭해서 보기
 Click an icon and its details appear here.	아이콘을 누르면 자세한 정보가 여기에 나옵니다.
-The machine sits on the left, materials on the right. Click a step to see the instructions.	기계는 왼쪽, 재료는 오른쪽입니다. 단계를 누르면 방법이 나옵니다.
-Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	체크박스나 '이 단계 완료' 버튼을 누르면 단계가 끝난 것으로 표시됩니다. 체크박스를 다시 누르면 지워집니다.
+Machines are on the left and materials on the right. Click a step to see how to do it.	기계는 왼쪽, 재료는 오른쪽입니다. 단계를 누르면 방법이 나옵니다.
+Tick the box or press Step done to mark a step as finished. Clear the tick to undo it.	체크박스나 '이 단계 완료' 버튼을 누르면 완료로 표시됩니다. 체크박스를 다시 누르면 표시가 지워집니다.
 Click a step on the counter or in the list to see the instructions.	작업대 위의 그림이나 목록의 단계를 누르면 방법이 펼쳐집니다.
+.22 SR non-lethal	.22 SR 비살상
+.22 SR	.22 SR
+.22 SR AP	.22 SR 철갑탄
+10mm non-lethal	10mm 비살상
+10mm	10mm
+10mm AP	10mm 철갑탄
+12-gauge non-lethal	12게이지 비살상
+12-gauge	12게이지
+12-gauge flechette	12게이지 플레셰트
+25mm less-than-lethal	25mm 저살상
+25mm high explosive	25mm 고폭탄
+25mm AP	25mm 철갑탄
+25mm airburst	25mm 공중폭발탄
+Primers, projectiles and casings (each)	뇌관·탄두·탄피 (각각)
+Restricted chemical bottles (150 mL)	제한 화학 용품 병 (150 mL)
+Casings recovered	회수되는 탄피
+Powder uses per 50 mL	50 mL당 화약 사용 횟수
+Rejected	만들 수 없음
+Finisher runs	화학 마감기 작동 횟수
+Powder uses needed for these rounds	탄약에 필요한 화약 사용 횟수
+Reloading press, per night	장전기 하룻밤
+{} kJ · {} work	{} kJ · 작업량 {}
+Nights · total energy	걸리는 밤 · 총 전력
+{} nights · {} kJ	{}밤 · {} kJ
+Powder uses produced	만들어지는 화약 사용 횟수
+{} cr  (90 cr per 60 uses, no grade multiplier)	{}크레딧  (60회분 = 90크레딧, 등급 배수 없음)
+The {} rejects gunpowder below 45% purity. This batch is at {}.	{}에서는 순도가 45% 이상이어야 화약을 만들 수 있습니다. 이번 배치의 순도는 {}입니다.
+Pharma Grade gives 45 uses per 50 mL. Lab Pure (99%) gives 60, but that takes 3 {} modules. A 2nd module alone does not raise the yield.	제약 등급은 50 mL당 45회분이 나옵니다. 실험실 순수(99%)는 60회분이지만 {} 모듈이 3개 필요합니다. 모듈을 2개까지만 달면 나오는 양이 늘지 않습니다.
+With no modules, the {} stays at 99°C. Charcoal needs 130–150°C, and killing the saltpeter culture takes 100°C.	모듈이 없으면 {} 온도가 99°C에 고정됩니다. 숯을 만들려면 130–150°C, 질산칼륨 배양균을 죽이려면 100°C가 필요합니다.
+With 1 module, the {} heats straight to 160°C, but charcoal burns above 150°C. You need 2 modules to stop at 100°C and at 130–150°C.	모듈이 1개면 {} 온도가 160°C에 고정되는데, 숯은 150°C를 넘으면 타 버립니다. 100°C와 130–150°C에 맞추려면 모듈이 2개 필요합니다.
+The wiki lists casing cleaning only for .22 and 10mm, so no cleaning work is added for this caliber.	위키에는 .22와 10mm 탄피의 세척법만 나와 있습니다. 이 구경은 세척 작업량을 더하지 않고 계산합니다.
+0 (rejected)	0(제작 불가)
+Blend meal caps, dream caps or nutrifruit, then dry the mix completely in the {}. To get {} of charcoal, heat the dry mix on the {} at 130–150°C; above 150°C it burns. With nutrifruit, first add {} equal to the protein volume and strain it through a {}. You need about {} of dry material: the Complete Chemist Guide (101-Rev5) says dry starch, sugar and plant matter turn into half their volume of charcoal. The in-game manual mentions only plant matter and starch, and gives no ratio. Sugar mixed 1:1 with acid or base turns into debris, not charcoal.	식사 캡, 드림 캡, 뉴트리프루트 중 하나를 갈아 {}에서 완전히 말리세요. 숯 {}를 만들려면 말린 재료를 {}에서 130–150°C로 가열합니다. 150°C를 넘으면 타 버립니다. 뉴트리프루트를 쓴다면 먼저 단백질과 같은 양의 {}을 넣고 {}로 거르세요. 말린 재료는 약 {} 필요합니다. 정밀 화학 가이드(101-Rev5)에 따르면 마른 전분·설탕·식물성 물질은 부피의 절반이 숯이 됩니다. 게임 매뉴얼에는 식물성 물질과 전분만 나오고 비율은 없습니다. 설탕을 산이나 염기와 1:1로 섞으면 숯이 아니라 찌꺼기가 됩니다.
+Blend animal feces into organic waste. Add catalytic culture (1/20 of the waste volume) and minerals from a hydroponic nutrient tablet (1/40). Keep the mix at 20–40°C; room temperature is fine, so don't heat it yet. Once it has converted, add water, strain it through a {}, heat it to 100°C to kill the culture, and dry it in the {} until you have {} of saltpeter. Temperatures above 70°C, chlorine and UV light all kill the culture while it is still working. If you buy saltpeter instead, a bottle holds 150 mL and this batch needs {} of them. The Complete Chemist Guide says about a quarter of the organic waste becomes saltpeter and the culture is not used up, so plan on roughly {} of waste. The in-game manual gives no yield.	동물 배설물을 갈아 유기 폐기물을 만드세요. 여기에 촉매 배양액을 폐기물 부피의 1/20, 수경 영양 알약에서 얻은 미네랄을 1/40만큼 넣습니다. 온도는 20–40°C로 유지합니다. 실온이면 충분하니 아직 가열하지 마세요. 반응이 끝나면 물을 넣고 {}로 거른 뒤, 100°C로 가열해 배양균을 죽이고, {}에서 질산칼륨 {}가 남을 때까지 말립니다. 배양 중에 70°C를 넘거나 염소, 자외선에 닿으면 균이 죽습니다. 질산칼륨을 사서 쓴다면 한 병이 150 mL이고 이번 배치에는 {}병이 필요합니다. 정밀 화학 가이드에 따르면 유기 폐기물의 약 1/4이 질산칼륨이 되고 배양액은 줄지 않으므로, 폐기물은 약 {} 준비하세요. 게임 매뉴얼에는 수율이 나오지 않습니다.
+Put {} of {}, {} of {} and {} of {} in one container. That is the 75/15/10 ratio, and each 50 mL makes one batch; you are making {}. Don't filter the mix, because that would take out the charcoal and sulfur. The {} switches between 0.10 mL and 0.05 mL doses. It costs 150 credits, and the Retired Chemist brings one on 50% of visits once you own that network upgrade. Sulfur comes in Common Chemical Supplies.	{} {}, {} {}, {} {}를 한 용기에 넣으세요. 순서대로 75:15:10 비율이고, 50 mL가 한 배치입니다. 이번에는 {}배치를 만듭니다. 섞은 뒤에는 거르지 마세요. 숯과 황이 걸러져 나갑니다. {}은 한 번에 옮기는 양을 0.10 mL와 0.05 mL로 바꿀 수 있습니다. 가격은 150크레딧이고, 은퇴한 화학자 업그레이드를 산 뒤에는 화학자가 올 때 50% 확률로 가져옵니다. 황은 일반 화학 용품에 들어 있습니다.
+Dry the mix, select '{}' on the {} and press Output. Each run uses {} and gives {} uses at this grade. {} runs give {} uses in total. A full handful is 60 uses and lists at 90 credits. Anything under 45% purity is rejected.	혼합물을 말린 뒤, '{}' 레시피를 {}에서 고르고 Output을 누르세요. 한 번에 {}를 쓰고, 이 순도에서는 {}회분이 나옵니다. {}번 작동하면 모두 {}회분입니다. 화약 한 줌은 60회분이고 기본가는 90크레딧입니다. 순도가 45%보다 낮으면 만들 수 없습니다.
+Load {} × {}. Each round takes {} work, {} uses of gunpowder, and one primer, one projectile and one casing. The press does {} work and uses {} kJ a night. Assembly and casing cleaning share that work, so the whole job takes {} nights and {} kJ. Each common Electronic Part saves 2 kJ a night. Each Scrap Metal adds 10 work and 2 kJ. The wiki doesn't say how many slots the press has, so this calculator allows up to 4 of each, like the other machines.	{}발({})을 장전합니다. 한 발에 작업량 {}, 화약 {}회분, 뇌관·탄두·탄피가 하나씩 듭니다. 장전기는 하룻밤에 작업량 {}을 처리하고 {} kJ를 씁니다. 조립과 탄피 세척이 이 작업량을 나눠 쓰므로, 모두 끝내는 데 {}밤, {} kJ가 필요합니다. 일반 전자 부품은 1개당 전력을 하룻밤 2 kJ 줄이고, 스크랩 금속은 1개당 작업량을 10, 전력을 2 kJ 늘립니다. 장전기의 부품 칸 수는 위키에 없어서, 계산기에서는 다른 기계처럼 4개까지만 넣을 수 있습니다.
+Clean used casings	쓴 탄피 세척
+Cleaning one full stack of 10 used casings takes {} work. With {} Scrap Metal fitted, each stack gives back {} casings. {} stacks give {} casings and take {} work, done on the same nights as the assembly above. Leave the field at 0 to skip this step.	쓴 탄피 10개 한 묶음을 세척하는 데 작업량 {}이 듭니다. 스크랩 금속을 {}개 끼우면 묶음마다 탄피 {}개를 돌려받습니다. {}묶음이면 탄피 {}개가 나오고 작업량은 {}입니다. 위의 조립과 같은 밤에 함께 처리합니다. 세척하지 않으려면 0으로 두세요.
+The wiki has no cleaning recipe for this caliber. A stack of .22 casings takes 50 work, and a stack of 10mm takes 80.	이 구경의 탄피 세척법은 위키에 없습니다. 참고로 .22는 한 묶음에 작업량 50, 10mm는 80이 듭니다.
+Turn dream caps into Nomore (naloxone) injectors. Change the number of caps, their weight, mush, protein or extract, and the other fields update to match.	드림 캡으로 노모어(날록손) 주사기를 만드는 공정입니다. 개수, 무게, 머시, 단백질, 추출물 중 하나를 바꾸면 나머지도 맞춰 바뀝니다.
+Gunpowder → ammo	화약 → 탄약
+Mix 75/15/10, make gunpowder in the finisher, and let the press load ammo overnight. The powder must be at least 45% pure.	세 재료를 75:15:10으로 섞어 화약을 만들고, 장전기로 하룻밤 동안 탄약을 조립합니다. 화약 순도는 45% 이상이어야 합니다.
+Change any field and the number of caps, weight, mush, protein and extract update together. If you enter a measured mush volume, it is matched with large caps first, then normal, then small.	한 칸을 바꾸면 개수, 무게, 머시, 단백질, 추출물이 함께 바뀝니다. 측정한 머시 양을 넣으면 큰 캡부터 채우고, 남는 양을 보통, 작은 캡 순으로 나눠 개수를 맞춥니다.
+Total weight of all the caps. If you change it, the caps are recounted as large first, then normal, then small.	캡 전체의 무게입니다. 값을 바꾸면 큰 캡, 보통 캡, 작은 캡 순으로 개수를 다시 맞춥니다.
+Calculated from the number of caps. If you enter a measured amount, the caps are recounted as large first, then normal, then small, and weight, protein and extract update to match.	캡 개수로 계산한 값입니다. 측정한 양을 넣으면 큰 캡, 보통 캡, 작은 캡 순으로 개수를 다시 맞추고 무게, 단백질, 추출물도 함께 바꿉니다.
+Calculated from the number of caps. If you change it, the caps are recounted as large first, then normal, then small.	캡 개수로 계산한 값입니다. 값을 바꾸면 큰 캡, 보통 캡, 작은 캡 순으로 개수를 다시 맞춥니다.
+50% of the mush. If you change it, the caps are recounted as large first, then normal, then small.	머시의 50%입니다. 값을 바꾸면 큰 캡, 보통 캡, 작은 캡 순으로 개수를 다시 맞춥니다.
+Change the count, mush, protein or extract, and the others update to match. If you enter a measured mush volume, the count changes to fit it.	개수, 머시, 단백질, 추출물 중 하나를 바꾸면 나머지도 맞춰 바뀝니다. 측정한 머시 양을 넣으면 그 양에 맞는 개수로 계산합니다.
+Calculated from the count. If you enter a measured amount, the count, protein and extract change to fit it.	개수로 계산한 값입니다. 측정한 양을 넣으면 개수, 단백질, 추출물이 그 양에 맞게 바뀝니다.
+Calculated from the count. If you change it, the count is adjusted to match.	개수로 계산한 값입니다. 값을 바꾸면 그 양에 맞게 개수도 바뀝니다.
+50% of the mush. If you change it, the count and the other fields update to match.	머시의 50%입니다. 값을 바꾸면 개수와 다른 칸도 맞춰 바뀝니다.
+Change the count, weight, mush, fat or protein, and the others update to match. If you enter a measured mush volume, the count changes to fit it.	개수, 무게, 머시, 지방, 단백질 중 하나를 바꾸면 나머지도 맞춰 바뀝니다. 측정한 머시 양을 넣으면 그 양에 맞는 개수로 계산합니다.
+Each bean weighs 80 g. If you change the weight, the count, mush, fat and protein update to match.	커피 원두는 하나에 80 g입니다. 무게를 바꾸면 개수, 머시, 지방, 단백질도 맞춰 바뀝니다.
+Calculated from the count. If you enter a measured amount, the count is adjusted to match.	개수로 계산한 값입니다. 측정한 양을 넣으면 그 양에 맞게 개수도 바뀝니다.
+Ammo type	탄약 종류
+Number of rounds	만들 개수
+rounds	발
+Each round uses one primer, one projectile and one casing.	한 발에 뇌관, 탄두, 탄피가 하나씩 듭니다.
+Electronic Parts fitted	장착한 전자 부품
+pcs.	개
+Each common Electronic Part saves 2 kJ a night. The wiki doesn't give a slot count, so the limit here is 4.	일반 전자 부품 1개당 전력이 하룻밤 2 kJ 줄어듭니다. 부품 칸 수는 위키에 없어서 4개까지만 넣을 수 있게 했습니다.
+Scrap Metal fitted	장착한 스크랩 금속
+Each piece adds 10 work and 2 kJ. When cleaning casings, every 2 pieces return one extra casing.	1개당 작업량이 10, 전력이 2 kJ 늘어납니다. 탄피를 세척할 때는 2개마다 탄피를 1개 더 돌려받습니다.
+Used casings to clean	세척할 탄피 묶음
+stacks of 10	묶음 (10개)
+A stack of .22 casings takes 50 work, and a stack of 10mm takes 80. Other calibers have no cleaning recipe.	.22 탄피는 한 묶음에 작업량 50, 10mm는 80이 듭니다. 다른 구경은 세척 레시피가 없습니다.
+Charcoal 130–150°C · 45% purity or more	숯 130–150°C · 순도 45% 이상
+Click a product icon and enter how many ingredients you have. The weight, mush, protein, extract and steps all update. Tick off each step as you finish it.	제품 아이콘을 누르고 가지고 있는 원료 개수를 넣으세요. 무게, 머시, 단백질, 추출물과 공정이 그에 맞게 바뀝니다. 끝낸 단계는 체크해 두세요.
+If you enter a measured mush volume, it is matched with large caps first, then normal, then small, and the other fields update to match. Enter the figure on the scanner's mush line, not the total in the container.	측정한 머시 양을 넣으면 큰 캡, 보통 캡, 작은 캡 순으로 개수를 맞추고 다른 칸도 함께 바꿉니다. 용기 전체의 양이 아니라 성분 분석기에 나온 머시 항목의 값을 넣으세요.
+Your modules and numbers are saved in this browser, so they survive a refresh. Nothing is sent to the server.	배치한 모듈과 입력한 숫자는 이 브라우저에만 저장됩니다. 새로고침해도 남아 있고, 서버로 보내지 않습니다.
+How the linked fields work	서로 연결된 입력 칸
+The number of caps, weight, mush, protein and extract all describe the same batch. For example, enter 3 normal caps and the other fields fill in for three caps of 32.5 g each.	개수, 무게, 머시, 단백질, 추출물은 모두 같은 재료를 나타냅니다. 예를 들어 보통 캡 3개를 넣으면, 32.5 g짜리 3개 기준으로 나머지 칸이 채워집니다.
+A measured mush volume is matched with large caps first. What is left over is matched with normal caps, then small ones, and weight, protein and extract are worked out from that count.	측정한 머시 양은 큰 캡부터 맞춥니다. 남는 양은 보통 캡, 작은 캡 순으로 나누고, 그 개수로 무게, 단백질, 추출물을 계산합니다.
+The calculator assumes 20.5 g for a small cap, 32.5 g for a normal one and 75 g for a large one. If you change the total weight, it is split into large caps first, then normal, then small.	캡 무게는 작은 것 20.5 g, 보통 32.5 g, 큰 것 75 g으로 계산합니다. 총 무게를 바꾸면 큰 캡, 보통 캡, 작은 캡 순으로 나눕니다.
+If you change the number of {} modules, the count and weight stay the same, but mush, protein and extract are recalculated.	{} 모듈 수를 바꾸면 개수와 무게는 그대로 두고 머시, 단백질, 추출물을 다시 계산합니다.
+The blended mix contains {} as well as {}. Enter only the '{}' line in the mush field.	갈아 낸 혼합물에는 {} 말고도 {}이 들어 있습니다. 머시 칸에는 '{}' 항목의 값만 넣으세요.
+Extract is always 50% of the mush. If you change the extract, the mush becomes twice that amount and the caps are recounted, large first.	추출물은 항상 머시의 50%로 계산합니다. 추출물을 바꾸면 머시가 그 두 배가 되고, 큰 캡부터 개수를 다시 맞춥니다.
+When {} is almost gone, finish with {} diluted to about 10% in water. A {} costs 150 credits; once you own the Retired Chemist upgrade, he brings one on 50% of visits. While it is empty, you can switch it between 0.10 mL and 0.05 mL.	{}이 거의 없어지면 {}을 물에 약 10%로 희석해서 조금씩 맞추세요. {}은 150크레딧이고, 은퇴한 화학자 업그레이드를 산 뒤에는 화학자가 올 때 50% 확률로 가져옵니다. 비어 있을 때 0.10 mL와 0.05 mL 중에서 고를 수 있습니다.
+Since the 11 December patch, sugar turns into debris when it meets acid, base or high heat. The Complete Chemist Guide (101-Rev5) says sugar reacts 1:1 with acid or base, and that dry sugar, starch and plant matter heated to 130–150°C turn into half their volume of charcoal, which a water filter catches. The in-game manual gives no ratio and mentions only plant matter and starch. Of the products on this site, only caffeine and Nomore survive that heat. Dream and Nightmare extracts break down first.	12월 11일 패치부터 설탕은 산이나 염기를 만나거나 높은 온도로 가열하면 찌꺼기가 됩니다. 정밀 화학 가이드(101-Rev5)에 따르면 설탕은 산·염기와 1:1로 반응하고, 마른 설탕·전분·식물성 물질을 130–150°C로 가열하면 부피의 절반이 숯이 되며, 숯은 정수 필터로 거를 수 있습니다. 게임 매뉴얼에는 비율이 없고 식물성 물질과 전분만 나옵니다. 이 사이트의 제품 중에서는 카페인과 노모어만 이 온도를 견딥니다. 드림과 나이트메어 추출물은 그 전에 분해됩니다.
+Change the ingredient count, weight, mush, protein or extract, and the others update to match. For example, enter 3 normal caps to fill in the amounts for three. A measured mush volume is matched with large caps first, then normal, then small.	원료 개수, 무게, 머시, 단백질, 추출물 중 하나를 바꾸면 나머지도 맞춰 바뀝니다. 예를 들어 보통 캡 3개를 넣으면 3개 분량이 채워집니다. 측정한 머시 양을 넣으면 큰 캡, 보통 캡, 작은 캡 순으로 개수를 맞춥니다.
+Figures for Dream, Nightmare, caffeine, Nomore and Phanta are for game version 1.0.0.12 (sources: the Chemistry and component pages on probablystolen.wiki.gg, plus xpjournal.com, treyexgaming.com and prodigygamers.com). Gunpowder and reloading figures come from the wiki as of 11 December 2026. Drug value = base price × grade multiplier. Gunpowder sells for 90 credits per 60 uses, with no grade multiplier. Icons and hero art are assets from Probably Stolen, used here for a fan tool; all rights belong to their owners.	드림, 나이트메어, 카페인, 노모어, 판타의 수치는 게임 버전 1.0.0.12 기준입니다(출처: probablystolen.wiki.gg의 화학·성분 문서, xpjournal.com, treyexgaming.com, prodigygamers.com). 화약과 탄약 장전 수치는 2026년 12월 11일 자 위키를 따릅니다. 약품 가치는 기본가 × 등급 배수로 계산합니다. 화약은 등급 배수 없이 60회분에 90크레딧입니다. 아이콘과 대표 이미지는 Probably Stolen의 게임 자산이며, 팬 도구에 사용한 것입니다. 저작권은 원작자에게 있습니다.
+No data	정보 없음
+Keep these for breeding and sell eel fillets instead. The meat you get is 90% of the calories a fish has absorbed, not counting what is still locked in eggs; body weight doesn't matter. A meat-heavy diet speeds growth by up to 25%, while Industrial Fish Feed alone slows it by up to 25%. If Gutterflow Pellets go over 25% of a fish's lifetime calories, its meat drops to Trash Grade. Exactly 25% is still fine.	번식용으로 두고, 판매할 필레는 뱀장어에서 얻는 편이 낫습니다. 살코기 양은 몸무게가 아니라 흡수한 칼로리로 정해지며, 아직 알에 묶여 있는 칼로리를 뺀 나머지의 90%입니다. 최근에 고기를 많이 먹였으면 성장이 최대 25% 빨라지고, 산업 사료만 먹이면 최대 25% 느려집니다. 평생 먹은 칼로리에서 거터플로 펠릿이 25%를 넘으면 살코기가 쓰레기 등급이 됩니다. 정확히 25%까지는 괜찮습니다.
+Immune to waste. It removes heavy metals, chemical and physical contaminants from the water, and eating pellets never lowers its meat grade. You get 85% of absorbed calories as meat. Load these fillets into the eel and sturgeon dispensers.	폐기물에 피해를 입지 않고, 물속의 중금속과 화학·물리 오염을 없애 줍니다. 펠릿을 먹여도 고기 등급이 떨어지지 않습니다. 흡수한 칼로리의 85%가 살코기가 됩니다. 이 필레는 뱀장어와 철갑상어의 급이기에 넣으세요.
+Needs clean water and takes double damage from waste. You get 70% of absorbed calories as meat, plus one Tilapia Skin Graft per 200 g of body weight. The roe is medical grade too. Keep it out of the gutter tilapia's tank.	깨끗한 물이 필요하고, 폐기물 피해를 두 배로 받습니다. 흡수한 칼로리의 70%가 살코기가 되고, 몸무게 200 g마다 틸라피아 피부 이식편이 1개 나옵니다. 알도 의료용으로 팔 수 있습니다. 거터 틸라피아 수조에는 넣지 마세요.
+Does not breed. You get 90% of absorbed calories as meat. When the tooltip shows 3,000 Meat kcal, you can cut six 500 kcal Eel Fillets with nothing wasted. With the dispenser set to 85% and always stocked with meat, that happens at growth age 18, at about 2,400 g. Setting it to 100% gives only 2,964 kcal at the same age, one night short. It eats live fish that weigh up to 20% of its own weight, so keep fry away.	번식하지 않습니다. 흡수한 칼로리의 90%가 살코기가 됩니다. 툴팁의 Meat kcal가 3,000이면 500 kcal짜리 장어 필레 6장이 남는 조각 없이 나옵니다. 급이기 목표를 85%로 두고 고기가 떨어지지 않게 하면 성장 나이 18일, 약 2,400 g일 때 이 값이 됩니다. 목표를 100%로 두면 같은 나이에 2,964 kcal라 하룻밤이 더 걸립니다. 자기 몸무게의 20% 이하인 물고기를 잡아먹으니 치어와 함께 두지 마세요.
+You get only 75% of absorbed calories as meat, so don't raise it for fillets. An adult or elder charges its own RAS battery, and each battery next to the tank, by 3 kJ a night. Keep it away from fry.	흡수한 칼로리의 75%만 살코기가 되므로 필레용으로는 맞지 않습니다. 대신 성체와 노령 개체가 매일 밤 자기 수조(RAS)의 배터리와 수조 옆 배터리를 각각 3 kJ씩 충전합니다. 치어와 함께 두지 마세요.
+Always female. From adulthood (growth age 18), she gains up to 40 g of eggs on each night she ages with at least 90% health. The egg sac stops growing at 525 g as an adult, or 750 g as an elder (age 34). Operate once it stops. Operating at 100 g costs more health and gives only one jar. Jars 1–11 over her lifetime are caviar. From jar 17 on, surgery gives only sturgeon roe, so let the sac fill and slaughter her instead: the eggs left inside become caviar.	항상 암컷입니다. 성체(성장 나이 18일)가 되면, 체력이 90% 이상이고 나이를 먹은 밤마다 알이 최대 40 g씩 늘어납니다. 알집은 성체 525 g, 노령(34일) 750 g에서 더 커지지 않으니 그때 수술하세요. 100 g에서 서둘러 수술하면 체력은 더 많이 깎이고 한 병만 나옵니다. 한 마리에서 평생 나오는 병 가운데 1–11번째는 캐비아입니다. 17번째부터는 수술해도 철갑상어 알만 나오므로, 알집이 가득 찬 뒤 도축하세요. 몸에 남은 알이 캐비아가 됩니다.
+Click a fish to see only its steps. Machines are on the left, materials on the right.	물고기를 누르면 그 어종의 단계만 볼 수 있습니다. 기계는 왼쪽, 재료는 오른쪽에 있습니다.
+Recycler	재활용기
+Deconstructor	분해기
+Scrap Compactor	스크랩 압축기
+Wire Spooler	전선 감개
+Parts Organizer	부품 정리함
+Ruined Machine	폐기계
+225 cr · 6 energy and 4 items a night	225크레딧 · 하룻밤 6 에너지, 4개
+Takes 3×3 cells, with 7×5 input and output. By default it uses 6 energy a night, processes 4 items and has no yield bonus. You can fit up to 2 Module Bay Expansion Kits; each raises its base value by 100.	크기는 3×3이고 입력 칸과 출력 칸은 7×5입니다. 기본 상태에서는 하룻밤에 6 에너지를 쓰고 4개를 처리하며, 수율 보너스는 없습니다. 모듈 칸 확장 키트를 2개까지 달 수 있고, 하나당 기본가가 100 오릅니다.
+With no bonus, each Junk gives 18% of a filament, 8% of a glass cullet and 26% of a scrap. That means 4 Junk are enough for one scrap (104%), 6 for one filament (108%) and 13 for one glass cullet (104%). The wiki doesn't say whether the leftover percentage carries over. One entry of finished ammunition returns 120% gunpowder for .22, 180% for 10mm, and 240% for 12 gauge and 25mm, plus 60% each of primer, casing and projectile, so a single .22 entry already gives a full gunpowder. Efficiency of +17/34/51/68% lowers the cost to 5/4/3/2 energy, and Performance of +13/38/63/88% raises the nightly limit to 5/6/7/8 items. Dr. Jackson always has one in stock if you own none, otherwise 25% of the time. Once you own Scrapping I, the Retired Junker sells it every Monday.	보너스가 없을 때 정크 1개에서 필라멘트 18%, 유리 파편 8%, 스크랩 26%가 나옵니다. 따라서 정크 4개면 스크랩 1개(104%), 6개면 필라멘트 1개(108%), 13개면 유리 파편 1개(104%)가 됩니다. 남은 퍼센트가 다음으로 이월되는지는 위키에 없습니다. 완성된 탄약은 한 항목에서 화약이 .22는 120%, 10mm는 180%, 12게이지와 25mm는 240% 나오고 뇌관·탄피·탄두는 60%씩 나옵니다. .22는 한 항목만 넣어도 화약 1개가 채워집니다. 효능이 +17/34/51/68%이면 에너지가 5/4/3/2로 줄고, 성능이 +13/38/63/88%이면 처리량이 5/6/7/8개로 늘어납니다. 잭슨 박사는 플레이어에게 재활용기가 없으면 항상, 있으면 25% 확률로 팝니다. 분해 I을 산 뒤에는 은퇴한 고물상이 매주 월요일에 팝니다.
+1,200 cr · 12 energy a night	1,200크레딧 · 하룻밤 12 에너지
+Takes 3×4 cells, with a 6×4 input and a 13×8 output. It uses 12 energy a night to remove 16 parts. It also disables anti-tamper devices and keycard locks and pulls out stuck modules.	크기는 3×4, 입력 칸은 6×4, 출력 칸은 13×8입니다. 하룻밤에 12 에너지를 쓰고 부품을 16개 떼어 냅니다. 조작 방지 장치와 키카드 잠금을 풀고, 끼어서 안 빠지는 모듈도 꺼냅니다.
+A fully stripped shell comes out already packed: a small machine gives 1 compacted scrap, 2 compacted junk and 1 wire spool, a medium one 2/4/2 and a large one 3/6/3. If you have already removed the screws, wires, access panels, structural panels and anti-tamper devices yourself, quality adds nothing. At 200% quality, each panel the machine removes gives 2 scrap instead of 1. If the output has room, you also get 1–3, 2–5 or 5–8 electronics from a small, medium or large machine. Energy use drops from 11 at +9% efficiency down to 7 at +42%. Parts per night rise from 17 at +4% performance up to 22 at +36%.	완전히 벗긴 껍데기는 이미 묶인 상태로 나옵니다. 소형은 압축 스크랩 1개, 압축 정크 2개, 전선 스풀 1개이고, 중형은 2/4/2개, 대형은 3/6/3개입니다. 나사, 전선, 점검 패널, 구조 패널, 조작 방지 장치를 직접 먼저 떼어 냈다면 품질 보너스가 붙지 않습니다. 품질이 200%이면 기계가 떼어 낸 패널마다 스크랩이 1개가 아니라 2개 나옵니다. 출력 칸이 비어 있으면 전자 부품도 소형 1–3개, 중형 2–5개, 대형 5–8개가 나옵니다. 에너지는 효능 +9%에서 11, +42%에서 7까지 줄어듭니다. 하룻밤에 떼는 부품은 성능 +4%에서 17개, +36%에서 22개까지 늘어납니다.
+Packing tools	묶음 도구
+Packs up to 20	한 번에 최대 20개
+The Scrap Compactor and Wire Spooler cost 250 credits each, and the Parts Organizer costs 300. Each takes 3×3 cells, has 6×3 of space inside and packs up to 20 items.	스크랩 압축기와 전선 감개는 250크레딧, 부품 정리함은 300크레딧입니다. 모두 크기 3×3에 내부 공간은 6×3이고, 재료를 최대 20개까지 묶습니다.
+The compactor cuts panels like a Plasma Cutter and adds 10% scrap while you carry it. That bonus does not stack with a Plasma Cutter or a second compactor. The spooler cuts a wire together with every wire connected to it and adds 10% wire, which does not stack with a Wire Cutter. The organizer removes screws and anti-tamper devices and adds 10% screws. None of them can pack scrap, junk, wire or filament that is still hot. The patch notes call the last tool Electronic Organizer; it is the same item as the wiki's Parts Organizer.	압축기는 플라즈마 절단기처럼 패널을 자를 수 있고, 들고 있으면 스크랩이 10% 더 나옵니다. 이 보너스는 플라즈마 절단기나 다른 압축기와 중복되지 않습니다. 감개는 전선 하나를 자르면 이어진 전선까지 한꺼번에 자르고, 전선이 10% 더 나옵니다. 이 보너스도 와이어 커터와 중복되지 않습니다. 정리함은 나사와 조작 방지 장치를 떼고, 나사가 10% 더 나옵니다. 아직 뜨거운 스크랩, 정크, 전선, 필라멘트는 묶을 수 없습니다. 패치 노트의 Electronic Organizer는 위키의 Parts Organizer(부품 정리함)와 같은 도구로 보았습니다.
+Junk	정크
+Scrap	스크랩
+Filament	필라멘트
+Electronics	전자 부품
+Ingot	잉곳
+Scanner	스캐너
+Plasma cutter	플라즈마 절단기
+Wire cutter	와이어 커터
+Start as a Junker or buy Scrapping I	고물상으로 시작하거나 분해 I 구매
+The 11 December patch added the Junker start. According to the wiki's kit table (labeled beta 101-Rev2, on a page that still says Coming Soon), you begin with 400 credits, a shabby screwdriver, plasma cutter, wire cutter, small backpack and scav scanner, one small Ruined Machine and a shabby neon sign. The Mentor brings the sign on day 5, or you get it right away if you skip the intro. The table lists no reputation bonus and no furnace. This start already owns Scrapping I. Other starts pay 350 credits for it (×1.5 on Hard, ×2 on Challenge) and receive the sign, screwdriver, plasma cutter and wire cutter on the back counter.	12월 11일 패치로 고물상 시작이 추가되었습니다. 위키의 시작 키트 표에 따르면 400크레딧, 조악한 드라이버·플라즈마 절단기·와이어 커터·작은 배낭·폐품 스캐너, 소형 폐기계 1개, 조악한 네온사인을 가지고 시작합니다. 네온사인은 5일차에 멘토가 가져오고, 인트로를 건너뛰면 바로 받습니다. 이 표는 베타 101-Rev2 기준이고 문서에는 아직 Coming Soon이라고 적혀 있습니다. 평판 보너스와 용광로는 표에 없습니다. 고물상으로 시작하면 분해 I을 이미 가지고 있습니다. 다른 직업은 350크레딧(하드 1.5배, 챌린지 2배)에 살 수 있고, 사면 네온사인·드라이버·플라즈마 절단기·와이어 커터가 뒤쪽 카운터에 놓입니다.
+Ruined machine	폐기계
+Buy ruined machines by size	크기별로 폐기계 사들이기
+Put the Junker Neon Sign in the display case before you open. With Scrapping I, scavengers come to sell small machines. Scrapping II (400 credits) adds medium ones and Scrapping III (600 credits) large ones. Machines of the sizes you have unlocked can also turn up at the dump, but the wiki doesn't give the chance.	가게를 열기 전에 고물상 네온사인을 진열장에 두세요. 분해 I이 있으면 폐품 수집가가 소형 폐기계를 팔러 옵니다. 분해 II(400크레딧)를 사면 중형, 분해 III(600크레딧)를 사면 대형도 가져옵니다. 해금한 크기의 폐기계는 폐기장에서도 나올 수 있지만, 확률은 위키에 없습니다.
+Strip machines by hand or in the Deconstructor	손으로 벗기거나 분해기에 넣기
+Remove the screws, open the access panel, take out the modules and the anti-tamper device, and only then cut the shell. If you use a plasma cutter or compactor on the machine itself, everything still inside is destroyed. The Deconstructor (1,200 credits, 12 energy and 16 parts a night) works overnight and removes locks and stuck modules even if you never opened a panel. A fully stripped small shell gives 1 compacted scrap, 2 compacted junk and 1 wire spool; a medium one gives 2/4/2 and a large one 3/6/3.	나사를 풀고 점검 패널을 연 다음, 모듈과 조작 방지 장치를 꺼내고 나서 껍데기를 자르세요. 기계 자체에 플라즈마 절단기나 압축기를 쓰면 안에 남은 것이 모두 부서집니다. 분해기(1,200크레딧, 하룻밤 12 에너지에 부품 16개)에 넣으면 패널을 열지 않아도 잠금장치와 끼인 모듈까지 밤새 떼어 냅니다. 완전히 벗긴 껍데기에서는 소형 기준 압축 스크랩 1개, 압축 정크 2개, 전선 스풀 1개가 나옵니다. 중형은 2/4/2개, 대형은 3/6/3개입니다.
+Compactor	압축기
+Recycle the leftovers	남는 물건은 재활용기에 넣기
+The Recycler (225 credits) uses 6 energy to process 4 items a night. Feed it junk, glass shards, empty bottles, ammunition or printed items. With no bonus, 4 Junk are enough for one scrap (104%), 6 for one filament (108%) and 13 for one glass cullet (104%), since each Junk gives 26%, 18% and 8% of them. The wiki doesn't say whether the leftover percentage carries over. One entry of finished ammunition returns 120% gunpowder for .22, 180% for 10mm, and 240% for 12 gauge and 25mm, plus 60% each of primer, casing and projectile.	재활용기(225크레딧)는 하룻밤에 6 에너지로 4개를 처리합니다. 정크, 유리 조각, 빈 병, 탄약, 인쇄품을 넣을 수 있습니다. 보너스가 없을 때 정크 1개에서 스크랩 26%, 필라멘트 18%, 유리 파편 8%가 나오므로, 정크 4개면 스크랩 1개(104%), 6개면 필라멘트 1개(108%), 13개면 유리 파편 1개(104%)가 됩니다. 남은 퍼센트가 이월되는지는 위키에 없습니다. 완성된 탄약은 한 항목에서 화약이 .22는 120%, 10mm는 180%, 12게이지와 25mm는 240% 나오고 뇌관·탄피·탄두는 60%씩 나옵니다.
+Pack your materials	재료를 묶어 공간 줄이기
+The compactor (250) packs scrap and junk, the spooler (250) packs wire and filament, and the Parts Organizer (300) packs screws and electronic parts, up to 20 at a time. Let hot scrap, junk, wire and filament cool first, because they can't be packed. The compactor's +10% scrap does not stack with a Plasma Cutter, and the spooler's +10% wire does not stack with a Wire Cutter. Once you own Scrapping I, the Retired Junker sells these tools and both machines every Monday.	압축기(250크레딧)는 스크랩과 정크, 감개(250크레딧)는 전선과 필라멘트, 부품 정리함(300크레딧)은 나사와 전자 부품을 최대 20개까지 묶습니다. 아직 뜨거운 스크랩, 정크, 전선, 필라멘트는 묶을 수 없습니다. 압축기의 스크랩 +10%는 플라즈마 절단기와, 감개의 전선 +10%는 와이어 커터와 중복되지 않습니다. 분해 I을 산 뒤에는 은퇴한 고물상이 매주 월요일에 이 도구들과 재활용기, 분해기를 팝니다.
+Spooler	감개
+Organizer	정리함
+Scrap, junk, wire and filament can't be packed while they are still hot.	아직 뜨거운 스크랩, 정크, 전선, 필라멘트는 압축하거나 감을 수 없습니다.
+Furnace and dump figures are for version 1.0.0.12. Figures for the Recycler, Deconstructor, Scrapping I–III, packing tools and ammunition recycling come from the wiki pages for the 11 December 2026 update, checked on 13 December. Several of those pages are still marked Open Beta or Coming Soon. The starting kit is the wiki's beta 101-Rev2 table, which lists no reputation bonus and no furnace.	용광로와 폐기장 수치는 1.0.0.12 버전 기준입니다. 재활용기, 분해기, 분해 I–III, 묶음 도구, 탄약 재활용 수치는 2026년 12월 11일 업데이트를 다룬 위키 문서를 따랐고, 12월 13일에 확인했습니다. 이 중 여러 문서에는 아직 Open Beta나 Coming Soon 표시가 있습니다. 시작 키트는 위키의 베타 101-Rev2 표를 옮긴 것이며, 그 표에는 평판 보너스와 용광로가 없습니다.
+Tank and water	수조와 물
+Place both tanks and connect power	수조 2대를 놓고 전원 연결하기
+You start with two shabby RAS units (recirculating tanks). Each has a water tank and an Energy Cell with 50 charge. If the cell runs out, the water stops circulating.	낡은 RAS(순환식 수조) 2대로 시작합니다. 각각 물탱크와 충전량 50인 에너지 셀이 들어 있습니다. 셀이 방전되면 물이 순환하지 않습니다.
+Tank	수조
+Keep the water level up for eggs and fry	알과 치어를 위해 수위 유지하기
+When the water runs low, eggs and fry die before the adults do. The starting kit includes two jugs of Ghostwater.	물이 부족하면 성체보다 알과 치어가 먼저 죽습니다. 시작 키트에 고스트워터 물통이 2개 들어 있습니다.
+Give the breeding pair its own tank	번식용 한 쌍은 따로 두기
+Put in the adult male, the adult female and the fertilized roe. Each fish needs 100 mL of water as a juvenile, 350 as an adolescent, 750 as an adult and 1,000 as an elder, so add up what every fish needs. Fish produce 0.5 mL of waste per 100 g of body weight. Waste starts hurting them at 3% of the tank and kills them at 8%.	성체 수컷과 암컷, 수정란을 넣으세요. 물은 한 마리에 유어 100 mL, 아성어 350 mL, 성체 750 mL, 노령 1,000 mL가 필요하니, 수조에 있는 모든 물고기의 몫을 더하세요. 폐기물은 몸무게 100 g당 0.5 mL씩 나옵니다. 폐기물이 수조의 3%가 되면 피해를 입기 시작하고, 8%가 되면 죽습니다.
+Feed them Industrial Fish Feed or meat	산업 사료나 고기 먹이기
+A recent diet of mostly meat speeds growth by up to 25%, and Industrial Fish Feed alone slows it by up to 25%. Half and half keeps the normal rate. Either way, 90% of absorbed calories become meat.	최근에 고기를 많이 먹였으면 성장이 최대 25% 빨라지고, 산업 사료만 먹이면 최대 25% 느려집니다. 반씩 먹이면 보통 속도로 자랍니다. 무엇을 먹이든 흡수한 칼로리의 90%가 살코기가 됩니다.
+Industrial feed	산업 사료
+Keep pellets to 25% of lifetime calories	펠릿은 평생 칼로리의 25%까지만
+If Gutterflow Pellets make up more than 25% of the calories a fish has ever eaten, its meat becomes Trash Grade: it loses the Food tag and gets a −75 value modifier. Exactly 25% is safe. Emptying the dispenser does not erase what it has already eaten. For example, a fish that has eaten 2,000 kcal, 1,000 of it pellets, needs another 2,000 kcal of other food to get back to 25%.	평생 먹은 칼로리에서 거터플로 펠릿이 25%를 넘으면 살코기가 쓰레기 등급이 됩니다. 식품 태그가 사라지고 가치에 −75가 붙습니다. 정확히 25%까지는 괜찮습니다. 급이기를 비워도 이미 먹은 기록은 지워지지 않습니다. 예를 들어 지금까지 2,000 kcal를 먹었고 그중 1,000 kcal가 펠릿이라면, 다른 먹이를 2,000 kcal 더 먹여야 25%로 돌아옵니다.
+Gutterflow pellets	거터플로 펠릿
+Breed a well-fed pair	잘 먹인 암수로 번식시키기
+A well-fed female has about a 15% chance to lay eggs each night. If a well-fed male of the same species fertilizes them, they become a cluster of six fry the next day and split into six fish two nights later. Hungry adults will eat eggs and fry before they touch pellets.	배부른 암컷은 매일 밤 약 15% 확률로 알을 낳습니다. 같은 종의 배부른 수컷이 수정시키면 다음 날 치어 6마리 묶음이 되고, 이틀 뒤 각각의 물고기로 나뉩니다. 배고픈 성체는 펠릿보다 알과 치어를 먼저 먹습니다.
+They only age when Hunger is 263 or higher	허기 수치가 263 이상이어야 나이를 먹음
+A fish only ages on nights when its Hunger meter is at about 263 of 700 or higher (the fuller, the better fed). It is a fry on day 1, a juvenile of 50 g on day 3, an adolescent of 200 g on day 5, an adult of 450 g on day 8 and an elder of 600 g on day 13. From day 27 it has a 50% chance to die of old age every night.	허기 수치는 높을수록 배부르다는 뜻이고, 700 중 약 263 이상인 밤에만 나이를 먹습니다. 1일에 치어, 3일에 유어(50 g), 5일에 아성어(200 g), 8일에 성체(450 g), 13일에 노령(600 g)이 됩니다. 27일부터는 매일 밤 50% 확률로 노환으로 죽습니다.
+Protect the breeding pair	번식쌍은 남겨 두기
+Mark the pair and leave the keep-breeders option on, so only surplus males are cut up. Fillets come in 900, 400, 200 and 100 kcal pieces. The Meat Cleaver is used once on the live fish and once on the carcass.	한 쌍을 마킹하고 번식 개체 유지를 켜 두면 남는 수컷만 손질할 수 있습니다. 필레는 900, 400, 200, 100 kcal 조각으로 나옵니다. 식칼은 살아 있는 물고기에 한 번, 사체에 한 번 씁니다.
+Use them as your water-filter tank	물을 정화하는 수조로 쓰기
+Gutter tilapia clean the water in their tank. Don't put graft tilapia in with them.	거터 틸라피아는 자기 수조의 물을 정화합니다. 그래프트 틸라피아는 함께 넣지 마세요.
+Make pellets with the press	프레스로 펠릿 만들기
+Feed them Gutterflow Pellets; their meat never loses grade for it, and 85% of absorbed calories become meat. Once you own Aquaculture, the retired aquafarmer sells the Gutterflow Press for 300 credits every Tuesday. Use it on a purifier (the press is used up) and that purifier turns organic waste into pellets. One bag holds 4,000 kcal and has a base value of 40 credits.	거터플로 펠릿을 먹이세요. 많이 먹여도 고기 등급이 떨어지지 않고, 흡수한 칼로리의 85%가 살코기가 됩니다. 양식을 해금하면 은퇴한 양식업자가 매주 화요일에 거터플로 프레스를 300크레딧에 팝니다. 정수기에 쓰면 프레스는 사라지고, 그 정수기가 유기 폐기물을 펠릿으로 만들어 줍니다. 한 봉은 4,000 kcal이고 기본가는 40크레딧입니다.
+They grow more slowly than regular tilapia	일반 틸라피아보다 천천히 자람
+They breed the same way as tilapia but reach adulthood (450 g) on day 10, elder (600 g) on day 16, and can die of old age from day 33. Water needs are 100, 350, 750 and 1,000 mL from juvenile to elder. They only age on nights when Hunger is about 263 or higher.	번식 방법은 틸라피아와 같습니다. 10일에 성체(450 g), 16일에 노령(600 g)이 되고 33일부터 노환으로 죽을 수 있습니다. 물은 유어 100 mL, 아성어 350 mL, 성체 750 mL, 노령 1,000 mL가 필요합니다. 허기 수치가 약 263 이상인 밤에만 나이를 먹습니다.
+They remove contaminants from the water	물속 오염 물질 없애기
+Organic waste doesn't harm them. Each night, every 100 g of fish removes 0.5 mL of heavy metal, chemical and physical contaminants.	유기 폐기물에는 피해를 입지 않습니다. 매일 밤 몸무게 100 g당 중금속, 화학 오염, 물리 오염을 0.5 mL씩 없앱니다.
+Feed the extra fillets to eels and sturgeon	남는 필레는 뱀장어와 철갑상어 먹이로
+Mark a breeding pair, then load the extra fillets into the eel and sturgeon dispensers. The Meat Cleaver is used once on the live fish and once on the carcass.	번식할 한 쌍을 마킹하고, 남는 필레는 뱀장어와 철갑상어 급이기에 넣으세요. 식칼은 살아 있는 물고기에 한 번, 사체에 한 번 씁니다.
+Keep the water clean	물을 깨끗하게 유지하기
+They produce 1 mL of waste per 100 g of body weight. Waste starts hurting them at 1.5% of the tank and kills them at 4%. Keep them out of the gutter tilapia's tank.	폐기물이 몸무게 100 g당 1 mL씩 나옵니다. 폐기물이 수조의 1.5%가 되면 피해를 입기 시작하고, 4%가 되면 죽습니다. 거터 틸라피아 수조에는 넣지 마세요.
+Limit pellets to 25% here too	여기서도 펠릿은 25%까지만
+Feed them Industrial Fish Feed or meat. As with regular tilapia, the meat becomes Trash Grade if pellets go over 25% of lifetime calories.	산업 사료나 고기를 먹이세요. 일반 틸라피아처럼 펠릿이 평생 칼로리의 25%를 넘으면 살코기가 쓰레기 등급이 됩니다.
+Keep only females for medical roe	의료용 알을 얻으려면 암컷만 두기
+Unfertilized roe keeps its medical tag. If a well-fed male fertilizes it, it loses both the food and medical tags, so add a male only when you want more fish.	수정되지 않은 알에는 의료 태그가 남아 있습니다. 배부른 수컷이 수정시키면 식품 태그와 의료 태그가 모두 사라지므로, 물고기를 늘리고 싶을 때만 수컷을 넣으세요.
+They grow at the same rate as regular tilapia	성장 속도는 일반 틸라피아와 같음
+They are adults (450 g) on day 8 and elders (600 g) on day 13, and can die of old age from day 27. They only age on nights when Hunger is about 263 or higher.	8일에 성체(450 g), 13일에 노령(600 g)이 되고, 27일부터 노환으로 죽을 수 있습니다. 허기 수치가 약 263 이상인 밤에만 나이를 먹습니다.
+Collect skin grafts and fillets	피부 이식편과 필레 얻기
+Butchering gives one Tilapia Skin Graft per 200 g of body weight, plus fillets worth 70% of the calories absorbed. Mark any fish you want to keep.	도축하면 몸무게 200 g마다 틸라피아 피부 이식편이 1개 나오고, 흡수한 칼로리의 70%만큼 필레가 나옵니다. 남겨 둘 물고기는 마킹하세요.
+Keep fry out of the eel tank	치어와 함께 두지 않기
+Eels eat live fish that weigh up to 20% of their own weight. They don't breed, and they eat only meat.	뱀장어는 자기 몸무게의 20% 이하인 물고기를 산 채로 잡아먹습니다. 번식하지 않고, 고기만 먹습니다.
+Set the dispenser to 85% and stock it with meat	급이기 목표를 85%로 두고 고기 채우기
+Don't let the meat run out. Eels only age on nights when Hunger is 300 of 800 or higher.	고기가 떨어지지 않게 하세요. 뱀장어는 허기 수치가 800 중 300 이상인 밤에만 나이를 먹습니다.
+Growth stages and water	성장 단계와 물
+An eel starts as a juvenile of about 150 g, becomes an adolescent (600 g) on day 5, an adult (1,400 g) on day 10 and an elder (2,400 g) on day 18. Those stages need 200, 600, 1,200 and 2,000 mL of water.	뱀장어는 약 150 g인 유어로 시작해 5일에 아성어(600 g), 10일에 성체(1,400 g), 18일에 노령(2,400 g)이 됩니다. 필요한 물은 차례로 200, 600, 1,200, 2,000 mL입니다.
+Butcher at 3,000 Meat kcal	Meat 3,000 kcal가 되면 손질하기
+That gives six 500 kcal Eel Fillets with nothing wasted. With the dispenser at 85% and meat always in stock, eels get there at growth age 18. If you set the target to 100%, they have only 2,964 kcal at that age, so feed them one more night.	이때 500 kcal짜리 장어 필레 6장이 남는 조각 없이 나옵니다. 급이기 목표가 85%이고 고기가 떨어지지 않으면 성장 나이 18일에 도달합니다. 목표를 100%로 두면 그 나이에 2,964 kcal뿐이니 하룻밤 더 먹이세요.
+A 7th fillet takes until age 33	7번째 필레는 33일이 되어야 나옴
+At 3,510 kcal the fillets have a base value of 952 credits, against 816 for six. Getting there takes 15 more nights and about 540 kcal of meat, so butcher at six if you have a juvenile ready to replace it. From age 33 to 35 it gains weight but no extra meat.	3,510 kcal일 때 필레의 기본가는 모두 952크레딧이고, 6장일 때는 816크레딧입니다. 여기까지 15밤과 고기 약 540 kcal가 더 들기 때문에, 대신 넣을 유어가 있다면 6장일 때 손질하는 편이 낫습니다. 33일부터 35일까지는 무게만 늘고 살코기는 늘지 않습니다.
+Old age starts on day 36	36일부터 노환 가능
+From then on it has a 50% chance to die of old age each night, before it eats. The meat stays in the carcass, so butcher it before another fish eats it. You still get 90% of absorbed calories as meat.	이때부터 매일 밤 먹이를 먹기 전에 50% 확률로 노환으로 죽습니다. 죽어도 살코기는 그대로 남으니, 다른 물고기가 사체를 먹기 전에 손질하세요. 이 경우에도 흡수한 칼로리의 90%가 살코기로 나옵니다.
+Get replacements through Aquaculture II	양식 II로 새 개체 구하기
+Unlocking it gives you two young eels, and the retired aquafarmer sells more. Eels never hatch in the tank.	해금하면 어린 뱀장어 2마리를 받고, 이후에는 은퇴한 양식업자에게서 살 수 있습니다. 수조 안에서는 부화하지 않습니다.
+Put the tank next to your batteries	배터리 옆에 수조 놓기
+Place it next to the batteries you want to charge, and keep fry out. Electric eels eat only meat and don't breed. Only 75% of absorbed calories become meat.	충전할 배터리 옆에 수조를 놓고, 치어는 넣지 마세요. 전기뱀장어는 고기만 먹고 번식하지 않습니다. 흡수한 칼로리의 75%만 살코기가 됩니다.
+They only age when Hunger is 450 or higher	허기 수치가 450 이상이어야 나이를 먹음
+Growth and water needs match the regular eel, but the Hunger meter goes up to 1,200 and they don't age on nights when it is below 450. A starving electric eel gives no power.	성장 속도와 필요한 물은 일반 뱀장어와 같습니다. 다만 허기 수치 최댓값이 1,200이고, 450보다 낮은 밤에는 나이를 먹지 않습니다. 굶주린 상태에서는 전력도 만들지 않습니다.
+Older eels give more power	자랄수록 전력이 늘어남
+Every night it isn't starving, a juvenile gives 1 kJ, an adolescent 2 kJ, and an adult or elder 3 kJ. That charges the tank's own RAS battery and every battery or rechargeable device next to the tank.	굶주리지 않은 밤마다 유어는 1 kJ, 아성어는 2 kJ, 성체와 노령은 3 kJ를 만듭니다. 이 전력은 수조(RAS) 자체의 배터리와, 수조 옆에 붙은 배터리와 충전식 기기에 들어갑니다.
+Check the batteries every morning	아침마다 배터리 확인하기
+Before you sleep, check the eel's stage and Hunger. The tank runs on its own cell, and the eel recharges that same cell.	잠들기 전에 뱀장어의 성장 단계와 허기 수치를 확인하세요. 수조는 자체 에너지 셀로 작동하고, 뱀장어가 만든 전력도 그 셀에 충전됩니다.
+Replace old eels to keep the power going	전력이 끊기지 않게 새 개체로 바꾸기
+Don't wait for Meat kcal to build up, since you aren't raising it to sell. From day 36 it has a 50% chance to die of old age each night. Buy replacements from the retired aquafarmer.	팔려고 키우는 물고기가 아니니 Meat kcal가 쌓이기를 기다릴 필요는 없습니다. 36일부터는 매일 밤 50% 확률로 노환으로 죽습니다. 새 개체는 은퇴한 양식업자에게서 사세요.
+Buy a sturgeon after unlocking Aquaculture II	양식 II를 해금하고 철갑상어 사기
+The retired aquafarmer sells them as adolescents at growth age 10. They are always female and don't breed. Eggs start growing once she is an adult, at growth age 18.	은퇴한 양식업자가 성장 나이 10일인 아성어를 팝니다. 항상 암컷이고 번식하지 않습니다. 성장 나이 18일에 성체가 되면 알이 자라기 시작합니다.
+Feed her meat and give her enough water	고기를 먹이고 물을 충분히 주기
+Sturgeon eat only meat. They need 500 mL of water as juveniles, 1,500 as adolescents, 3,000 as adults and 4,000 as elders. On nights when Hunger is below 300 of 800, she doesn't age and her eggs don't grow.	철갑상어는 고기만 먹습니다. 물은 유어 500 mL, 아성어 1,500 mL, 성체 3,000 mL, 노령 4,000 mL가 필요합니다. 허기 수치가 800 중 300보다 낮은 밤에는 나이도 먹지 않고 알도 자라지 않습니다.
+Wait until the egg sac is full: 525 g or 750 g	알집이 525 g이나 750 g으로 가득 찰 때까지 기다리기
+She gains up to 40 g of eggs on each night she ages with at least 90% of maximum health (135 if the maximum is 150). The sac stops at 525 g for an adult and 750 g for an elder (from day 34).	체력이 최대치의 90% 이상이고 나이를 먹은 밤마다 알이 최대 40 g 늘어납니다. 최대 체력이 150이면 135 이상이어야 합니다. 알집은 성체 525 g, 노령(34일부터) 750 g에서 더 커지지 않습니다.
+Operate once the sac stops growing	알집이 더 커지지 않으면 수술하기
+Use a Surgery Toolset on the living fish; the tool is not used up. She needs at least 100 g of eggs and more health than the damage she will take, which is maximum health × [0.2 + 0.3 × (1 − eggs ÷ cap)]. With a full sac that is 20%, or 30 points if the maximum is 150. Operating at just 100 g does more damage and gives only one jar.	살아 있는 철갑상어에게 수술 도구 세트를 쓰세요. 도구는 소모되지 않습니다. 알이 100 g 이상 있어야 하고, 체력이 수술 피해보다 커야 합니다. 피해는 최대 체력 × [0.2 + 0.3 × (1 − 알 무게 ÷ 상한)]입니다. 알집이 가득 차 있으면 20%, 최대 체력이 150일 때 30입니다. 100 g에서 바로 수술하면 피해는 더 크고 한 병만 나옵니다.
+5 jars from an adult, 7 from an elder	성체는 5병, 노령은 7병
+Operating on a full adult sac takes 500 g and leaves 25 g. A full elder sac gives up 700 g and keeps 50 g. What is left counts toward the next fill.	성체의 가득 찬 알집에서는 500 g을 떼고 25 g이 남습니다. 노령은 700 g을 떼고 50 g이 남습니다. 남은 알은 다음 알집에 그대로 더해집니다.
+Let her recover to 90% health	체력을 90%까지 회복시키기
+If she was at full health and lost 20% in surgery, one night heals 10% of maximum health, provided she takes no other damage, the tank has power and she is at least half fed. Her eggs then start growing again, by up to 40 g a night.	체력이 가득한 상태에서 수술로 20%를 잃었다면, 하룻밤에 최대 체력의 10%를 회복합니다. 단, 다른 피해를 입지 않고 수조에 전원이 있으며 절반 이상 배가 차 있어야 합니다. 그러면 다시 하룻밤에 최대 40 g씩 알이 자랍니다.
+If she is close to elder, wait for the bigger sac	노령이 가까우면 더 큰 알집을 기다리기
+With a steady supply of meat, a new adult reaches 525 g about two nights before she becomes an elder, and her eggs don't grow on those last nights. In that case, wait for 7 jars at 750 g. If she is already stuck at 525 g with many nights to go before elder, take the 5 jars now.	고기가 떨어지지 않으면 갓 성체가 된 개체는 노령이 되기 약 이틀 전에 525 g에 도달하고, 남은 밤에는 알이 늘지 않습니다. 이때는 750 g까지 기다렸다가 7병을 얻으세요. 이미 525 g에서 멈췄는데 노령까지 한참 남았다면 지금 수술해 5병을 얻는 편이 낫습니다.
+Keep count of the jars from each fish	한 마리에서 나온 병 수 세어 두기
+The count runs for her whole life and never resets. Jars 1–11 are caviar, with a base value of 240 credits. Jars 12, 14 and 16 are sturgeon roe, at 120 credits, while 13 and 15 are caviar again. Every jar has 225 kcal, and eggs taken by surgery never hatch.	병 수는 평생 누적되고 초기화되지 않습니다. 1–11번째는 캐비아(기본가 240크레딧), 12·14·16번째는 철갑상어 알(기본가 120크레딧)이고, 13·15번째는 다시 캐비아입니다. 모두 한 병에 225 kcal이며, 수술로 꺼낸 알은 부화하지 않습니다.
+After jar 16, slaughter her with a full sac	16병을 얻은 뒤에는 알집을 채워 도축하기
+From jar 17 on, surgery gives only roe, so let the sac fill and slaughter her instead. Every full 100 g still inside becomes a jar of caviar, and you get the fillets too. If you can, do it with a full elder sac: that is seven jars worth 240 credits each.	17번째 병부터는 수술해도 철갑상어 알만 나오니, 알집을 가득 채운 뒤 도축하세요. 몸에 남은 알 100 g마다 캐비아 한 병이 나오고 필레도 얻습니다. 되도록 노령의 알집이 가득 찼을 때 하세요. 240크레딧짜리 캐비아가 7병 나옵니다.
+Protect her, and be ready for old age	도축되지 않게 표시하고 노환에 대비하기
+Leave the option to spare egg layers on. From growth age 80 she has a 50% chance to die of old age each night. If she does, butcher the carcass that morning, because the eggs are only collected when you butcher her. Keep space free too: a jar with nowhere to go is destroyed but still counts as an operation.	알 낳는 개체 유지 옵션을 켜 두세요. 성장 나이 80일부터는 매일 밤 50% 확률로 노환으로 죽습니다. 죽었다면 그날 아침에 바로 사체를 손질하세요. 알은 손질해야 얻을 수 있고, 죽은 것만으로는 나오지 않습니다. 병을 놓을 칸도 비워 두세요. 자리가 없으면 병은 사라지지만 수술 횟수에는 들어갑니다.
+For tilapia, a meat diet changes only growth speed (up to 25% faster), not how much meat you get. Industrial Fish Feed alone can slow growth by up to 25%.	틸라피아에게 고기를 먹이면 성장만 최대 25% 빨라지고, 얻는 살코기 비율은 그대로입니다. 산업 사료만 먹이면 성장이 최대 25% 느려집니다.
+If you own both the Rustwater and Gutterflow network upgrades, you can switch the faucet between them (per the 11 December patch notes).	러스트워터와 거터플로 네트워크 업그레이드를 모두 가지고 있으면 수도꼭지에서 둘 중 하나를 골라 쓸 수 있습니다(12월 11일 패치 노트).
+Since the 11 December patch, a purifier at 100 quality reaches 99.91% purity, just enough to count as Pure Water. The wiki table still shows the old 99.90%, which sat right on the threshold.	12월 11일 패치부터 품질 100인 정수기의 최대 순도가 99.91%가 되어 순수 등급 기준을 확실히 넘습니다. 위키 표에는 아직 예전 값인 99.90%가 나와 있는데, 이 값은 기준선에 딱 걸렸습니다.
+The Aquafarmer start has higher rent and 150 starting credits. Meat and caviar figures follow the wiki's Recirculating Aquaculture System page and sturgeon notes, checked on 15 December 2026; the Gutterflow Press follows the wiki as of 13 December. The 3,000 kcal mark for eels assumes a dispenser at 85% that never runs out of meat. If the in-game tooltip shows something else, trust the tooltip.	양식업자는 임대료가 높고 150크레딧으로 시작합니다. 살코기와 캐비아 수치는 위키의 순환식 양식 시스템(Recirculating Aquaculture System) 문서와 철갑상어 사육 노트를 따랐고, 2026년 12월 15일에 확인했습니다. 거터플로 프레스는 12월 13일 자 위키 기준입니다. 뱀장어 3,000 kcal는 급이기 목표가 85%이고 고기가 떨어지지 않을 때의 값입니다. 게임 툴팁이 다르면 툴팁을 따르세요.
+Click a fish to see the steps for that species. You start with two RAS units, an adult pair of tilapia, fertilized roe and feed.	물고기를 누르면 그 어종을 키우는 단계가 나옵니다. 시작 키트에는 RAS 2대, 틸라피아 성체 암수, 수정란, 사료가 들어 있습니다.
+Goal: keep tilapia for breeding, sell eel fillets at 3,000 Meat kcal, and take sturgeon eggs once the sac stops at 525 g or 750 g.	목표: 틸라피아는 번식용으로 두고, 뱀장어는 Meat 3,000 kcal에서 손질해 팔고, 철갑상어 알은 알집이 525 g이나 750 g에서 멈춘 뒤에 얻습니다.
+Fish · click to view	어종 · 클릭해서 보기
+Click an icon to show only that fish's steps below.	아이콘을 누르면 아래에 그 물고기의 단계만 나옵니다.
+Rat	쥐
+Pilk	필크
+Breeding pairs	번식쌍
+Cleaver	고기 식칼
+Trap	쥐덫
+Cheese	치즈
+With a permit, weapons and ammo of that class no longer count as contraband, but you keep only half of the contraband markup. If a permit is in the display case at the start of the day, a matching buyer may come, and the chance rises after each day without one: 50, 75, then 100% for Class I; 40, 60, 80, then 100% for Class II; 35, 52, 70, 87, then 100% for Class III. A visit resets it. Checked against the wiki's Display Case page on 13 December 2026.	허가증이 있으면 해당 등급의 총과 탄약이 밀수품으로 취급되지 않지만, 밀수품 할증은 절반만 붙습니다. 하루를 시작할 때 허가증이 진열장에 있으면 그 등급을 찾는 손님이 올 수 있고, 손님이 오지 않은 날마다 확률이 오릅니다. I단계는 50·75·100%, II단계는 40·60·80·100%, III단계는 35·52·70·87·100%입니다. 손님이 오면 처음 확률로 돌아갑니다. 2026년 12월 13일에 위키의 Display Case 문서로 확인했습니다.
+Reloading press	탄약 장전기
+Works overnight · 3×4	하룻밤 작업 · 3×4
+Unlocked by the upgrade after Retired Gunsmith. Base price 150 credits. Each night it does 40 work and uses 6 kJ. An Electronic Part saves 2 kJ; a Scrap Metal adds 10 work and 2 kJ.	은퇴한 총기공 다음 단계의 업그레이드로 해금합니다. 기본가는 150크레딧입니다. 하룻밤에 작업량 40을 처리하고 6 kJ를 씁니다. 전자 부품은 1개당 2 kJ를 줄이고, 스크랩 금속은 1개당 작업량을 10, 전력을 2 kJ 늘립니다.
+The slots for projectiles, powder and casings to clean are 4×4. Casings, primers and finished ammo get 6×4, and cleaned casings 8×3. Each caliber needs its own casing and projectile, but they all share one primer and one gunpowder. A standard .22 round takes 20 work and 2 powder uses, 10mm takes 30 and 3, 12-gauge 40 and 4, and 25mm high explosive 80 and 4. Cleaning takes 50 work per stack of .22 and 80 per stack of 10mm. Every 2 scrap return one extra casing.	탄두, 화약, 세척할 탄피를 넣는 칸은 각각 4×4, 탄피, 뇌관, 완성된 탄약 칸은 6×4, 세척된 탄피 칸은 8×3입니다. 탄피와 탄두는 구경마다 다르고, 뇌관과 화약은 모든 구경에 함께 씁니다. .22 표준탄 한 발에는 작업량 20과 화약 2회분, 10mm는 30과 3회분, 12게이지는 40과 4회분, 25mm 고폭탄은 80과 4회분이 듭니다. 세척은 한 묶음에 .22가 작업량 50, 10mm가 80입니다. 스크랩 2개마다 탄피를 1개 더 돌려받습니다.
+Stinger SMG	스팅어 SMG
+.22 · medium-class contraband	.22 · 중급 밀수품
+Needs the Metal and CNC modules. A 500-credit chip, 1 ingot, 2 scrap and 4 nights make one frame; add one Gun Part to finish it. The gun has a base value of 170 credits.	금속 모듈과 CNC 모듈이 필요합니다. 500크레딧짜리 칩, 잉곳 1개, 스크랩 2개로 4밤이면 프레임이 하나 나오고, 총기 부품 1개로 완성합니다. 완성된 총의 기본가는 170크레딧입니다.
+It takes .22 magazines, but no stock. The frame alone has a base value of 110 credits. Repairing it with Gun Parts works 75% of the time.	.22 탄창을 쓸 수 있고, 개머리판은 달 수 없습니다. 프레임만의 기본가는 110크레딧입니다. 총기 부품으로 수리할 때 성공률은 75%입니다.
+Decker Heavy SMG	데커 헤비 SMG
+10mm · high-class contraband	10mm · 상급 밀수품
+Needs the Metal and CNC modules. A 600-credit chip, 2 ingots, 1 scrap and 4 nights make one frame; add one Gun Part to finish it. The gun has a base value of 200 credits.	금속 모듈과 CNC 모듈이 필요합니다. 600크레딧짜리 칩, 잉곳 2개, 스크랩 1개로 4밤이면 프레임이 하나 나오고, 총기 부품 1개로 완성합니다. 완성된 총의 기본가는 200크레딧입니다.
+It takes 10mm SMG magazines, but no stock. The frame alone has a base value of 130 credits. Repairs work 70% of the time.	10mm SMG 탄창을 쓸 수 있고, 개머리판은 달 수 없습니다. 프레임만의 기본가는 130크레딧입니다. 수리 성공률은 70%입니다.
+Double Barrel	더블 배럴
+12-gauge · prints as a finished gun	12게이지 · 완성품으로 출력
+Needs only the Metal module. A 400-credit chip, 1 Gun Part, 3 scrap and 2 nights print a finished shotgun with a base value of 100 credits.	금속 모듈만 있으면 됩니다. 400크레딧짜리 칩, 총기 부품 1개, 스크랩 3개로 2밤이면 기본가 100크레딧짜리 완성된 산탄총이 나옵니다.
+It takes no magazine, suppressor or compensator. The stock slot fits a Double Barrel Stock or a pistol grip. It is medium-class contraband, and repairs work 85% of the time. Printer quality affects the gun's stats.	탄창, 소음기, 보정기는 달 수 없습니다. 개머리판 칸에는 더블 배럴 전용 개머리판(Double Barrel Stock)이나 권총 손잡이를 달 수 있습니다. 중급 밀수품이고, 수리 성공률은 85%입니다. 프린터 품질이 총의 스탯에 반영됩니다.
+Printer	프린터
+Nestfire	네스트파이어
+Ironcraft	아이언크래프트
+Gun parts	총기 부품
+Metal printer	금속 프린터
+CNC	CNC
+.22 mag	.22 탄창
+10mm mag	10mm 탄창
+Put the permit in the display case before the day starts; if you add it after opening, it takes effect the next day. Class I attracts a Lower Level citizen (50%, 75%, then 100%), Class II a mercenary (40, 60, 80, then 100%) and Class III an Upper Level citizen (35, 52, 70, 87, then 100%). The chance is the base × (2 + missed days) ÷ 2, up to 100%; the wiki rounds the 52.5% and 87.5% for Class III down. A visit resets the count, and a day when the shop was already full of regular customers still counts as missed. These buyers take a regular customer slot and are checked in the order I, II, III. When weapon prices are up 15%, the chance is multiplied by 1.15. Lower Level citizens want basic weapons, mercenaries mid-tier ones and Upper Level citizens high-tier ones. A “Best gun” order pays 50% above market price.	허가증은 하루를 시작하기 전에 진열장에 두세요. 가게를 연 뒤에 넣으면 다음 날부터 적용됩니다. I단계는 하층 시민(50·75·100%), II단계는 용병(40·60·80·100%), III단계는 상층 시민(35·52·70·87·100%)을 부릅니다. 확률은 기본 확률 × (2 + 손님이 오지 않은 날 수) ÷ 2이고 100%를 넘지 않습니다. III단계의 52%와 87%는 위키가 52.5%와 87.5%를 내림한 값입니다. 손님이 오면 날 수가 0으로 돌아갑니다. 일반 손님 자리가 가득 차서 오지 못한 날도 오지 않은 날로 칩니다. 이 손님들은 일반 손님 자리를 하나 차지하고, I, II, III단계 순으로 올지 정해집니다. 무기 시세가 15% 오른 날에는 확률에 1.15를 곱합니다. 하층 시민은 기본, 용병은 중급, 상층 시민은 고급 무기를 찾습니다. ‘최고의 총’ 주문은 시세보다 50% 더 쳐 줍니다.
+Permit	허가증
+Print the new frames and the shotgun	새 프레임과 산탄총 인쇄하기
+The Stinger and Decker frames need the Metal and CNC modules, 4 nights each, and one Gun Part to finish. A Stinger takes a 500-credit chip, 1 ingot and 2 scrap; a Decker takes a 600-credit chip, 2 ingots and 1 scrap. The double barrel needs only the Metal module: a 400-credit chip, 1 Gun Part, 3 scrap and 2 nights give a finished shotgun. Click the icons below for caliber and contraband class.	스팅어와 데커 프레임은 금속 모듈과 CNC 모듈이 필요하고 각각 4밤이 걸리며, 총기 부품 1개로 완성합니다. 스팅어는 500크레딧짜리 칩, 잉곳 1개, 스크랩 2개가 들고, 데커는 600크레딧짜리 칩, 잉곳 2개, 스크랩 1개가 듭니다. 더블 배럴은 금속 모듈만 있으면 됩니다. 400크레딧짜리 칩, 총기 부품 1개, 스크랩 3개로 2밤이면 완성된 산탄총이 나옵니다. 구경과 밀수 등급은 아래 아이콘을 눌러 확인하세요.
+Stinger	스팅어
+Decker	데커
+Double barrel	더블 배럴
+Get a reloading press	탄약 장전기 마련하기
+Buy the Ammo Reloading upgrade after Retired Gunsmith (650 credits; the Gunsmith start already has it). The wiki pages used here don't list the price of Ammo Reloading. The press itself has a base value of 150 credits without parts. The starter kit includes 60 uses of gunpowder, 50 primers and some casings, and the Thursday gunsmith brings more supplies from then on. The Gunsmith Storage Bay can hold the new components.	은퇴한 총기공(650크레딧, 총기공으로 시작하면 이미 보유)을 산 다음 탄약 장전(Ammo Reloading) 업그레이드를 사세요. 이 업그레이드의 가격은 참고한 위키 문서에 나오지 않습니다. 장전기의 기본가는 부품을 달기 전 150크레딧입니다. 시작 키트에는 화약 60회분, 뇌관 50개, 탄피가 들어 있고, 그 뒤로는 목요일에 오는 총기공이 재료를 더 가져옵니다. 새 재료는 총기공 보관함에 넣을 수 있습니다.
+Press	장전기
+Prepare casings, primers and gunpowder	탄피, 뇌관, 화약 준비하기
+The .22 casing chip turns 3 scrap and 24 work into 15 casings (they stack to 20). The primer chip turns 1 scrap, 30 gunpowder and 48 work into two handfuls of 50, and those primers fit every caliber. Projectiles and other casings have their own chips. The Chemistry page works out the gunpowder: 2 uses per .22 round, 3 per 10mm, and 4 per 12-gauge or 25mm.	.22 탄피 칩은 스크랩 3개와 작업량 24로 탄피 15개를 만듭니다. 탄피는 한 칸에 20개까지 겹칩니다. 뇌관 칩은 스크랩 1개, 화약 30, 작업량 48로 50개짜리 두 줌을 만들고, 이 뇌관은 모든 구경에 쓸 수 있습니다. 탄두와 다른 구경의 탄피는 칩이 따로 있습니다. 필요한 화약은 화학 페이지에서 계산할 수 있습니다. 한 발에 .22는 2회분, 10mm는 3회분, 12게이지와 25mm는 4회분이 듭니다.
+.22 casings	.22 탄피
+Load the press overnight	밤새 탄약 장전하기
+By default the press does 40 work a night for 6 kJ, shared between assembly and casing cleaning. Each electronic part saves 2 kJ. Each scrap adds 10 work and 2 kJ, and every 2 scrap return one extra cleaned casing. Projectiles, powder and casings to clean go into 4×4 slots; casings, primers and finished ammo into 6×4; cleaned casings into 8×3. The wiki lists no cleaning recipe for 12-gauge or 25mm.	장전기는 기본 상태에서 하룻밤에 작업량 40을 처리하고 6 kJ를 씁니다. 이 작업량을 탄약 조립과 탄피 세척이 나눠 씁니다. 전자 부품은 1개당 2 kJ를 줄입니다. 스크랩은 1개당 작업량을 10, 전력을 2 kJ 늘리고, 2개마다 세척한 탄피를 1개 더 돌려줍니다. 탄두, 화약, 세척할 탄피 칸은 4×4, 탄피, 뇌관, 완성된 탄약 칸은 6×4, 세척된 탄피 칸은 8×3입니다. 12게이지와 25mm의 세척법은 위키에 없습니다.
+.22	.22
+Use the Gunpowder card on the Chemistry page to plan powder and reloading. Each 50 mL needs 37.5 mL of saltpeter, 7.5 mL of charcoal and 5 mL of sulfur. A .22 round takes 2 uses, a 10mm round 3, and a 12-gauge or 25mm round 4. If you recycle finished ammunition, one entry returns 120% gunpowder for .22, 180% for 10mm, and 240% for 12-gauge and 25mm.	화약과 탄약 장전은 화학 페이지의 화약 카드에서 계산할 수 있습니다. 50 mL에 질산칼륨 37.5 mL, 숯 7.5 mL, 황 5 mL가 들어갑니다. 한 발에 드는 화약은 .22가 2회분, 10mm가 3회분, 12게이지와 25mm가 4회분입니다. 완성된 탄약을 재활용기에 넣으면 한 항목에서 화약이 .22는 120%, 10mm는 180%, 12게이지와 25mm는 240% 나옵니다.
+Printer figures, permit prices and reputation requirements are for version 1.0.0.12. Buyer chances follow the wiki's Display Case page, checked on 13 December 2026. The press, Stinger, Decker and Double Barrel follow the wiki as of 11 December 2026, which doesn't list the price of the Ammo Reloading upgrade.	프린터 수치와 허가증의 가격, 필요 평판은 1.0.0.12 버전 기준입니다. 진열장 손님의 방문 확률은 2026년 12월 13일에 위키의 Display Case 문서로 확인했습니다. 탄약 장전기, 스팅어, 데커, 더블 배럴은 2026년 12월 11일 자 위키를 따랐으며, 탄약 장전 업그레이드의 가격은 그 문서에 없습니다.
+Print guns, parts and mods, load ammunition overnight, and sell it all under a weapon permit. You start with a 3D Printer, a Liberator, a Nestfire, some mods and ammo, a Screwdriver and a Class I permit.	3D 프린터로 총과 부품, 모드를 만들고, 밤새 탄약을 장전해 무기 허가증으로 합법적으로 파세요. 3D 프린터, 리베레이터, 네스트파이어, 모드와 탄약, 드라이버, I단계 허가증을 가지고 시작합니다.
+Goal: match the chip, modules and materials, finish frames with Gun Parts, load ammo on the press, then fit mods to meet each order.	목표: 칩에 맞는 모듈과 재료로 인쇄하고, 프레임은 총기 부품으로 완성합니다. 장전기로 탄약을 만든 뒤, 주문 조건에 맞게 모드를 장착하세요.
+You're on probablycalc.com.	여기는 probablycalc.com입니다.
+Max purity 88→94%, Near Pharma ×1.40 → Pharma ×1.85	최대 순도 88→94%, 준제약 ×1.40 → 제약 ×1.85
+Yield 65→80%	수율 65→80%
+80→90%	80→90%
+90→95→100%	90→95→100%
+Heats to 160°C (unlocks Phanta)	160°C까지 가열 (판타 제조 가능)
+Only if you make Phanta	판타를 만들 때만
+97→99%; top grade ×2.35 if perfectly pure	97→99%, 불순물이 전혀 없으면 최고 등급 ×2.35
++27% for both	2개 합쳐 +27%
+Lets you set the temperature, so you don't overheat	목표 온도를 맞출 수 있어 과열을 막음
+Convenience	편의
+100%; top grade even if slightly impure	100%, 불순물이 조금 있어도 최고 등급
+Safety net	안전장치
+Heats 4× → 16× as fast	가열 속도 4배 → 16배
+Saves time	시간 절약
++32%	+32%
++23%	+23%
++12.5%	+12.5%
++5.6% / +5.3%	+5.6% / +5.3%
+Each {} contains {}.	{}에는 하나당 {}가 들어 있습니다.
+Total {} in the caps: {}.	캡에 든 {}는 모두 {}입니다.
+Use the {} to check the {} and the {}.	{}로 {}와 {}을 확인하세요.
+{} mL/night	{} mL/밤
+{} kJ/night	{} kJ/밤
+{}/night	{}/밤

@@ -1,13 +1,13 @@
 %	%
 +1 fruit module	Moduł owocu +1
-+17 g/night. Average + full feed ≈407 g on night 10 (peak). 400 g = one Raw Meat (Standard).	+17 g/noc. Średnia + pełna karma ≈407 g w noc 10 (szczyt). 400 g = jedno surowe mięso (standard).
-+75 g/night when Hunger ≥400 (× Growth Rate). Average genes ≈155 g on day 2.	+75 g/noc przy głodzie ≥400 (× tempo wzrostu). Średnie geny ≈155 g w dniu 2.
+Gains 17 g a night. With average genes and enough food, it peaks at about 407 g on day 10. 400 g usually gives one Raw Meat (Standard).	+17 g/noc. Średnia + pełna karma ≈407 g w noc 10 (szczyt). 400 g = jedno surowe mięso (standard).
+Gains 75 g a night (× Growth Rate) while Hunger is 400 or higher. With average genes, it weighs about 155 g on day 2.	+75 g/noc przy głodzie ≥400 (× tempo wzrostu). Średnie geny ≈155 g w dniu 2.
 .22 Magazine	Magazynek .22
 0	0
 With 0 AgeWells, bottles age on a shelf. With 1 or more, they age in an AgeWell. Energy use is calculated per machine.	0 Dojrzewalnix to półka. Od 1 te noce schodzą w Dojrzewalnix. Prąd raz na maszynę.
-0 is a shelf. 1 or more spends those nights in an AgeWell. Power is once per machine.	0 to półka. Od 1 te noce schodzą w Dojrzewalnix. Prąd raz na maszynę.
-0 locks 99°C and 1 locks 160°C. From 2 you set the temperature. 3 and 4 heat 4× and 16×. Phanta needs at least 1.	0 blokuje 99 °C, 1 blokuje 160 °C. Od 2 sam ustawiasz temperaturę. 3 i 4 grzeją ×4 i ×16. Phanta potrzebuje co najmniej 1.
-0 to 4 modules keep 65, 80, 90, 95, then 100%.	0–4 moduły zostawiają 65, 80, 90, 95, potem 100 %.
+With 0, bottles age on a shelf. With 1 or more, they age in an AgeWell. Energy use is counted per machine, not per bottle.	0 to półka. Od 1 te noce schodzą w Dojrzewalnix. Prąd raz na maszynę.
+With no modules the temperature is fixed at 99°C, and with one at 160°C. From two modules on you can set it yourself, and three or four heat 4 or 16 times as fast. Phanta needs at least one.	0 blokuje 99 °C, 1 blokuje 160 °C. Od 2 sam ustawiasz temperaturę. 3 i 4 grzeją ×4 i ×16. Phanta potrzebuje co najmniej 1.
+With 0, 1, 2, 3 or 4 modules, you keep 65, 80, 90, 95 or 100%.	0–4 moduły zostawiają 65, 80, 90, 95, potem 100 %.
 0 uses 50% of the mush. For a DNA-edited cap, enter the extract mL scanned after heating.	0 bierze 50 % papki. Przy kapeluszu ze zmienionym DNA wpisz mL ekstraktu zeskanowane po grzaniu.
 10 cr · power 2	10 cr · prąd 2
 10mm Magazine	Magazynek 10 mm
@@ -26,12 +26,12 @@ With 0 AgeWells, bottles age on a shelf. With 1 or more, they age in an AgeWell.
 50–78°C · legal	50–78 °C · legalne
 A 2nd {} module alone doesn't raise the grade (97% is still Pharma). Install the 2nd and 3rd back to back.	Sam 2. moduł {} nie podnosi klasy (97 % to nadal jakość farmaceutyczna). Załóż 2. i 3. jeden po drugim.
 A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned after heating in 'Measured {}' and the count uses that.	Kapelusz ze zmienionym DNA może sprawić, że {} różni się od 50 % {}. Wpisz ml odczytane po grzaniu w „Pomiar {}”, a liczba go użyje.
-A Mouse Trap (50 cr) with Processed Cheese has a 50% nightly catch (ages 3–7). Empty traps are 1%. The trap uses up the cheese when it catches a rat. If it misses, there's still a 25% chance the cheese is used up.	Pułapka na myszy (50 cr) z przetworzonym serem łapie 50 % każdej nocy (wiek 3–7). Puste pułapki to 1 %. Ser schodzi przy złapaniu, a 25 % pudła i tak go zjada.
-A current converter starts at 1.5. Each electronic part takes off 0.1, up to 5.	Przetwornica prądu startuje od 1,5. Każda część elektroniczna zabiera 0,1, maksymalnie 5.
-A current converter starts at 1.5. Fermentation itself uses no power.	Przetwornica prądu startuje od 1,5. Sama fermentacja nie bierze prądu.
-A fan-made calculator. It gathers the amounts for chemistry, brewing and hydroponics, and the step guides for junker, aquafarmer, rat wrangler and gunsmith. This is not an official site. Figures follow game version 1.0.0.12 and can change with a game patch.	Kalkulator zrobiony przez fanów. Zbiera ilości do chemii, warzenia i hydroponiki oraz przewodniki złomiarza, hodowcy ryb, hodowcy szczurów i rusznikarza. To nie jest oficjalna strona. Liczby idą za wersją gry 1.0.0.12 i mogą się zmienić z łatką.
+A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	Pułapka na myszy (50 cr) z przetworzonym serem łapie 50 % każdej nocy (wiek 3–7). Puste pułapki to 1 %. Ser schodzi przy złapaniu, a 25 % pudła i tak go zjada.
+A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	Przetwornica prądu startuje od 1,5. Każda część elektroniczna zabiera 0,1, maksymalnie 5.
+The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	Przetwornica prądu startuje od 1,5. Sama fermentacja nie bierze prądu.
+A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Kalkulator zrobiony przez fanów. Zbiera ilości do chemii, warzenia i hydroponiki oraz przewodniki złomiarza, hodowcy ryb, hodowcy szczurów i rusznikarza. To nie jest oficjalna strona. Liczby idą za wersją gry 1.0.0.12 i mogą się zmienić z łatką.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	Nakarmiona dorosła samica ma 15 % szansy na ikrę każdej nocy. Nakarmiony samiec ją zapładnia, narybek wykluwa się następnego dnia. Oznacz hodowlane i włącz automatyczne oprawianie z zachowaniem hodowlanych.
-A frame is not a gun yet. Magazines and other prints will not assemble it. Print quality carries into base stats.	Rama to jeszcze nie broń. Magazynki i inne wydruki jej nie złożą. Jakość druku przechodzi do statystyk bazowych.
+A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	Rama to jeszcze nie broń. Magazynki i inne wydruki jej nie złożą. Jakość druku przechodzi do statystyk bazowych.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	Pozwolenie sprawia, że ta klasa nie liczy się jako kontrabanda, ale zostaje ci tylko połowa narzutu kontrabandy. Wystawione pozwolenie zwiększa wizyty kupców broni.
 A {} with 0 modules only reaches 99°C, so you cannot make {}. Install at least 1 module.	{} z 0 modułów dochodzi tylko do 99 °C, więc nie zrobisz {}. Załóż co najmniej 1 moduł.
 The {} with {} installed modules can reach up to {} purity. A clean batch can reach {} at 99% with three finisher modules.	{} z {} modułami daje najwyżej {} czystości. {} (99 %) potrzebuje 4 modułów.
@@ -40,11 +40,11 @@ About this fan site	O tej stronie fanowskiej
 About {} to evaporate. A {} removes up to {} a night. That takes {} nights.	Do odparowania około {}. {} zabiera do {} na noc. To {} nocy.
 About {} to evaporate. A {} with no modules removes 300 mL a night. Split the rest across nights.	Zostało około {} do odparowania. {} bez modułów zabiera 300 mL na noc. Resztę rozłóż na kolejne noce.
 Ad	Reklama
-Add only {} {}. Use just one of them, 1 mL at a time, and scan each time. If it overflows, add the same amount of the other. They cancel equally, up to 10% a second and at least 1 mL.	Dodawaj tylko {} {}. Tylko jedno z nich, po 1 mL, i skanuj za każdym razem. Przy przelaniu dodaj tyle samo drugiego. Znoszą się równo, do 10 % na sekundę i co najmniej 1 mL.
+Add only {} {}, 1 mL at a time, and scan after each addition. Use just one of the two. If you add too much, cancel the excess with the same amount of the other. They react one to one, up to 10% a second and at least 1 mL.	Dodawaj tylko {} {}. Tylko jedno z nich, po 1 mL, i skanuj za każdym razem. Przy przelaniu dodaj tyle samo drugiego. Znoszą się równo, do 10 % na sekundę i co najmniej 1 mL.
 Add the berries	Wrzuć jagody
-Add {} of about {}. Add a little at a time until {} reads 0. Whatever is left stops that much {} from reacting.	Dodaj około {} {}. Po trochu, aż {} pokaże 0. To, co zostanie, zatrzymuje tyle samo {} przed reakcją.
+Add {}, about {} in total. Add it a little at a time until {} reads 0. Whatever is left keeps the same amount of {} from reacting.	Dodaj około {} {}. Po trochu, aż {} pokaże 0. To, co zostanie, zatrzymuje tyle samo {} przed reakcją.
 Add {} {} a little at a time, and scan after each addition.	Dodawaj {} {} po trochu i skanuj po każdym dolaniu.
-Add {} {}, 1 mL at a time, and scan after each addition. Use only one of them. If it overflows, add the same amount of the other. They cancel equally, up to 10% a second and at least 1 mL.	Dodawaj {} {} po 1 mL i skanuj po każdym dodaniu. Tylko jedno z nich. Przy przelaniu dodaj tyle samo drugiego. Znoszą się równo, do 10 % na sekundę i co najmniej 1 mL.
+Add {} {}, 1 mL at a time, and scan after each addition. Use only one of the two. If you add too much, cancel the excess with the same amount of the other. They react one to one, up to 10% a second and at least 1 mL.	Dodawaj {} {} po 1 mL i skanuj po każdym dodaniu. Tylko jedno z nich. Przy przelaniu dodaj tyle samo drugiego. Znoszą się równo, do 10 % na sekundę i co najmniej 1 mL.
 Add {} {}. That is 0.75× the {}. If you use {} instead, add 0.25× the {} and heat to at least 80°C. The yield is then 12.5%.	Dodaj {} {}. To 0,75× {}. Jeśli zamiast tego {}, dodaj 0,25× {} i grzej do co najmniej 80 °C. Wydajność wynosi wtedy 12,5 %.
 Add {} {}. That is 0.75× the {}. You cannot remove the excess.	Dodaj {} {}. To 0,75× {}. Nadmiaru nie usuniesz.
 Add {} {}. That is 1:1 with the {}. Too little lowers the yield, and you cannot remove the excess.	Dodaj {} {}. To 1:1 z {}. Za mało obniża wydajność, a nadmiaru nie da się usunąć.
@@ -57,10 +57,10 @@ Adult 1,400 g (day 10) · elder 2,400 g (day 18) · old age day 36	Dorosła 1 40
 Adult 3,500 g (day 18) · elder 5,000 g (day 34) · old age day 80	Dorosła 3 500 g (dzień 18) · stara 5 000 g (dzień 34) · starość od dnia 80
 Adult 450 g (day 10) · elder 600 g (day 16) · old age day 33	Dorosła 450 g (dzień 10) · stara 600 g (dzień 16) · starość od dnia 33
 Adult 450 g (day 8) · elder 600 g (day 13) · old age day 27	Dorosła 450 g (dzień 8) · stara 600 g (dzień 13) · starość od dnia 27
-On a successful search, a Wire Cutter has a 10% chance to add Wire, and a Screwdriver has a 10% chance to add Metal Screws. A Crowbar helps clear debris and pry things open.	Po łupie po 10 %: obcinacz drutu → drut, śrubokręt → metalowe śruby. Łom do gruzu i otworów.
+When a search finds something, a Wire Cutter has a 10% chance to add Wire, and a Screwdriver a 10% chance to add Metal Screws. A Crowbar clears debris and pries things open.	Po łupie po 10 %: obcinacz drutu → drut, śrubokręt → metalowe śruby. Łom do gruzu i otworów.
 After blending, enter the '{}' line from the {} as 'Measured'. Don't enter the container total.	Po wymieszaniu wpisz wiersz „{}” z {} jako „Pomiar”. Nie sumę pojemnika.
-You get five search attempts per visit by default. Pack a Flashlight, Scav Scanner, Plasma Cutter, Wire Cutter, and Screwdriver in a Toolbox before you leave. A Flashlight lowers injury risk. A Scav Scanner can add extra loot. A Plasma Cutter increases scrap.	Po godzinach spakuj latarkę (kontuzja↓), skaner złomu (podwójny łup), przecinak plazmowy (+10 % złomu), obcinacz i śrubokręt do skrzynki, potem na wysypisko. Baza: 5 prób.
-After the reaction finishes, strain through the {} with {}, then {}. You get {} of about {}.	Gdy reakcja się skończy, przecedź przez {} z {}, potem {}. Dostajesz {} około {}.
+After hours, put a Flashlight (fewer injuries), Scav Scanner (extra loot), Plasma Cutter (+10% scrap), Wire Cutter and Screwdriver in a Toolbox and go to the dump. You get five searches per visit by default.	Po godzinach spakuj latarkę (kontuzja↓), skaner złomu (podwójny łup), przecinak plazmowy (+10 % złomu), obcinacz i śrubokręt do skrzynki, potem na wysypisko. Baza: 5 prób.
+After the reaction finishes, strain through the {} with {}, then {}. This leaves {}, about {}.	Gdy reakcja się skończy, przecedź przez {} z {}, potem {}. Dostajesz {} około {}.
 After the reaction, strain through the {} with {}, then {}.	Po reakcji przecedź przez {} z {}, potem {}.
 After the reaction, strain through the {} with {}, then {}. About {} of {} is removed.	Po reakcji przecedź przez {} z {}, potem {}. Schodzi około {} {}.
 Age steps	Stopnie leżakowania
@@ -72,7 +72,7 @@ Aging	Leżakowanie
 Aging and power	Leżakowanie i prąd
 Alcohol only	Tylko alkohol
 Always female. Caviar / sturgeon roe. Surgery tools can take eggs from a living fish.	Zawsze samica. Kawior / ikra jesiotra. Narzędzia chirurgiczne biorą ikrę z żywej ryby.
-Always locks to Gloomberry Wine. The wiki lists no price — set the synthetic cost yourself.	Zawsze blokuje się na winie z PonuroGód. Wiki nie podaje ceny — ustaw koszt syntetyczny sam.
+Always makes Gloomberry Wine. The wiki lists no price for Synthetic Yeast, so enter what you paid.	Zawsze blokuje się na winie z PonuroGód. Wiki nie podaje ceny — ustaw koszt syntetyczny sam.
 Amounts	Ilości
 An unmodded {} loses 35%. Check the module count matches your setup.	{} bez modułów traci 35 %. Liczba modułów musi się zgadzać.
 Aqua	Akwakultura
@@ -80,9 +80,9 @@ Aquafarmer	Akwafarmer
 Set up recirculating tanks, choose compatible fish, and learn how to feed, breed, and harvest them.	Przewodnik akwakultury do Probably Stolen. Tilapia RAS: wpuść, rozmnażaj i opraw, po kolei.
 Assemble frames with Gun Parts	Złóż szkielety z elementów broni
 Auto loom	Automatyczne krosno
-Auto loom is Kotton machines only. Each is performance -50 and efficiency -100. One is enough to make fabric.	Automatyczne krosno tylko na baxełnę. Każde: wydajność −50, sprawność −100. Jedno wystarczy na tkaninę.
-Base Dream Cap. Neutralizer → Meal Cap; Nightmare module → Nightmare Cap (perf/eff penalties).	Baza to snówka. Neutralizator → jedzeniówka; moduł koszmaru → koszmarówka (kary wyd./spraw.).
-Base Kotton fiber. Auto loom turns it into fabric (−50 perf, −100 eff).	Baza to włókno baxełny. Automatyczne krosno robi z niego tkaninę (wyd. −50, spraw. −100).
+Auto Looms only work on Kotton machines. Each one gives performance −50 and efficiency −100. One is enough to make fabric.	Automatyczne krosno tylko na baxełnę. Każde: wydajność −50, sprawność −100. Jedno wystarczy na tkaninę.
+Grows Dream Caps. A Neutralizer module turns them into Meal Caps, and a Nightmare module into Nightmare Caps, which lowers performance and efficiency.	Baza to snówka. Neutralizator → jedzeniówka; moduł koszmaru → koszmarówka (kary wyd./spraw.).
+Grows Kotton fiber. An Auto Loom module turns it into fabric, with −50 performance and −100 efficiency.	Baza to włókno baxełny. Automatyczne krosno robi z niego tkaninę (wyd. −50, spraw. −100).
 Before heating, add {} {}. That is 1/8 of the {}. What is left comes out later in the {}.	Przed grzaniem dodaj {} {}. To 1/8 {}. Reszta wyjdzie później w {}.
 Bei's Icecream	Lody Beia
 Bioreactor · power 2	Bioreaktor · prąd 2
@@ -90,11 +90,11 @@ Blend	Wymieszaj
 Blend the caps into mush, process the extract, and package it in vials. Modules affect yield and maximum purity.	Zmiksuj kapelusze w papkę, odparuj i dokończ ekstrakt, potem wlej do fiolki. Moduły maszyny zmieniają stratę i maksymalną czystość.
 Blender modules change how much of the blend you keep. Heating-plate modules change the temperature limit and how fast it heats. Evaporator performance, efficiency and quality change how much dries in a night, the power, and how much vapor comes back.	Moduły blendera zmieniają, ile zostaje. Moduły płyty zmieniają limit temperatury i tempo. Wydajność, sprawność i jakość parownika zmieniają ilość na noc, prąd i zwrot pary.
 This profit estimate applies to later harvests. The first harvest also includes the 40-credit seed cost.	Zysk kwiatoGody liczy się ze zbioru, gdy krzew zostaje. Pierwszy zbiór zawiera 40 cr nasiona.
-BloomBerry. First harvest includes the 40 cr seed; later profit assumes the bush stays.	KwiatoGoda. Pierwszy zbiór zawiera 40 cr nasiona; późniejszy zysk zakłada, że krzew zostaje.
-Born at 5 g with 125 Hunger. First night already gains +75 g as Juvenile.	Rodzi się z 5 g i głodem 125. Już pierwszej nocy +75 g jako młode.
+Grows BloomBerries. The first harvest also pays for the 40-credit seed; the profit shown is for the harvests after that, from the same bush.	KwiatoGoda. Pierwszy zbiór zawiera 40 cr nasiona; późniejszy zysk zakłada, że krzew zostaje.
+Born at 5 g with 125 Hunger. After the first night it becomes a juvenile and gains 75 g.	Rodzi się z 5 g i głodem 125. Już pierwszej nocy +75 g jako młode.
 Bottles	Butelki
-Branch dream-line extract into Nightmare. Purity uses the same equipment rules as Dream.	Od ekstraktu snówki odgałęź koszmar. Czystość liczy się tymi samymi zasadami sprzętu co sen.
-Breed rats in a cage for meat. The start kit is an Animal Cage (with feed dispenser), three pairs, a Meat Cleaver, labeler, immunity serum and Nutrifruit.	Hoduj szczury w klatce na mięso. Zestaw startowy to klatka (z dozownikiem), trzy pary, tasak, etykieciarka, surowica odporności i pożywnowoc.
+Use dream cap extract to make Nightmare Dust. Purity follows the same equipment rules.	Od ekstraktu snówki odgałęź koszmar. Czystość liczy się tymi samymi zasadami sprzętu co sen.
+Breed rats in a cage and sell the meat. You start with an Animal Cage (with a feed dispenser), three pairs of rats, a Meat Cleaver, a labeler, Immunity Serum and Nutrifruit.	Hoduj szczury w klatce na mięso. Zestaw startowy to klatka (z dozownikiem), trzy pary, tasak, etykieciarka, surowica odporności i pożywnowoc.
 Breeds. Meat in the diet speeds growth by about 25%. Industrial Feed alone can slow growth by up to 25%. If Gutterflow Pellets make up more than 25% of a regular tilapia's diet, its meat drops to Trash Grade.	Rozmnaża się. Mięso przyspiesza wzrost o +25 %. Sama karma przemysłowa może zwolnić do −25 %. Granulat powyżej 25 % diety psuje mięso do klasy śmieciowej.
 Brewing	Warzenie
 Brewing berry bush	Krzew jagód do warzenia
@@ -103,31 +103,31 @@ Brewing recipes	receptury warzenia
 Bucket	Wiadro
 Butcher	Oprawić
 Butcher and sell	Opraw i sprzedaj
-Buy from Dr. Jackson (50% if you lack one). No roll on injury/empty searches. Only one scanner counts. Fits in a Toolbox.	Kup u dr. Jacksona (50 %, jeśli nie masz). Brak rzutu przy kontuzji i pustym przeszukaniu. Liczy się tylko jeden skaner. Mieści się w skrzynce.
-Buyers · dump	Skup · wysypisko
+Dr. Jackson sells it; if you don't own one, it is in stock 50% of the time. It does nothing on searches that end in injury or find nothing. Only one scanner counts, and it works from inside a Toolbox.	Kup u dr. Jacksona (50 %, jeśli nie masz). Brak rzutu przy kontuzji i pustym przeszukaniu. Liczy się tylko jeden skaner. Mieści się w skrzynce.
+Customers · dump	Skup · wysypisko
 CNC Module	Moduł CNC
 Caffeine feedstock	Surowiec na kofeinę
 Caffeine in each bean	Kofeina w każdym ziarnie
 Cage, breeding, hygiene and butcher checklist.	Klatka, hodowla, higiena i oprawianie.
-Cage, rats and food	Klatka, szczury i karma
+Check the cage, rats and food	Klatka, szczury i karma
 Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen. Open a page from the list, and come back with the menu above.	Kalkulatory chemii, warzenia i hydroponiki oraz przewodniki krok po kroku dla złomiarza, hodowcy ryb, hodowcy szczurów i rusznikarza. Otwórz jedną z listy i wróć menu u góry.
 Calories split into large, normal, small, and tiny fillets. If at least 25 kcal remain, you get one Fish Scrap. Use the knife on the live fish, then on the carcass to get fillets. Gutter Tilapia still cleans the water and returns less meat.	Kalorie dzielą się na filety duży / zwykły / mały / drobny; ≥25 kcal reszty daje jeden rybny odpad. Nóż: żywa → tusza → filety. Tilapia kanałowa czyści skażenia, ale daje mniej mięsa.
-Cancel leftover {} with the same amount of {}. Extra {} is removed by the same amount of {}. After the reaction, filter the debris with {}.	Resztę {} znieś taką samą ilością {}. Nadmiar {} schodzi taką samą ilością {}. Po reakcji odfiltruj resztki {}.
+Neutralize any leftover {} with the same amount of {}. If you added too much {}, neutralize it with the same amount of {}. After the reaction, filter out the debris with {}.	Resztę {} znieś taką samą ilością {}. Nadmiar {} schodzi taką samą ilością {}. Po reakcji odfiltruj resztki {}.
 Carnivore	Mięsożerny
 Carnivore. Charges its RAS battery and adjacent batteries each night.	Mięsożerny. Co noc ładuje swoją baterię RAS i sąsiednie.
-Catch & feed tips	Połów i karmienie
+Catching and feeding	Połów i karmienie
 Check berries with a magnifying glass, put them in the bottle, and fill to at least 749 mL. One water ration is 750 mL.	Obejrzyj jagody przez lupę, włóż do butelki i dolej do co najmniej 749 mL. Jedna racja wody to 750 mL.
 Check ingredients, containers, droppers and machine surfaces with the {}; discard contaminated bottles.	Sprawdź składniki, pojemniki, zakraplacze i powierzchnie maszyny przy pomocy {}; zanieczyszczone butelki wyrzuć.
 Check leftovers	Sprawdź resztki
-Check the 3D Printer, seat an Energy Cell, then insert a chip — it picks the product, materials and modules. Starters can be Shabby with stuck Eco + Corrupted modules.	Sprawdź drukarkę 3D, włóż ogniwo energii, potem chip — wybiera produkt, materiały i moduły. Startowe mogą być sfatygowane, z zablokowanymi modułami Eko i Uszkodzony.
+Check the 3D Printer's condition and insert an Energy Cell. The chip decides the product, the materials and the modules you need. Your first printer may be shabby, with Eco and Corrupted modules stuck inside.	Sprawdź drukarkę 3D, włóż ogniwo energii, potem chip — wybiera produkt, materiały i moduły. Startowe mogą być sfatygowane, z zablokowanymi modułami Eko i Uszkodzony.
 Chemical module	Moduł chemiczny
 Chemistry	Chemia
 Chemistry calculator	Kalkulator chemii
 Chemistry calculator and guide	kalkulator chemii
-Calculate ingredient amounts, expected yield, and product grade. See how equipment modules affect chemistry in Probably Stolen.	Kalkulator chemii do Probably Stolen. Pył snu, pył koszmaru, kofeina, NoMore i Phanta, ze stratą modułów, czystością, ciepłem i listą kroków.
+Calculate ingredient amounts, expected yield, and product grade. See how equipment modules affect chemistry in Probably Stolen.	Kalkulator chemii do Probably Stolen. Pył snu, pył koszmaru, kofeina, Nomore i Phanta, ze stratą modułów, czystością, ciepłem i listą kroków.
 Chemistry, brewing and hydroponics amounts for the Probably Stolen pawn shop, plus junker, aquafarmer, rat and gunsmith step guides.	Ilości do chemii, warzenia i hydroponiki w lombardzie Probably Stolen oraz przewodniki złomu, akwakultury, szczurów i rusznikarza.
 Learn how the Probably Stolen fan calculators work, how figures are verified, and which costs and markups they exclude.	Kalkulatory chemii, warzenia i hydroponiki do Probably Stolen. Jak sprawdzana jest liczba i jakie narzuty kalkulatory pomijają.
-Clear leftover acid	Usuń pozostały kwas
+Neutralize leftover acid	Usuń pozostały kwas
 Select a crop to see its expected harvest. Select Help again, or select a crop, to return to the comparison.	Kliknij ikonę uprawy, by zobaczyć zbiór. Kliknij Pomoc jeszcze raz albo wybierz uprawę, by wrócić do porównania.
 Select a machine to configure its modules. Place the modules in the bay and edit their numbers. Those settings apply to every recipe that uses it.	Kliknij ikonę maszyny u góry, by otworzyć pole. Połóż tam moduły i zmień ich liczby. Ilość każdego produktu z tego korzysta.
 Select a machine to configure its modules.	Kliknij ikonę maszyny, by otworzyć jej pole modułów.
@@ -137,58 +137,58 @@ Select a yeast to see its estimated profit. Select Help again, or select a yeast
 Click an icon to open that calculator — a short process summary sits below.	Kliknij ikonę, by otworzyć kalkulator — pod spodem jest krótki opis procesu.
 Close	Zamknij
 Use harvested Coffee Beans to make Caffeine Pills at the chemistry workbench.	Zbiór ziaren kawy dobrze wchodzi w linię tabletek kofeinowych.
-Coffee bean harvest. Use the beans to make Caffeine Pills at the chemistry workbench.	Zbiór ziaren kawy. Dobrze wchodzi w linię tabletek kofeinowych.
+Grows coffee beans, which you can turn into Caffeine Pills at the chemistry workbench.	Zbiór ziaren kawy. Dobrze wchodzi w linię tabletek kofeinowych.
 Coffee beans → pills	Ziarna kawy → tabletki
-Confirm six rats and the Livestock Feed Dispenser in the cage. The default target is about 85% full (about 425 of 500). Growth slows when Hunger drops below 400.	Sprawdź sześć szczurów i dozownik paszy w klatce. Domyślne napełnienie to 85 % (~425/500). Głód poniżej 400 spowalnia wzrost.
-Confirm three pairs and mark keepers with the Marking Pen. Mature from day 3. Pregnancy lasts 3 nights; litter about 3 (±1).	Sprawdź trzy pary i oznacz zostawiane pisakiem. Dojrzałość od dnia 3. Ciąża trwa 3 noce; miot około 3 (±1).
+Check that the cage has six rats and a Livestock Feed Dispenser. The dispenser's default target is 85% (about 425 of 500). Growth slows when Hunger drops below 400.	Sprawdź sześć szczurów i dozownik paszy w klatce. Domyślne napełnienie to 85 % (~425/500). Głód poniżej 400 spowalnia wzrost.
+Check that you have three pairs, and mark the ones you'll keep with the Marking Pen. Rats can breed from day 3. Pregnancy lasts 3 nights, with a litter of about 3 (±1).	Sprawdź trzy pary i oznacz zostawiane pisakiem. Dojrzałość od dnia 3. Ciąża trwa 3 noce; miot około 3 (±1).
 Contact	Kontakt
 Report a calculator error, flag a missing step, or send feedback about the Probably Stolen fan guides.	Kontakt do kalkulatorów Probably Stolen. Napisz, gdy liczba jest zła albo brakuje kroku, albo zostaw notatkę o darowiźnie.
 Control crowding and hygiene	Pilnuj tłoku i higieny
-Could not send. Try again.	Nie wysłano. Spróbuj jeszcze raz.
+Your message couldn't be sent. Please try again.	Nie wysłano. Spróbuj jeszcze raz.
 Crop	Uprawa
-Select a crop to compare yield and profit. Open Help for module, health, and energy tips.	Ikony upraw porównują zbiór i zysk. Pomoc otwiera moduły, zdrowie i prąd.
+Click a crop to compare harvest and profit. Help explains modules, health and power.	Ikony upraw porównują zbiór i zysk. Pomoc otwiera moduły, zdrowie i prąd.
 Crop icons, module tips, harvest and profit calc.	Ikony upraw, wskazówki modułów, zbiór i zysk.
 Crop modules	Moduły upraw
 Crops · click to view	Uprawy · kliknij
 Crowbar	Łom
-Cuts: 400→200→100→50 g. Diseased rats butcher at 75% weight. Never put rat meat in the cage or dispenser (prions).	Cięcia: 400→200→100→50 g. Chore szczury oprawia się przy 75 % wagi. Nigdy nie wkładaj mięsa szczura do klatki ani dozownika (priony).
+Meat is cut into 400, 200, 100 and 50 g pieces. Diseased rats count as 75% of their weight. Never put rat meat in the cage or the dispenser, because it can spread prions.	Cięcia: 400→200→100→50 g. Chore szczury oprawia się przy 75 % wagi. Nigdy nie wkładaj mięsa szczura do klatki ani dozownika (priony).
 Day 0 · no breeding	Dzień 0 · bez rozmnażania
-Day 11+ · losing weight	Dzień 11+ · traci wagę
+Day 11 on · losing weight	Dzień 11+ · traci wagę
 Days 1–2 · no breeding	Dni 1–2 · bez rozmnażania
 Days 3–4 · can mate	Dni 3–4 · może się parzyć
 Days 5–10 · butcher window	Dni 5–10 · okno oprawiania
 Detox injector	Iniektor detoksu
-Different tool bonuses roll separately; duplicate Flashlights/Scanners still count once.	Premie różnych narzędzi losują się osobno; dodatkowe latarki i skanery nadal liczą się raz.
-Diluted pill count is an estimate from the '1 pill = 0.5 mL mixture' rule. Guides don't say what to dilute with.	Liczba rozcieńczonych pigułek to szacunek z reguły „1 pigułka = 0,5 mL mieszanki”. Poradniki nie mówią, czym rozcieńczać.
+Each tool rolls for its bonus separately. Carrying two Flashlights or two scanners has no extra effect.	Premie różnych narzędzi losują się osobno; dodatkowe latarki i skanery nadal liczą się raz.
+The diluted pill count is an estimate based on 1 pill = 0.5 mL of mixture. The guides don't say what to dilute with.	Liczba rozcieńczonych pigułek to szacunek z reguły „1 pigułka = 0,5 mL mieszanki”. Poradniki nie mówią, czym rozcieńczać.
 Diluted pills (toxicity)	Rozcieńczone tabletki (toksyczność)
 Displaying a permit raises gun-buyer odds. Lower Levels want basics, mercenaries mid-tier, Upper Levels high-tier. “Best gun” orders pay market +50%.	Wystawione pozwolenie podnosi szansę na kupców broni. Niższe poziomy chcą podstaw, najemnicy średniej półki, wyższe poziomy wysokiej. Zlecenia „najlepsza broń” płacą rynek +50 %.
 Do this now	Teraz ten krok
 Does not breed. Luxury fillets. Eats live fish ≤20% of its weight — keep separate from young tilapia.	Nie rozmnaża się. Luksusowe filety. Zjada żywą rybę ≤20 % swojej wagi — trzymaj z dala od młodych tilapii.
 Donation	Darowizna
 Double loot · metal detector	Podwójny łup · wykrywacz metalu
-Dream / Meal / Nightmare mods	Snówka / Jedzeniówka / Koszmarówka
-Dream Cap machines only. Each is performance +15, efficiency +15, +2 caps, and Meal Caps.	Tylko maszyny snówki. Każdy: wydajność +15, sprawność +15, +2 kapelusze i jedzeniówki.
-Dream Cap machines only. Each is performance -33 and efficiency -50. A neutralizer makes Meal Caps instead.	Tylko maszyny snówki. Każdy: wydajność −33, sprawność −50. Z neutralizatorem wychodzą jedzeniówki.
+Dream, Meal and Nightmare Caps	Snówka / Jedzeniówka / Koszmarówka
+Only for Dream Cap machines. Each one gives performance +15, efficiency +15 and +2 caps, and the harvest becomes Meal Caps.	Tylko maszyny snówki. Każdy: wydajność +15, sprawność +15, +2 kapelusze i jedzeniówki.
+Only for Dream Cap machines. Each one gives performance −33 and efficiency −50. If you also fit a Neutralizer, you get Meal Caps instead.	Tylko maszyny snówki. Każdy: wydajność −33, sprawność −50. Z neutralizatorem wychodzą jedzeniówki.
 Dream Cap → vials	Snówka → fiolka
 Dry it in the {} overnight first. If {} is over 10% of the mix, nothing reacts.	Najpierw susz przez noc w {}. Jeśli {} przekracza 10 % mieszanki, nic nie reaguje.
 Dry it in the {} overnight.	Susz przez noc w {}.
 Dry it in the {} overnight. The {}, {} and {} together must be 0.1 mL or less before you can package.	Susz przez noc w {}. Przed pakowaniem {}, {} i {} razem muszą mieć 0,1 mL albo mniej.
 Dry it in the {} overnight. This removes {} and the leftover {}.	Susz przez noc w {}. To usuwa {} i pozostały {}.
 Drying	Suszenie
-You get five search attempts per visit. Injury risk rises with each attempt, and a Flashlight cuts that risk in half. Ingots and scrap are also used for in-game printing and cage upgrades.	Wizyty na wysypisku zaczynają się od 5 prób; szansa kontuzji rośnie z każdą (latarka ją połowi). Sztaby i złom idą też do druku broni i rozbudowy klatek.
+You get five searches per visit. The risk of injury rises with each one, and a Flashlight cuts it in half. Ingots and scrap are also used to print guns and expand cages.	Wizyty na wysypisku zaczynają się od 5 prób; szansa kontuzji rośnie z każdą (latarka ją połowi). Sztaby i złom idą też do druku broni i rozbudowy klatek.
 Each percentage point of Performance adds 3 mL to nightly capacity. The base capacity is 300 mL. One Performance module is +16%.	Każdy 1 % suszy o 3 mL więcej na noc. Baza to 300 mL. Jeden moduł wydajności to +16 %.
-Each percentage point of Quality recovers 1% of the eligible volume. With a Solvent Recovery Module, only evaporated alcohol is eligible. Without that module, the whole evaporated liquid is eligible. At 0 Quality, nothing is recovered.	Każdy 1 % jakości oddaje 1 % tego, co odparowało. 0 nie oddaje nic.
-Each 125 AgeWell quality adds one more aging step per night. Performance and efficiency cut the 24 kJ base. The floor is 1 kJ.	Każde 125 jakości Dojrzewalnix dodaje stopień na noc. Wydajność i sprawność tną bazę 24 kJ. Dół to 1 kJ.
-Each 125 adds one more aging step per night.	Każde 125 dodaje stopień leżakowania na noc.
-Efficiency changes energy use in 1 kJ increments. About 16.67 points of Efficiency change energy use by 1 kJ. The base is 6 kJ. Negative Efficiency raises energy use.	Każde 16,67 % zmienia prąd o 1 kJ. Baza to 6 kJ. Ujemna sprawność podnosi prąd.
+Each point of Quality recovers 1% of the evaporated liquid. With a Solvent Recovery Module only the alcohol counts; without one, all of the liquid does. At 0 Quality, nothing is recovered.	Każdy 1 % jakości oddaje 1 % tego, co odparowało. 0 nie oddaje nic.
+Every 125 points of AgeWell Quality add one aging step per night. Performance and Efficiency lower the base 24 kJ, down to a minimum of 1 kJ.	Każde 125 jakości Dojrzewalnix dodaje stopień na noc. Wydajność i sprawność tną bazę 24 kJ. Dół to 1 kJ.
+Every 125 points add one aging step per night.	Każde 125 dodaje stopień leżakowania na noc.
+Every 16.67 points of Efficiency change energy use by 1 kJ. The base is 6 kJ, and negative Efficiency raises it.	Każde 16,67 % zmienia prąd o 1 kJ. Baza to 6 kJ. Ujemna sprawność podnosi prąd.
 Each bean	Każde ziarno
 Each cap	Każdy kapelusz
-Each {} holds {} of {} and {} of {}. Blend {} × {} and you get about {} of {}. {} is about {}, and {} is about {}.	Każdy {} mieści {} {} i {} {}. Wymieszaj {} × {}, a wyjdzie około {} {}. {} to około {}, a {} to około {}.
-Each {} holds {}. Blend {} × {} and you get about {} of {}. It holds {} of {} and {} of {}.	Każdy {} mieści {}. Wymieszaj {} × {}, a wyjdzie około {} {}. Mieści {} {} i {} {}.
+Each {} contains {} of {} and {} of {}. Blend {} × {} to get about {} of {}. {} is about {}, and {} is about {}.	Każdy {} mieści {} {} i {} {}. Wymieszaj {} × {}, a wyjdzie około {} {}. {} to około {}, a {} to około {}.
+Each {} contains {}. Blend {} × {} to get about {} of {}, containing {} of {} and {} of {}.	Każdy {} mieści {}. Wymieszaj {} × {}, a wyjdzie około {} {}. Mieści {} {} i {} {}.
 Eco module	Moduł eko
 Eel	Węgorz
 Efficiency	Sprawność
-Efficiency changes power. 100 brings a night down to 1 kJ.	Sprawność zmienia prąd. 100 schodzi z nocą do 1 kJ.
+The higher the Efficiency, the less power a night takes. At 100, a night takes 1 kJ.	Sprawność zmienia prąd. 100 schodzi z nocą do 1 kJ.
 Efficiency module	Moduł sprawności
 Elder	Stary
 Electric Eel	Węgorz elektryczny
@@ -206,44 +206,44 @@ Expected profit	Oczekiwany zysk
 Expected purity (0 = max)	Oczekiwana czystość (0 = maks.)
 Expected purity / grade	Oczekiwana czystość / klasa
 Feed	Pasza
-Feed ingots, scrap, wire, filament and recycler output into crafting or material buyers. Compacted blocks and spools are the packed form of the same materials. Junkers also buy substances cheap — only sell surplus.	Sztaby, złom, drut, filament i wynik Recyclera do rzemiosła albo skupu materiałów. Sprasowane bloki i szpule to ten sam materiał, już spakowany. Złomiarze tanio kupują substancje — sprzedawaj tylko nadmiar.
+Use ingots, scrap, wire, filament and what the Recycler gives you for crafting, or sell them to customers who want materials. Compacted blocks and spools are the same materials in packed form. Junkers buy materials too, but at low prices, so sell them only what you don't need.	Sztaby, złom, drut, filament i wynik Recyclera do rzemiosła albo skupu materiałów. Sprasowane bloki i szpule to ten sam materiał, już spakowany. Złomiarze tanio kupują substancje — sprzedawaj tylko nadmiar.
 Feedback	Opinia
-Feedback or a donation	Opinia albo darowizna
+Feedback or donation	Opinia albo darowizna
 Ferment	Fermentuj
 Fermentation does not start.	Fermentacja się nie zaczyna.
 Fiber · loom module	Włókno · krosno
 Figures from probablystolen.wiki.gg/wiki/Chemistry (main), the component pages, xpjournal.com, treyexgaming.com, prodigygamers.com and others. Game version 1.0.0.12 — may change with game patches. Value = base price × grade multiplier (contraband and retail markups excluded). Icons and hero art are Probably Stolen game assets (fan tool use; rights stay with the owners).	Liczby z probablystolen.wiki.gg/wiki/Chemistry (główna), stron składników, xpjournal.com, treyexgaming.com, prodigygamers.com i innych. Wersja gry 1.0.0.12 — łatka może je zmienić. Wartość = cena bazowa × mnożnik klasy (bez narzutów kontrabandy i detalu). Ikony i grafika to materiały Probably Stolen (narzędzie fanowskie; prawa zostają u właścicieli).
 Figures from the gunsmithing guide and wiki.gg Gunsmith / Gun Parts / Gun mods. Patches may change them.	Liczby z poradnika rusznikarza oraz wiki.gg Gunsmith / Gun Parts / Gun mods. Łatki mogą je zmienić.
-Figures from the rat ranching guide and Rat Wrangler wiki (1.0.0.12). Patches may change them.	Liczby z poradnika hodowli szczurów i wiki Rat Wrangler (1.0.0.12). Łatki mogą je zmienić.
+Figures come from the rat ranching guide and the Rat Wrangler wiki page (version 1.0.0.12). Patches may change them.	Liczby z poradnika hodowli szczurów i wiki Rat Wrangler (1.0.0.12). Łatki mogą je zmienić.
 Figures from wiki Flashlight / Scav Scanner / Plasma Cutter / Scrap Metal and scavenging guides. Patches may change them.	Liczby z wiki: latarka / skaner złomu / przecinak plazmowy / złom metalu oraz poradników zbierania. Łatki mogą je zmienić.
 Filament pistol	Pistolet z filamentu
 Fill it to 749 mL	Uzupełnij do 749 mL
 Fill the feed dispenser	Napełnij dozownik karmy
-Fillerweed machines only. Each is efficiency -25. The +4 count happens once, and no seeds come back.	Tylko maszyny Fillerweed. Każdy to sprawność −25. Liczba +4 dzieje się raz i nasiona nie wracają.
-Fillerweed production: each is efficiency -25. The +4 count happens once, and no seeds come back.	Produkcja zapchwastu: każdy to sprawność −25. +4 do liczby dzieje się raz i nasiona nie wracają.
-Fillerweed. Production module: −25 eff, +4 once, and no seeds return.	Zapchwast. Moduł produkcji: spraw. −25, +4 raz, nasiona nie wracają.
+Only for Fillerweed machines. Each one gives efficiency −25. The harvest gains 4 only once, and no seeds come back.	Tylko maszyny Fillerweed. Każdy to sprawność −25. Liczba +4 dzieje się raz i nasiona nie wracają.
+Fillerweed Production modules give efficiency −25 each. The harvest gains 4 only once, and no seeds come back.	Produkcja zapchwastu: każdy to sprawność −25. +4 do liczby dzieje się raz i nasiona nie wracają.
+Grows Fillerweed. Production modules cost 25 efficiency each and add 4 to the harvest once. No seeds come back.	Zapchwast. Moduł produkcji: spraw. −25, +4 raz, nasiona nie wracają.
 Filter	Filtruj
 Filter module	Moduł filtra
 Filter only after the reaction is done. Pour it through the {}. {} catches {} and debris, and {} catches {} and minerals.	Filtruj dopiero po reakcji. Przelej przez {}. {} łapie {} i resztki, {} łapie {} i minerały.
 Fish · hover for details	Ryba · najedź po szczegóły
-Fit mods for orders	Moduły pod zlecenia
+Fit mods to match each order	Moduły pod zlecenia
 Flashlight	Latarka
 Flip	Odbij
 Flux	Topnik
-Frame → Gun Part	Szkielet → elementy broni
+Frame finished with a Gun Part	Szkielet → elementy broni
 From dream extract	Z ekstraktu ze snówki
 Furnace	Piec
 Furnace and dump tools: flashlight, scanner, cutter.	Piec i narzędzia wysypiska: latarka, skaner, przecinak.
 Gear	Ekwipunek
 Gear · hover for details	Ekwipunek · najedź
-Getting top grade ({})	Najwyższa klasa ({})
+How to reach the top grade ({})	Najwyższa klasa ({})
 Goal: keep feed, water and space stable, spare breeders, and butcher only grown meat fish.	Cel: karma, woda i miejsce, zostaw hodowlane i oprawiaj tylko dorosłe ryby mięsne.
-Goal: keep food, hygiene and space in check, spare breeders, and butcher around 400 g.	Cel: jedzenie, higiena i miejsce, zostaw hodowlane i oprawiaj około 400 g.
+Goal: keep the rats fed, clean and uncrowded, spare your breeders, and butcher the rest at around 400 g.	Cel: jedzenie, higiena i miejsce, zostaw hodowlane i oprawiaj około 400 g.
 Goal: match chip, modules and materials, assemble frames with Parts, then fit mods to beat order stats.	Cel: dopasować chip, moduły i materiały, złożyć ramy częściami, potem założyć mody, żeby przebić statystyki zlecenia.
-Goal: turn junk and scrap into ingots, strip ruined machines by hand or in the Deconstructor, and put leftover junk and prints through the Recycler.	Cel: zamienić złom w sztaby, rozebrać zepsute maszyny ręcznie albo w Deconstructorze i puścić resztę przez Recycler.
+Goal: turn junk and scrap into ingots, strip ruined machines by hand or in the Deconstructor, and recycle the junk and printed items you have left.	Cel: zamienić złom w sztaby, rozebrać zepsute maszyny ręcznie albo w Deconstructorze i puścić resztę przez Recycler.
 Grade	Klasa
 Graft Tilapia	Tilapia szczepiona
-Grind coffee beans, extract and finish into caffeine pills. Ties into hydro coffee harvests.	Zmiel ziarna kawy, ekstrahuj i dokończ jako pigułki kofeiny. Łączy się ze zbiorami kawy z hydroponiki.
+Grind coffee beans, extract the caffeine and press it into pills. Beans grown in hydroponics work too.	Zmiel ziarna kawy, ekstrahuj i dokończ jako pigułki kofeiny. Łączy się ze zbiorami kawy z hydroponiki.
 Growth stages · hover for details	Etapy wzrostu · najedź
 Gun Parts	Elementy broni
 Guns	Broń
@@ -251,9 +251,9 @@ Gunsmith	Rusznikarz
 Check in-game crafting requirements, item condition, and Weapon Permit tiers in Probably Stolen.	Przewodnik rusznikarza do Probably Stolen. Druk 3D, składanie, odnowienie i lista pozwoleń.
 Gutter Tilapia	Tilapia kanałowa
 Gutterflow Pellet	Granulat Gutterflow
-Half is kept, truncated, then applied to the count. Halves round away from zero.	Zostaje połowa, ucina się ją i stosuje do liczby. Połówki zaokrąglają się od zera.
-Halves Dumping Ground minor/major injury chances. Base 40 cr. Dr. Jackson modules stock: 50% if you don’t own one.	Połowa szansy na lekką/ciężką kontuzję na wysypisku. Baza 40 cr. Zapas modułów dr. Jacksona: 50 %, jeśli nie masz własnego.
-Hand tool set	Zestaw narzędzi ręcznych
+Half of this value, with decimals dropped, is applied to the harvest. A result ending in exactly .5 rounds away from zero, so −1.5 becomes −2.	Zostaje połowa, ucina się ją i stosuje do liczby. Połówki zaokrąglają się od zera.
+Halves the chance of minor and major injuries at the Dumping Ground. Base value 40 credits. If you don't own one, Dr. Jackson has it in stock 50% of the time.	Połowa szansy na lekką/ciężką kontuzję na wysypisku. Baza 40 cr. Zapas modułów dr. Jacksona: 50 %, jeśli nie masz własnego.
+Hand tools	Zestaw narzędzi ręcznych
 Harvest	Zbiór
 Health	Zdrowie
 Heat	Podgrzej
@@ -262,13 +262,13 @@ Heat · react	Podgrzej · reakcja
 Heat-up	Nagrzewanie
 Help	Pomoc
 Help · tips	Pomoc · wskazówki
-High purity hits toxic/lethal bands. Street grade is usually diluted into the 60s. Diluent and pill counts are estimates.	Wysoka czystość wpada w pasma toksyczne i śmiertelne. Klasę uliczną zwykle rozcieńcza się do okolic 60. Rozcieńczalnik i liczba pigułek to szacunki.
-Highest expected profit on this machine.	Najwyższy oczekiwany zysk na tej maszynie.
+High purity is toxic or lethal in the game, so street-grade pills are usually diluted to 60–69%. Diluent amounts and pill counts are estimates.	Wysoka czystość wpada w pasma toksyczne i śmiertelne. Klasę uliczną zwykle rozcieńcza się do okolic 60. Rozcieńczalnik i liczba pigułek to szacunki.
+Highest expected total profit with these machine settings.	Najwyższy oczekiwany zysk na tej maszynie.
 Highest estimated total profit for these settings.	Najwyższy oczekiwany zysk z tych składników.
-Highest fermentation strength. The extra yeast cost often pays off in grade and profit per night.	Najwyższa moc fermentacji. Dodatkowy koszt drożdży często zwraca się klasą i zyskiem na noc.
+The strongest yeast. It costs more, but the better grade and higher profit per night often make up for it.	Najwyższa moc fermentacji. Dodatkowy koszt drożdży często zwraca się klasą i zyskiem na noc.
 Hold 120–129°C. At 110–119°C it is 6× slower. From 130°C you lose 2% a second. With 1 module the {} is fixed at 160°C, so switch the heat off before 130°C. To hold 120–129°C you need 2 modules.	Trzymaj 120–129 °C. Przy 110–119 °C jest 6× wolniej. Od 130 °C tracisz 2 % na sekundę. Z 1 modułem {} grzeje zawsze do 160 °C, więc wyłącz grzanie przed 130 °C. Żeby utrzymać 120–129 °C, potrzebujesz 2 modułów.
-Hold 40–49°C, around 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It handles heat much worse than {}.	Trzymaj 40–49 °C, około 44–46 °C. {} rozkłada się powyżej 50 °C: 25 % na sekundę przy 55 °C i 50 % na sekundę przy 60 °C. Znosi ciepło o wiele gorzej niż {}.
-Hold 50–55°C (10% a second). 45–49°C is 5% a second. Above 55°C it stops and {} boils.	Trzymaj 50–55 °C (10 % na sekundę). 45–49 °C to 5 % na sekundę. Powyżej 55 °C staje, a {} wrze.
+Hold 40–49°C, ideally 44–46°C. {} breaks down above 50°C: 25% a second at 55°C, and 50% a second at 60°C. It is far more sensitive to heat than {}.	Trzymaj 40–49 °C, około 44–46 °C. {} rozkłada się powyżej 50 °C: 25 % na sekundę przy 55 °C i 50 % na sekundę przy 60 °C. Znosi ciepło o wiele gorzej niż {}.
+Hold 50–55°C, where 10% reacts a second. At 45–49°C it is 5%. Above 55°C the reaction stops and {} boils.	Trzymaj 50–55 °C (10 % na sekundę). 45–49 °C to 5 % na sekundę. Powyżej 55 °C staje, a {} wrze.
 Hold 50–78°C. {} boils from 78.37°C. {} reacts at about 15% a second.	Trzymaj 50–78 °C. {} wrze od 78,37 °C. {} reaguje około 15 % na sekundę.
 Hold {} and {} at 40–49°C. You lose product from 50°C.	Trzymaj {} i {} w 40–49 °C. Od 50 °C tracisz produkt.
 Hold {} at 120–129°C. With 1 module the {} is fixed at 160°C, so switch it off before 130°C. To hold the range you need 2 modules.	Trzymaj {} w 120–129 °C. Z 1 modułem {} grzeje zawsze do 160 °C, więc wyłącz ją przed 130 °C. Żeby utrzymać zakres, potrzebujesz 2 modułów.
@@ -285,10 +285,10 @@ How to read the results	Skąd biorą się liczby
 How to use	Jak używać
 Hydroponics	Hydroponika
 Compare crop yields, growing times, and profit based on your hydroponics modules and energy rate.	Kalkulator hydroponiki do Probably Stolen. Moduły upraw, wielkość zbioru i zysk dla pokoju upraw lombardu.
-Hydroreed machines only. Each is efficiency -15. Filter count is this module count.	Tylko maszyny hydrotrzciny. Każdy: sprawność −15. Liczba filtrów to liczba modułów.
-Hydroreed. Filter module count becomes filters, with −15 efficiency.	Hydrotrzcina. Liczba modułów filtra staje się liczbą filtrów, sprawność −15.
-Hydroreed: each is efficiency -15. Filter count is this module count.	Hydrotrzcina: każdy to sprawność −15. Liczba filtrów to liczba tych modułów.
-I: 300 cr · deliver @ Security 20 · revoke <0 · Low. II: 600/50/30 · Medium. III: 900/80/60 · High.	I: 300 cr · dostarczyć do ochrony 20 · cofnięcie <0 · niski. II: 600/50/30 · średni. III: 900/80/60 · wysoki.
+Only for Hydroreed machines. Each one gives efficiency −15. You get one filter per module.	Tylko maszyny hydrotrzciny. Każdy: sprawność −15. Liczba filtrów to liczba modułów.
+Grows Hydroreed. You get as many filters as you have Filter modules, and each module costs 15 efficiency.	Hydrotrzcina. Liczba modułów filtra staje się liczbą filtrów, sprawność −15.
+Hydroreed Filter modules give efficiency −15 each. You get one filter per module.	Hydrotrzcina: każdy to sprawność −15. Liczba filtrów to liczba tych modułów.
+Class I: 300 credits, needs Security 20, revoked below 0, low-class weapons. Class II: 600 credits, needs 50, revoked below 30, medium class. Class III: 900 credits, needs 80, revoked below 60, high class.	I: 300 cr · dostarczyć do ochrony 20 · cofnięcie <0 · niski. II: 600/50/30 · średni. III: 900/80/60 · wysoki.
 Idea	Pomysł
 Ignores waste. Removes heavy metal, chemical and physical contaminants. No pellet penalty. Less meat per feed.	Ignoruje odpady. Usuwa metale ciężkie oraz skażenia chemiczne i fizyczne. Bez kary za granulat. Mniej mięsa z paszy.
 Immunity Serum	Surowica odporności zwierząt
@@ -296,105 +296,105 @@ Industrial Fish Feed	Przemysłowy pokarm dla ryb
 Infant	Ossek
 Ingredients	Składniki
 Injury −50%	Rana −50%
-Install Furnace Module (Junk Processing) and load 6 Junk. Leave normal smelting empty that night. The module turns 6 Junk into 4 Scrap Metal.	Zamontuj moduł pieca (obróbka złomu) i załaduj 6 złomu. Tej nocy zostaw zwykły wytop pusty. Moduł zamienia 6 złomu w 4 złom metalu.
+Install the Junk Processing module in the furnace and load 6 Junk. Leave the normal smelting slot empty that night. The module turns 6 Junk into 4 Scrap Metal.	Zamontuj moduł pieca (obróbka złomu) i załaduj 6 złomu. Tej nocy zostaw zwykły wytop pusty. Moduł zamienia 6 złomu w 4 złom metalu.
 Ironcraft 10	Ironcraft 10
-It does not finish at these numbers.	Przy tych liczbach się nie skończy.
-We store submitted feedback on the server and email a copy to the person who runs the site. Include your contact details if you'd like a reply.	Zapisuje się jako jedna linia na tym serwerze, a kopia idzie e-mailem do osoby, która prowadzi stronę. Chcesz odpowiedź — daj kontakt w wiadomości.
+With these numbers, the crop never finishes growing.	Przy tych liczbach się nie skończy.
+Your feedback is stored on the server, and a copy is emailed to the person who runs the site. Add your contact details if you'd like a reply.	Zapisuje się jako jedna linia na tym serwerze, a kopia idzie e-mailem do osoby, która prowadzi stronę. Chcesz odpowiedź — daj kontakt w wiadomości.
 It is toxic from 75% and lethal at 100%. The default is 61%.	Toksyczne od 75 %, śmiertelne przy 100 %. Domyślnie 61 %.
-Item ID metal_scanner. On a successful search, the scanner has a chance to award a second item from the standard loot pool (about 15-20% at the start). +5% per Electronic Parts, up to 100%.	ID przedmiotu metal_scanner. Przy łupie szansa na drugi los z puli bazowej (~15–20 % na starcie). +5 % za część elektroniczną, sufit 100 %.
-Item ID welder. On successful searches, the Plasma Cutter increases Scrap Metal by about 10%. Base price 80 credits. It can also cut broken machines for scrap.	ID przedmiotu welder. +10 % złomu przy każdym udanym przeszukaniu. Baza 80 cr. Tnie też zepsute maszyny na złom.
-Junk Processing module: 6 Junk → 4 Scrap (only if smelting is empty). Smelt: Scrap/Ore ×2 → Ingot ×1. Blast: Scrap ×3 → Ingot ×2.	Moduł obróbki złomu: 6 złomu → 4 złom (tylko gdy wytop jest pusty). Wytop: złom/ruda ×2 → sztaba ×1. Dmuch: złom ×3 → sztaba ×2.
+When a search finds something, the scanner has a chance to add a second item from the standard loot pool. It starts at about 15–20% and gains 5 points per Electronic Part, up to 100%.	ID przedmiotu metal_scanner. Przy łupie szansa na drugi los z puli bazowej (~15–20 % na starcie). +5 % za część elektroniczną, sufit 100 %.
+When a search finds something, you get about 10% more Scrap Metal. Base value 80 credits. It also cuts broken machines into scrap.	ID przedmiotu welder. +10 % złomu przy każdym udanym przeszukaniu. Baza 80 cr. Tnie też zepsute maszyny na złom.
+The Junk Processing module turns 6 Junk into 4 Scrap on nights when nothing is set to smelt. Smelting turns 2 Scrap or Ore into 1 Ingot. With the Blast module, 3 Scrap become 2 Ingots.	Moduł obróbki złomu: 6 złomu → 4 złom (tylko gdy wytop jest pusty). Wytop: złom/ruda ×2 → sztaba ×1. Dmuch: złom ×3 → sztaba ×2.
 Junk · smelt	Złom · wytop
-Junk → scrap (module night)	Złom → złom (noc modułu)
-Junk, scrap and the furnace, plus ruined machines, the Recycler and the Deconstructor from the 11 December 2026 update. The starting-kit numbers are the wiki's beta table. That page's infobox still says Coming Soon.	Złom, piec oraz zepsute maszyny, Recycler i Deconstructor z aktualizacji z 11 grudnia 2026. Liczby zestawu pochodzą z tabeli beta na wiki. Infobox nadal mówi „wkrótce”.
+Process junk into scrap	Złom → złom (noc modułu)
+Junk, scrap and the furnace, plus the ruined machines, Recycler and Deconstructor from the 11 December 2026 update. The starting kit follows the wiki's beta table, on a page that still says Coming Soon.	Złom, piec oraz zepsute maszyny, Recycler i Deconstructor z aktualizacji z 11 grudnia 2026. Liczby zestawu pochodzą z tabeli beta na wiki. Infobox nadal mówi „wkrótce”.
 Junker	Złom
 Learn how to find scrap, run the furnace, and choose tools for scavenging in Probably Stolen.	Przewodnik złomiarza do Probably Stolen. Piec, złom i narzędzia wysypiska: latarka, skaner i przecinak, jako lista kroków.
-Just carry it after hours (Toolbox is fine). Useless with Careful Scavenger. Extra copies do not stack.	Po godzinach po prostu noś (skrzynka narzędziowa wystarczy). Bezużyteczne przy Ostrożnym zbieraczu. Dodatkowe kopie się nie sumują.
+Carry it with you after hours; inside a Toolbox is fine. With Careful Scavenger you never get hurt, so it does nothing. Extra copies don't stack.	Po godzinach po prostu noś (skrzynka narzędziowa wystarczy). Bezużyteczne przy Ostrożnym zbieraczu. Dodatkowe kopie się nie sumują.
 Juvenile	Młody
-Kotton machines only. Each is performance -50 and efficiency -100. One is enough to make fabric.	Tylko maszyny Kotton. Każdy to wydajność −50 i sprawność −100. Jeden wystarcza na tkaninę.
+Only for Kotton machines. Each one gives performance −50 and efficiency −100. One is enough to make fabric.	Tylko maszyny Kotton. Każdy to wydajność −50 i sprawność −100. Jeden wystarcza na tkaninę.
 Language	Język
 Large	Duży
 Leave 0 to count 125 mL per bottle.	Zostaw 0, by liczyć 125 mL na butelkę.
 Leave 0 to use the estimate.	Zostaw 0, aby użyć szacunku.
 Liberator	Pistolet drukowany Liberator
 Load Industrial Fish Feed. Hungry omnivores and carnivores eat roe, fry, and small fish. If Gutterflow Pellets make up more than 25% of a regular tilapia's diet, its meat drops to Trash Grade.	Załaduj przemysłową karmę dla ryb. Głodne wszystkożerne i mięsożerne jedzą ikrę, narybek i małe ryby. Granulat kanalizówy jest tani i tylko dla wszystkożernych; u zwykłej tilapii ponad 25 % granulatu psuje klasę mięsa.
-Load filament, scrap or ingots and leave output room, then wait nights. High progress jobs span multiple nights. If it stalls, recheck chip, amounts, modules, power and space.	Załaduj filament, złom albo sztaby i zostaw miejsce na wyjściu, potem czekaj noce. Zlecenia o wysokim postępie trwają kilka nocy. Jeśli stanie, sprawdź ponownie chip, ilości, moduły, zasilanie i miejsce.
+Load filament, scrap or ingots, leave room for the output, and end the day. Jobs with high progress take several nights. If printing stops, check the chip, amounts, modules, power and space.	Załaduj filament, złom albo sztaby i zostaw miejsce na wyjściu, potem czekaj noce. Zlecenia o wysokim postępie trwają kilka nocy. Jeśli stanie, sprawdź ponownie chip, ilości, moduły, zasilanie i miejsce.
 Load materials and print overnight	Załaduj materiały i drukuj przez noc
-Load two Scrap Metal (or two Metal Ore) and sleep. Ore makes a higher-purity ingot. Use Flux only when the purity upgrade is worth it.	Załaduj dwa złomy metalu (albo dwie rudy) i śpij. Ruda daje sztabę o wyższej czystości. Topnik tylko gdy zysk czystości się opłaca.
+Load 2 Scrap Metal or 2 Metal Ore and leave it overnight. Ore makes a purer ingot. Use Flux only when the higher purity is worth its cost.	Załaduj dwa złomy metalu (albo dwie rudy) i śpij. Ruda daje sztabę o wyższej czystości. Topnik tylko gdy zysk czystości się opłaca.
 Locked at 160°C · 1×	Blokada 160 °C · 1×
 Locked at 99°C · 1×	Blokada 99 °C · 1×
-Lower-level junkers sell Scrap 3-4, Wire 2-3, Filament 2-3, and Electronics 1-2. The Day 2 visit offers a 33% wholesale discount.	Złomiarze niższego poziomu: złom 3–4, drut 2–3, filament 2–3, elektronika 1–2. Wizyta wprowadzająca dnia 2 to 33 % hurtu.
+Junkers from the Lower Level sell 3–4 Scrap, 2–3 Wire, 2–3 Filament and 1–2 Electronic Parts. On their introductory visit on day 2, you get a 33% wholesale discount.	Złomiarze niższego poziomu: złom 3–4, drut 2–3, filament 2–3, elektronika 1–2. Wizyta wprowadzająca dnia 2 to 33 % hurtu.
 Machine modules	Moduły maszyn
 Machines	Maszyny
 Make {}	Zrób {}
-Mark keepers with the Marking Pen or labeler now. Mating uses the lower Fertility of the pair.	Teraz oznacz hodowlane pisakiem albo etykieciarką. Parzenie bierze niższą płodność pary.
-Material loop	Obieg materiałów
+Mark the rats you want to breed now, with the Marking Pen or the labeler. A pair uses the lower of its two Fertility values.	Teraz oznacz hodowlane pisakiem albo etykieciarką. Parzenie bierze niższą płodność pary.
+Finding and selling materials	Obieg materiałów
 Max purity {}%	Maks. czystość {}%
 Meal Cap	Jedzeniówka
 Measured	Pomiar
-Your measurement differs from the estimate by {}. Likely causes: (1) items differ in weight ({} scales with weight — use the 'Total weight' field) (2) you entered the container total (incl. {} etc.) instead of the {} '{}' line (3) {} module count differs from your setup (4) genetic traits of home-grown items. Calculation uses the measured value.	Pomiar różni się od szacunku o {}. Możliwe przyczyny: (1) inna waga ({} zależy od wagi — pole „Łączna waga”) (2) wpisano sumę pojemnika (w tym {} itd.) zamiast wiersza „{}” z {} (3) liczba modułów {} się nie zgadza (4) cechy genetyczne uprawy domowej. Liczy się pomiar.
+Your measurement differs from the estimate by {}. Possible reasons: (1) Items vary in weight. {} depends on weight, so use the 'Total weight' field. (2) You entered the container total (including {} and so on) instead of the {} line '{}'. (3) Your {} module count is different. (4) Home-grown items can have different genetic traits. The calculation uses your measured value.	Pomiar różni się od szacunku o {}. Możliwe przyczyny: (1) inna waga ({} zależy od wagi — pole „Łączna waga”) (2) wpisano sumę pojemnika (w tym {} itd.) zamiast wiersza „{}” z {} (3) liczba modułów {} się nie zgadza (4) cechy genetyczne uprawy domowej. Liczy się pomiar.
 Measured extract differs from 50% of the mush by {}. DNA-edited caps can change the active ingredient. Units use the measured extract.	Zmierzony ekstrakt różni się o {} od 50 % papki. Kapelusz ze zmienionym DNA zmienia składnik czynny. Liczba bierze zmierzony ekstrakt.
 Measured per item	Pomiar na sztukę
 Measured {}	Pomiar: {}
 Measured ÷ estimate	Pomiar ÷ szacunek
 Meat (dispenser)	Mięso (dozownik)
 Meat Cleaver	Tasak
-Use the Meat Cleaver once on the live rat and once on the carcass. Auto Butcher can cut by weight (default at or above 400 g) or by age, and it can leave marked breeders. You get one Raw Meat per 400 g. Any remaining weight is cut into 200 g, 100 g, and 50 g portions.	Tasak: raz w żywego szczura (śmierć), raz w tuszę (cięcia). Automatyczne oprawianie może brać wagę (domyślnie ≥400 g) albo wiek i zostawiać hodowlane. Zysk: jedno surowe mięso na 400 g, potem kawałki 200/100 g.
+Use the Meat Cleaver once on the live rat and once on the carcass. Auto Butcher can pick rats by weight (400 g or more by default) or by age. It can also spare marked breeders and cull sick rats. You get one Raw Meat per 400 g, and the rest is cut into 200, 100 and 50 g pieces.	Tasak: raz w żywego szczura (śmierć), raz w tuszę (cięcia). Automatyczne oprawianie może brać wagę (domyślnie ≥400 g) albo wiek i zostawiać hodowlane. Zysk: jedno surowe mięso na 400 g, potem kawałki 200/100 g.
 Meat in the diet speeds Tilapia by +25%; Industrial Feed alone can slow growth by up to −25%.	Mięso w diecie przyspiesza tilapię o +25 %; sama karma przemysłowa może zwolnić wzrost do −25 %.
-Melee Batch (250) adds one melee print only — ignored by firearm/Parts chips, and it burns extra power/time. Thursday Retired Gunsmith sells modules.	Partia walki wręcz (250) dodaje tylko jeden wydruk wręcz — chipy broni palnej i części go ignorują, a pali dodatkową energię i czas. W czwartek emerytowany rusznikarz sprzedaje moduły.
+The Melee Batch module (250 credits) adds one more item to melee weapon prints only. It does nothing for gun or Gun Part chips, and it uses more power and time. The Retired Gunsmith sells modules on Thursdays.	Partia walki wręcz (250) dodaje tylko jeden wydruk wręcz — chipy broni palnej i części go ignorują, a pali dodatkową energię i czas. W czwartek emerytowany rusznikarz sprzedaje moduły.
 Message	Wiadomość
 Enter a message of up to 2,000 characters.	Wiadomość jest za długa.
 Metal Ingot	Sztabka metalu
-Metal Ingots come from the furnace (Junker loop). Electronic Parts (Common) from dumps/traders; filament base value is 12 cr.	Sztaby metalu pochodzą z pieca (pętla złomiarza). Części elektroniczne (pospolite) ze wysypisk i handlarzy; bazowa wartość filamentu to 12 cr.
+Make Metal Ingots in the furnace (see the Junker guide). Electronic Parts (Common) come from the dump or from customers. Filament has a base value of 12 credits.	Sztaby metalu pochodzą z pieca (pętla złomiarza). Części elektroniczne (pospolite) ze wysypisk i handlarzy; bazowa wartość filamentu to 12 cr.
 Metal Printer	Drukarka metalu
 Metal · CNC · Batch	Metal · CNC · partia
-Metal+CNC. Metal Ingot ×1 + Scrap ×1 → Ironcraft Frame (progress 70). Assemble with a Gun Part.	Metal+CNC. Sztaba ×1 + złom ×1 → rama Ironcraft (postęp 70). Złóż częścią broni.
-Metal+CNC. Metal Ingot ×1 → Nestfire Frame (progress 60). Use a Gun Part on the frame in inventory to finish.	Metal+CNC. Sztaba metalu ×1 → rama Nestfire (postęp 60). Użyj części broni na ramie w ekwipunku, żeby dokończyć.
+Needs the Metal and CNC modules. 1 Metal Ingot and 1 Scrap make an Ironcraft frame (progress 70). Finish it with a Gun Part.	Metal+CNC. Sztaba ×1 + złom ×1 → rama Ironcraft (postęp 70). Złóż częścią broni.
+Needs the Metal and CNC modules. 1 Metal Ingot makes a Nestfire frame (progress 60). Use a Gun Part on the frame in your inventory to finish the gun.	Metal+CNC. Sztaba metalu ×1 → rama Nestfire (postęp 60). Użyj części broni na ramie w ekwipunku, żeby dokończyć.
 Missing step	Brak kroku
 Mix the sizes. An empty field counts as 0.	Mieszaj rozmiary. Puste pole liczy się jako 0.
-Module order, temperatures, and how to feed scanner measurements into the calculator.	Kolejność modułów, temperatury i jak przenieść pomiary skanera do kalkulatora.
+Module order, temperatures, and how to enter scanner readings in the calculator.	Kolejność modułów, temperatury i jak przenieść pomiary skanera do kalkulatora.
 Moldy	Spleśniałe
 Mouse Trap	Pułapka na myszy
-Mouse Trap + cheese: 50% nightly catch ages 3–7 (empty 1%). Fish pellets do not feed rats. Cage >55% full = overcrowding tier 1.	Pułapka na myszy + ser: 50 % złapania co noc w wieku 3–7 (pusta 1 %). Granulat rybny nie karmi szczurów. Klatka >55 % = stłoczenie poziom 1.
+A Mouse Trap with cheese has a 50% chance each night to catch a rat aged 3–7 days; an empty one has 1%. Rats don't eat Gutterflow Pellets or Industrial Fish Feed. Above 55% full, the cage reaches overcrowding tier 1.	Pułapka na myszy + ser: 50 % złapania co noc w wieku 3–7 (pusta 1 %). Granulat rybny nie karmi szczurów. Klatka >55 % = stłoczenie poziom 1.
 Name	Imię
 Needs clean water (twice as sensitive to waste). Skin → Tilapia Skin Graft (medical); roe is medical too.	Potrzebuje czystej wody (dwa razy wrażliwsza na odpady). Skóra → przeszczep skóry tilapii (medyczny); ikra też jest medyczna.
 Nestfire Compact	Nestfire Compact
-Nestfire/Ironcraft frames are not guns. Use a Gun Part on the frame in inventory — both are consumed and the firearm appears. Magazines will not assemble it.	Ramy Nestfire / Ironcraft to nie broń. Użyj części broni na ramie w ekwipunku — obie znikają i pojawia się broń palna. Magazynki jej nie złożą.
+Nestfire and Ironcraft frames are not guns yet. Use a Gun Part on the frame in your inventory: both are used up, and you get the finished gun. A magazine won't do it.	Ramy Nestfire / Ironcraft to nie broń. Użyj części broni na ramie w ekwipunku — obie znikają i pojawia się broń palna. Magazynki jej nie złożą.
 Neural core	Rdzeń neuralny
 Neutralize protein	Zneutralizuj białko
 Neutralize {}	Zneutralizuj {}
 Neutralizer	Neutralizator
-Neutralizer is Dream Cap machines only. Each is performance +15, efficiency +15, +2 caps, and Meal Caps.	Neutralizator tylko na maszyny snówki. Każdy: wydajność +15, sprawność +15, +2 kapelusze i jedzeniówki.
+Neutralizers only work on Dream Cap machines. Each one gives performance +15, efficiency +15 and +2 caps, and the harvest becomes Meal Caps.	Neutralizator tylko na maszyny snówki. Każdy: wydajność +15, sprawność +15, +2 kapelusze i jedzeniówki.
 Nightmare	Koszmar
-Nightmare is Dream Cap machines only. Each is performance -33 and efficiency -50. A neutralizer makes Meal Caps instead.	Moduł koszmaru tylko na snówkę. Każdy: wydajność −33, sprawność −50. Z neutralizatorem wychodzą jedzeniówki.
+Nightmare modules only work on Dream Cap machines. Each one gives performance −33 and efficiency −50. If you also fit a Neutralizer, you get Meal Caps instead.	Moduł koszmaru tylko na snówkę. Każdy: wydajność −33, sprawność −50. Z neutralizatorem wychodzą jedzeniówki.
 Nights	Noce
 How many nights the bottle ages after fermentation. Each aging step adds 3 credits to the base value.	Noce, przez które gotowa butelka stoi. Każda noc dodaje 3 do bazy.
-No module. Filament ×2 → 1 pistol (progress 50) or ×3 → 2 (progress 60). Chip ≈250/400 cr.	Bez modułu. Filament ×2 → 1 pistolet (postęp 50) albo ×3 → 2 (postęp 60). Chip ≈250/400 cr.
+Needs no module. 2 Filament make 1 pistol (progress 50), and 3 make 2 (progress 60). The chips cost about 250 and 400 credits.	Bez modułu. Filament ×2 → 1 pistolet (postęp 50) albo ×3 → 2 (postęp 60). Chip ≈250/400 cr.
 No yeast	Bez drożdży
-NoMore (naloxone) injector process. Match blender/finisher modules and measured mL.	Proces iniektora NoMore (nalokson). Dopasuj moduły blendera i wykańczarki oraz zmierzone mL.
-None: filament/scrap chips (.22 mags, sights). Metal (300): combat blades, 10mm mags. Metal+CNC (400): frames & Parts.	Brak: chipy filamentu/złomu (magazynki .22, celowniki). Metal (300): ostrza bojowe, magazynki 10 mm. Metal+CNC (400): ramy i części.
+Nomore (naloxone) injector process. Match blender/finisher modules and measured mL.	Proces iniektora Nomore (nalokson). Dopasuj moduły blendera i wykańczarki oraz zmierzone mL.
+Without modules you can print filament and scrap chips, such as .22 magazines and sights. Metal (300 credits) adds combat blades and 10mm magazines. Metal plus CNC (400 credits) adds frames and Gun Parts.	Brak: chipy filamentu/złomu (magazynki .22, celowniki). Metal (300): ostrza bojowe, magazynki 10 mm. Metal+CNC (400): ramy i części.
 Normal	Zwykły
 Normal berries	Zwykłe jagody
-Number fields accept a decimal point (. or ,); clicking selects the old value. A red border means it can't be read as a number.	Pola liczb biorą kropkę lub przecinek; kliknięcie zaznacza starą wartość. Czerwona ramka znaczy, że to nie liczba.
-Numbers for this batch	Liczby tej partii
-Nutrients outside the crop range cut health: 1 per work point when short, 0.5 when over. Type that result here.	Składniki poza zakresem tną zdrowie: 1 za punkt pracy przy niedoborze, 0,5 przy nadmiarze. Wpisz wynik tutaj.
-Nutrients outside the crop range cut health: 1 per work point when short, 0.5 when over. Type that result into Health.	Składniki poza zakresem tną zdrowie: 1 za punkt pracy przy niedoborze, 0,5 przy nadmiarze. Wpisz wynik w Zdrowie.
+You can type decimals with a point (.) or a comma (,). Clicking a field selects its value. A red border means the value can't be read as a number.	Pola liczb biorą kropkę lub przecinek; kliknięcie zaznacza starą wartość. Czerwona ramka znaczy, że to nie liczba.
+Expected results for this batch	Liczby tej partii
+Too few nutrients lower health by 1 per work point, and too many by 0.5. Enter the resulting health here.	Składniki poza zakresem tną zdrowie: 1 za punkt pracy przy niedoborze, 0,5 przy nadmiarze. Wpisz wynik tutaj.
+Too few nutrients lower health by 1 per work point, and too many by 0.5. Enter the resulting health in the Health field.	Składniki poza zakresem tną zdrowie: 1 za punkt pracy przy niedoborze, 0,5 przy nadmiarze. Wpisz wynik w Zdrowie.
 Nutrifruit	Pożywnowoc
-Nutrifruit machines only. Each is performance -10, efficiency -10 and +1 fruit.	Tylko maszyny pożywnowocu. Każdy: wydajność −10, sprawność −10 i +1 owoc.
-Nutrifruit. Its module is −10 perf/eff and +1 fruit (count keeps even at low health).	Pożywnowoc. Moduł to −10 wyd./spraw. i +1 owoc (liczba zostaje nawet przy niskim zdrowiu).
-Nutrifruit: each module is performance -10, efficiency -10 and +1 fruit.	Pożywnowoc: każdy moduł to wydajność −10, sprawność −10 i +1 owoc.
+Only for Nutrifruit machines. Each one gives performance −10, efficiency −10 and +1 fruit.	Tylko maszyny pożywnowocu. Każdy: wydajność −10, sprawność −10 i +1 owoc.
+Grows Nutrifruit. Each Nutrifruit module adds 1 fruit for −10 performance and −10 efficiency. The count holds even at low health.	Pożywnowoc. Moduł to −10 wyd./spraw. i +1 owoc (liczba zostaje nawet przy niskim zdrowiu).
+Nutrifruit modules give performance −10, efficiency −10 and +1 fruit each.	Pożywnowoc: każdy moduł to wydajność −10, sprawność −10 i +1 owoc.
 Omnivore	Wszystkożerny
 On the {}, choose '{}' (not Oxymore). {} {} makes {} injectors, at 4 mL each.	Na {} wybierz „{}” (nie Oxymore). {} {} daje {} iniektorów, po 4 mL.
-On the {}, choose '{}'. Putting in {} {} gives {} {}.	Na {} wybierz „{}”. {} {} daje {} {}.
+On the {}, choose '{}'. {} {} makes {} {}.	Na {} wybierz „{}”. {} {} daje {} {}.
 On the {}, choose '{}'. {} {} fills {} {}, at 4 mL each.	Na {} wybierz „{}”. {} {} napełnia {} {}, po 4 mL.
 On the {}, choose '{}'. {} {} makes {} pills undiluted, and about {} pills diluted to {} purity.	Na {} wybierz „{}”. {} {} daje {} nierozcieńczonych pigułek i około {} pigułek rozcieńczonych do czystości {}.
 On the {}, choose '{}'. {} {} makes {} pills, and each pill is 5 mL.	Na {} wybierz „{}”. {} {} daje {} pigułek, po 5 mL.
-On the {}, hold 40–49°C. {} {} reacts at about 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	Na {} trzymaj 40–49 °C. {} {} reaguje około 10 % na sekundę, co najmniej 2 mL za razem. Przy 0 wyłącz. Od 50 °C {} staje się {}, od 60 °C {} się rozkłada.
-On the {}, hold 44–46°C. {} reacts at 10% a second, and at least 2 mL reacts each time. Switch off at 0. From 50°C {} becomes {}, and from 60°C {} breaks down.	Na {} trzymaj 44–46 °C. {} reaguje 10 % na sekundę, co najmniej 2 mL za razem. Przy 0 wyłącz. Od 50 °C {} staje się {}, od 60 °C {} się rozkłada.
-Once installed they're stuck (needs a {}). Max 4 per machine, 250 credits in the shop. On the Chemist start the cartel gives 1 module a week if you meet the count and stay within 5 points under the purity target. The order below multiplies the wiki effects by the grade multiplier and the yield. If {} are scarce, install the first {} module first.	Po założeniu siedzą na stałe (trzeba {}). Maks. 4 na maszynę, 250 kredytów w sklepie. Na starcie chemika kartel daje 1 moduł na tydzień, jeśli trafisz liczbę i zostaniesz w granicach 5 punktów pod celem czystości. Kolejność poniżej mnoży efekty z wiki przez mnożnik klasy i uzysk. Jeśli {} brakuje, najpierw załóż pierwszy moduł {}.
-One average rat eats ~950 kcal by day 10 (~25 cr of Pilk) for ~174 meat value → ~149 profit.	Przeciętny szczur zjada do dnia 10 ~950 kcal (~25 cr Pilk) za ~174 wartości mięsa → ~149 zysku.
-One {} module locks the target at 160°C. It will not stop at {}°C. Set the temperature with 2 modules.	Jeden moduł {} blokuje cel na 160 °C i nie zatrzyma się przy {} °C. Temperaturę ustaw 2 modułami.
-Only the chemical module fits here. How many you place sets the loss, the heat or the purity cap.	Tu mieści się tylko moduł chemiczny. Liczba sztuk ustala stratę, grzanie albo sufit czystości.
+On the {}, hold 40–49°C. {} {} reacts at about 10% a second, at least 2 mL at a time. Turn off the heat once none is left. From 50°C {} turns into {}, and from 60°C {} breaks down.	Na {} trzymaj 40–49 °C. {} {} reaguje około 10 % na sekundę, co najmniej 2 mL za razem. Przy 0 wyłącz. Od 50 °C {} staje się {}, od 60 °C {} się rozkłada.
+On the {}, hold 44–46°C. {} reacts at 10% a second, at least 2 mL at a time. Turn off the heat once none is left. From 50°C {} turns into {}, and from 60°C {} breaks down.	Na {} trzymaj 44–46 °C. {} reaguje 10 % na sekundę, co najmniej 2 mL za razem. Przy 0 wyłącz. Od 50 °C {} staje się {}, od 60 °C {} się rozkłada.
+Installed modules can't be taken out without a {}. Each machine holds up to 4, and the shop sells them for 250 credits. If you start as a Chemist, the cartel gives you 1 module a week as long as you deliver the full count and stay within 5 points of the purity target. The order below ranks the wiki's effects by grade multiplier and yield. If {} are scarce, install the first {} module first.	Po założeniu siedzą na stałe (trzeba {}). Maks. 4 na maszynę, 250 kredytów w sklepie. Na starcie chemika kartel daje 1 moduł na tydzień, jeśli trafisz liczbę i zostaniesz w granicach 5 punktów pod celem czystości. Kolejność poniżej mnoży efekty z wiki przez mnożnik klasy i uzysk. Jeśli {} brakuje, najpierw załóż pierwszy moduł {}.
+By day 10, an average rat eats about 950 kcal. That is about 25 credits of Pilk for about 174 credits of meat, leaving about 149.	Przeciętny szczur zjada do dnia 10 ~950 kcal (~25 cr Pilk) za ~174 wartości mięsa → ~149 zysku.
+With one {} module the target is fixed at 160°C, so it goes straight past {}°C. You need 2 modules to set the temperature.	Jeden moduł {} blokuje cel na 160 °C i nie zatrzyma się przy {} °C. Temperaturę ustaw 2 modułami.
+Only chemistry modules fit here. The number you install sets the yield, the heating or the maximum purity.	Tu mieści się tylko moduł chemiczny. Liczba sztuk ustala stratę, grzanie albo sufit czystości.
 Open {} bottle(s) of {}. You get about {} of {}, plus the same amount of {}.	Otwórz {} butelek {}. Dostaniesz około {} {}, plus tyle samo {}.
 Open · measure	Otwórz · zmierz
 Optional	Opcjonalnie
@@ -402,7 +402,7 @@ Other amount	Inna kwota
 Other food	Inna karma
 Out of range	Poza zakresem
 Overclock module	Moduł podkręcenia
-Pack scav tools, then dump	Narzędzia, potem wysypisko
+Pack your tools and search the dump	Narzędzia, potem wysypisko
 Package	Pakowanie
 Revenue and ingredient costs scale with the number of bottles.	Butelki obok siebie mnożą sprzedaż i koszt składników.
 Harvest, water use, energy use, and profit scale with the number of machines.	Maszyny obok siebie mnożą zbiór, wodę, prąd i zysk.
@@ -410,35 +410,35 @@ Pawn shop calculators and guides	kalkulatory lombardu
 Peat (dispenser only)	Torf (tylko dozownik)
 Per night	Na noc
 Performance	Wydajność
-Performance and efficiency cut the 24 kJ base. The floor is 1 kJ.	Wydajność i sprawność tną bazę 24 kJ. Dół to 1 kJ.
-Performance is the sum of the module percents. Every 25 points of Performance adds 1 unit of work per night.	Wydajność to suma procentów modułów. Każde +25 dodaje 1 pracy.
+Performance and Efficiency lower the base 24 kJ, down to a minimum of 1 kJ.	Wydajność i sprawność tną bazę 24 kJ. Dół to 1 kJ.
+Performance is the sum of your modules' percentages. Every 25 points add 1 unit of work per night.	Wydajność to suma procentów modułów. Każde +25 dodaje 1 pracy.
 Performance module	Moduł wydajności
-Performance, efficiency and quality are shared modules on every machine. Specialist counts change nights, power and harvest for that crop only.	Wydajność, sprawność i jakość to wspólne moduły na każdej maszynie. Moduły specjalne zmieniają noce, prąd i zbiór tylko tej uprawy.
-Performance, efficiency and quality are shared modules on every machine. The specialist counts below change nights, power and harvest for that crop only.	Wydajność, sprawność i jakość to wspólne moduły na każdej maszynie. Liczby specjalne niżej zmieniają noce, prąd i zbiór tylko tej uprawy.
+Performance, Efficiency and Quality apply to every machine. Crop module counts change the nights, power and harvest for that crop only.	Wydajność, sprawność i jakość to wspólne moduły na każdej maszynie. Moduły specjalne zmieniają noce, prąd i zbiór tylko tej uprawy.
+Performance, Efficiency and Quality apply to every machine. The crop modules below change the nights, power and harvest for that crop only.	Wydajność, sprawność i jakość to wspólne moduły na każdej maszynie. Liczby specjalne niżej zmieniają noce, prąd i zbiór tylko tej uprawy.
 Permits and buyers	Pozwolenia i skup
-Pick a kind, then press a free cell. Press a placed module to edit its numbers or remove it.	Wybierz rodzaj, potem wolne pole. Kliknij położony moduł, by zmienić liczby albo go zdjąć.
+Choose a module, then click an empty cell. Click an installed module to edit its numbers or remove it.	Wybierz rodzaj, potem wolne pole. Kliknij położony moduł, by zmienić liczby albo go zdjąć.
 Pick a yeast and start it	Wybierz drożdże i uruchom
-Picked-up bean is 44.8 mL mush and 8.0 mL caffeine before blender loss. Base 25.8 / 4.4, then production +10 / +2 mL and Potent +25%.	Zebrane ziarno to 44,8 mL papki i 8,0 mL kofeiny przed stratą miksera. Baza 25,8 / 4,4, potem produkcja +10 / +2 mL i Mocny +25 %.
-Picked-up cap is 14.4 mL before blender loss. Base 17.2, then production +2 mL and Weak −25%.	Zebrany kapelusz to 14,4 mL przed stratą miksera. Baza 17,2, potem produkcja +2 mL i Słaby −25 %.
-Picked-up cap is 15.0 mL before blender loss. Base 18 mL, then production +2 mL and Weak −25%.	Zebrany kapelusz to 15,0 mL przed stratą miksera. Baza 18 mL, potem produkcja +2 mL i Słaby −25 %.
-Picked-up cap is 22.0 mL before blender loss. 3 caps with 0 modules is 42.9 mL.	Zebrany grzyb to 22,0 mL przed stratą blendera. 3 sztuki przy 0 modułach to 42,9 mL.
-Picked-up cap is 48.8 mL before blender loss. Base 63.1, then production +2 mL and Weak −25%.	Zebrany kapelusz to 48,8 mL przed stratą miksera. Baza 63,1, potem produkcja +2 mL i Słaby −25 %.
+The bean you pick up gives 44.8 mL of mush and 8.0 mL of caffeine before blender loss: 25.8 and 4.4 mL base, +10 and +2 mL from Production, then +25% from Potent.	Zebrane ziarno to 44,8 mL papki i 8,0 mL kofeiny przed stratą miksera. Baza 25,8 / 4,4, potem produkcja +10 / +2 mL i Mocny +25 %.
+The cap you pick up gives 14.4 mL of mush before blender loss: 17.2 mL base, +2 mL from Production, then −25% from Weak.	Zebrany kapelusz to 14,4 mL przed stratą miksera. Baza 17,2, potem produkcja +2 mL i Słaby −25 %.
+The cap you pick up gives 15.0 mL of mush before blender loss: 18 mL base, +2 mL from Production, then −25% from Weak.	Zebrany kapelusz to 15,0 mL przed stratą miksera. Baza 18 mL, potem produkcja +2 mL i Słaby −25 %.
+The cap you pick up gives 22.0 mL of mush before blender loss. 3 caps with 0 modules give 42.9 mL.	Zebrany grzyb to 22,0 mL przed stratą blendera. 3 sztuki przy 0 modułach to 42,9 mL.
+The cap you pick up gives 48.8 mL of mush before blender loss: 63.1 mL base, +2 mL from Production, then −25% from Weak.	Zebrany kapelusz to 48,8 mL przed stratą miksera. Baza 63,1, potem produkcja +2 mL i Słaby −25 %.
 Picking the wrong recipe in the {} gives {}.	Zły przepis w {} daje {}.
 Pilk (600 kcal)	Pilk (600 kcal)
 Pills if undiluted	Tabletki bez rozcieńczania
-Power the furnace with an Energy Cell or connect it to the grid. Keep the output slot clear.	Postaw piec i włóż ogniwo energii (albo sieć). Bez zasilania albo z zablokowanym wyjściem nic nie dzieje się przez noc.
+Place the furnace and power it with an Energy Cell or the grid. It stops if it has no power or the output slot is full.	Postaw piec i włóż ogniwo energii (albo sieć). Bez zasilania albo z zablokowanym wyjściem nic nie dzieje się przez noc.
 Place the RAS and power it	Postaw RAS i włącz zasilanie
 Place the two Shabby RAS units (each with a water tank and a 50-charge Energy Cell). Low water kills roe and fry. You also get two Ghostwater jugs.	Postaw dwie sfatygowane RAS (każda ze zbiornikiem i ogniwem na 50 ładunków). Niski poziom wody zabija ikrę i narybek. Dostajesz też dwa dzbany widmowody.
 Plasma Cutter	Przecinak plazmowy
 Pour it through the {} and filter the debris with {}. Each 1 mL of {} becomes 0.4 mL of debris and 0.6 mL of {}.	Przelej przez {} i odfiltruj resztki {}. Każdy 1 mL {} staje się 0,4 mL resztek i 0,6 mL {}.
 Pour it through the {} and remove the {} with the {}.	Przelej przez {} i usuń {} za pomocą {}.
 Power	Prąd
-Power and chip the printer	Włącz drukarkę i włóż chip
+Power the printer and insert a chip	Włącz drukarkę i włóż chip
 Power bill	Rachunek za prąd
 Power price	Cena prądu
 Print guns, parts and mods on a 3D Printer, then sell under a weapon permit. The start kit is a printer, Liberator/Nestfire stock, mods and ammo, a Screwdriver and Class I Permit.	Drukuj broń, części i mody na drukarce 3D, potem sprzedawaj z pozwoleniem na broń. Zestaw startowy to drukarka, zapas Liberator/Nestfire, mody i amunicja, śrubokręt i pozwolenie klasy I.
 Print jobs · hover for details	Zlecenia druku · najedź
-Print: Metal+CNC, Ingot ×1 → Parts ×3 (progress 30). Or dismantle an ordinary gun with a Screwdriver.	Druk: metal+CNC, sztaba ×1 → części ×3 (postęp 30). Albo rozbierz zwykłą broń śrubokrętem.
+With the Metal and CNC modules, 1 ingot prints 3 Gun Parts (progress 30). You can also get them by taking an ordinary gun apart with a Screwdriver.	Druk: metal+CNC, sztaba ×1 → części ×3 (postęp 30). Albo rozbierz zwykłą broń śrubokrętem.
 Printer modules	Moduły drukarki
 Privacy	Prywatność
 Probably Stolen	Probably Stolen
@@ -459,131 +459,106 @@ Product icons, process notes, and amount calculator.	Ikony produktów, notatki p
 Production	Produkcja
 Products · click to open	Produkty · kliknij
 Profit	Zysk
-Hydroponics profit = harvest revenue + the value of recovered seeds - seed costs - electricity costs. Net Seed Value is the value of recovered seeds minus the cost of seeds planted. Water volume and the 300-credit machine price stay out of profit.	Zysk = baza sprzedaży + oczekiwane zwrócone nasiona − posiane nasiono − prąd. Woda (mL) i 300 cr maszyny nie wchodzą w zysk.
-Profit = sale base − 14 cr per handful − yeast − power. Yeast 10 / super 20 / reactor 0. Water, empty bottle and machine prices stay out.	Zysk = baza sprzedaży − 14 cr za garść − drożdże − prąd. Drożdże 10 / super 20 / reaktor 0. Woda, pusta butelka i maszyna nie wchodzą.
-Put only 25 mL of {} in the pot at a time. {} is not used up, so 5× the {} in the pot is {}, which is enough. A {} is only 70% {}, so pour {}.	Do kotła naraz tylko 25 mL {}. {} się nie zużywa, więc 5× {} w kotle to {}, i tyle wystarczy. Jeden {} to tylko 70 % {}, więc wlej {}.
+Profit = harvest sales + value of recovered seeds − cost of planted seeds − electricity. Net Seed Value is recovered seeds minus planted seeds. Water and the 300-credit machine are not counted.	Zysk = baza sprzedaży + oczekiwane zwrócone nasiona − posiane nasiono − prąd. Woda (mL) i 300 cr maszyny nie wchodzą w zysk.
+Profit = estimated sales − berries (14 credits per handful) − yeast − power. Yeast costs 10 credits, Super Yeast 20 and a reactor nothing. Water, empty bottles and machines are not counted.	Zysk = baza sprzedaży − 14 cr za garść − drożdże − prąd. Drożdże 10 / super 20 / reaktor 0. Woda, pusta butelka i maszyna nie wchodzą.
+Put only 25 mL of {} in the pot at a time. {} is not used up, so 5× the {} in the pot, {}, is enough. A {} is only 70% {}, so pour {}.	Do kotła naraz tylko 25 mL {}. {} się nie zużywa, więc 5× {} w kotle to {}, i tyle wystarczy. Jeden {} to tylko 70 % {}, więc wlej {}.
 Put the adult male and female Tilapia plus the fertilized roe in a tank. A fed adult male of the same species fertilizes plain roe.	Wpuść dorosłego samca i samicę tilapii oraz zapłodnioną ikrę do zbiornika. Nakarmiony dorosły samiec tego samego gatunku zapładnia zwykłą ikrę.
 Put {} ({}) in the {} and blend. {} comes out to about {}.	Wrzuć {} ({}) do {} i wymieszaj. {} wychodzi około {}.
 Quality	Jakość
-Quality keeps half, truncates it, then applies it to the count. Halves round away from zero.	Jakość bierze połowę, ucina i stosuje do liczby. Połówki zaokrąglają się od zera.
+Half of your Quality, with decimals dropped, is applied to the harvest. A result ending in exactly .5 rounds away from zero, so −1.5 becomes −2.	Jakość bierze połowę, ucina i stosuje do liczby. Połówki zaokrąglają się od zera.
 Quality module	Moduł jakości
 RAS tilapia: stock, breed and butcher in order.	Tilapia RAS: wpuść, rozmnażaj i opraw, po kolei.
 Raise tilapia in recirculating tanks for fillets and roe. The start kit is two RAS units, an adult pair, fertilized roe and feed.	Hoduj tilapię w zbiornikach z recyrkulacją na filety i ikrę. Zestaw startowy to dwie RAS, dorosła para, zapłodniona ikra i karma.
 Rat Wrangler	Opiekun szczurów
 Rat meat = prions	Mięso szczura = priony
-At 30 Immunity, contaminated meat has about a 70% infection chance. If it reaches the feeder, use Empty to clear the feed.	Mięso szczura = priony: około 70 % zakażenia przy odporności 30. Jeśli wpadło do dozownika, wyzeruj kalorie.
+Rat meat in the feed can spread prions. At 30 Immunity, the infection chance is about 70%. If some got in, press Empty to clear everything left in the dispenser.	Mięso szczura = priony: około 70 % zakażenia przy odporności 30. Jeśli wpadło do dozownika, wyzeruj kalorie.
 Manage feeding, breeding, hygiene, and crowding with the Probably Stolen Rat Wrangler guide.	Przewodnik szczurów do Probably Stolen. Klatka, hodowla, higiena i lista oprawiania.
 Rats	Szczury
 Record donation	Zapisz darowiznę
 Recorded. This did not charge a card.	Zapisano. Karty nie obciążono.
 Recovered	Odzysk
 Refinement module	Moduł rafinacji
-Refurbish · assemble	Odnowić · złożyć
+Repair · assemble	Odnowić · złożyć
 Related items	Powiązane przedmioty
 Remove	Zdejmij
 Remove {}	Usuń {}
-Replace breeders before Elder. Immunity Serum: +75% Immunity for 4 nights (+25% Hunger Rate). Steroid alone can drop Immunity into the danger zone.	Wymień hodowlane przed starością. Surowica odporności: +75 % odporności przez 4 noce (+25 % tempa głodu). Sam steroid może zepchnąć odporność w strefę zagrożenia.
+Replace breeders before they become elders. Immunity Serum gives +75% Immunity for 4 nights, but also +25% Hunger Rate. Using only steroids can push Immunity dangerously low.	Wymień hodowlane przed starością. Surowica odporności: +75 % odporności przez 4 noce (+25 % tempa głodu). Sam steroid może zepchnąć odporność w strefę zagrożenia.
 Reset checks	Resetuj zaznaczenia
 Result	Wynik
 Rotate	Obróć
 Run the breeding loop	Uruchom cykl hodowli
 Sale	Sprzedaż
-Salvage and refurbish	Zbierz i odnów
+Take guns apart or repair them	Zbierz i odnów
 Save {}: add {} 25 mL at a time (it is not used up)	Oszczędzaj {} : dodawaj {} po 25 mL (nie zużywa się).
 Saved. Thanks for the note.	Zapisano. Dzięki za notatkę.
 Scales from 80 g per bean	Od 80 g na ziarno
 Scan it. If {} is still left, add the same amount of clean {} and run the reaction again.	Zeskanuj. Jeśli zostało {}, dodaj tyle samo czystego {} i powtórz reakcję.
 Scav Scanner	Skaner złomu
 Score	Wynik
-Score: handfuls (small +2, normal +1, under/over 0, moldy −1, 2+ handfuls +1) + yeast +1 + water (pure/high +1 … gutter −3). 6+=Master, 5=Reserve, 3–4=Production.	Wynik: garście (mała +2, zwykła +1, niedojrzała/przejrzała 0, pleśń −1, od 2 garści +1) + drożdże +1 + woda (czysta/wysoka +1 … kanał −3). 6+ mistrz, 5 rezerwa, 3–4 produkcja.
+The score adds up these points. Each handful of berries: small +2, normal +1, under- or overripe 0, moldy −1, plus 1 more if there are at least 2 handfuls. Yeast: +1. Water: from +1 for Pure or High Quality down to −3 for Gutterflow. 6 or more is Master, 5 is Reserve and 3–4 is Production.	Wynik: garście (mała +2, zwykła +1, niedojrzała/przejrzała 0, pleśń −1, od 2 garści +1) + drożdże +1 + woda (czysta/wysoka +1 … kanał −3). 6+ mistrz, 5 rezerwa, 3–4 produkcja.
 Scrap +10%	Złom +10%
 Scrap Metal	Złom
-Scrap → ingot (smelt night)	Złom → sztabka (noc wytopu)
+Smelt scrap into ingots	Złom → sztabka (noc wytopu)
 Screwdriver	Śrubokręt
-Screwdriver on an unwanted ordinary gun → Gun Parts. Parts on a keeper try one condition step (Poor→Fair→Good→Excellent). Repeats raise the success chance.	Śrubokręt na niechcianej zwykłej broni → części broni. Części na zostawianej broni próbują jednego stopnia (sfatygowana→przeciętna→dobra→doskonała). Powtórki podnoszą szansę sukcesu.
+Take ordinary guns you don't want apart with a Screwdriver to get Gun Parts. On a gun you want to keep, each Gun Part is one try at raising its condition a step (Poor → Fair → Good → Excellent). Each retry has a better chance.	Śrubokręt na niechcianej zwykłej broni → części broni. Części na zostawianej broni próbują jednego stopnia (sfatygowana→przeciętna→dobra→doskonała). Powtórki podnoszą szansę sukcesu.
 Secure a scrap supply	Zapewnij dopływ złomu
 Security reputation	Reputacja ochrony
 Net Seed Value	Nasiono
 Sell to material buyers	Sprzedaj skupowi materiałów
 Selling purity	Czystość sprzedaży
-Selling purity {}: {} is toxic from 75% of a 0.5 mL pill, and lethal at 100%. Dilute into the 60s (street grade).	Czystość sprzedaży {}: {} jest toksyczne od 75 % pigułki 0,5 mL, a przy 100 % śmiertelne. Rozcieńcz do okolic 60 (klasa uliczna).
+Selling purity {}: in a 0.5 mL pill, {} is toxic from 75% purity and lethal at 100%. Dilute it to 60–69% (street grade).	Czystość sprzedaży {}: {} jest toksyczne od 75 % pigułki 0,5 mL, a przy 100 % śmiertelne. Rozcieńcz do okolic 60 (klasa uliczna).
 Send feedback	Wyślij opinię
 Sending	Wysyłanie
-The Wire Cutter and Screwdriver each have a 10% chance to add their bonus item. Those rolls are separate from the Plasma Cutter. A Handy start gives a Shabby cutter.	Osobno od rzutów narzędzi: śrubokręt (+śruby) i obcinacz drutu (+drut). Zręczny start daje sfatygowany przecinak.
+The Wire Cutter and Screwdriver each have their own 10% chance of a bonus item, separate from the Plasma Cutter. If you start with the Handy trait, you get a shabby Plasma Cutter.	Osobno od rzutów narzędzi: śrubokręt (+śruby) i obcinacz drutu (+drut). Zręczny start daje sfatygowany przecinak.
 Set up the Furnace and power	Postaw piec i włącz
 Settings	Ustawienia
 Setup	Przygotowanie
-Sex check and mark breeders	Sprawdź płeć i oznacz hodowlane
+Check the sexes and mark breeders	Sprawdź płeć i oznacz hodowlane
 Shared modules	Wspólne moduły
-Six adults in a 30-cell cage already hit crowding tier 1 (>55%). At 70%/90% they can kill lighter cage-mates. Clear feces/corpses before 25% with a Cleaner Robot.	Sześć dorosłych w klatce 30 pól już daje stłoczenie poziom 1 (>55 %). Przy 70 % / 90 % mogą zabić lżejszych. Usuń odchody i zwłoki przed 25 % robotem sprzątającym.
-Slots: Stock, Rail, Magazine, Underbarrel, Barrel, Special×3. Matching caliber alone does not prove a mag fits. Order stats must be strictly above the number — equal fails.	Miejsca: kolba, szyna, magazynek, pod lufą, lufa, specjalny×3. Ten sam kaliber nie dowodzi, że magazynek pasuje. Statystyki zlecenia muszą być ściśle wyższe od liczby — równe to porażka.
+Six adults already put a 30-cell cage at overcrowding tier 1 (over 55%). At around 70% and 90%, rats may kill lighter cage-mates. Clear feces and corpses with a Cleaner Robot before they reach 25%.	Sześć dorosłych w klatce 30 pól już daje stłoczenie poziom 1 (>55 %). Przy 70 % / 90 % mogą zabić lżejszych. Usuń odchody i zwłoki przed 25 % robotem sprzątającym.
+The slots are Stock, Rail, Magazine, Underbarrel, Barrel and three Specials. A magazine may not fit even if the caliber matches. When an order asks for a stat such as firepower, yours must be higher than the number; equal is not enough.	Miejsca: kolba, szyna, magazynek, pod lufą, lufa, specjalny×3. Ten sam kaliber nie dowodzi, że magazynek pasuje. Statystyki zlecenia muszą być ściśle wyższe od liczby — równe to porażka.
 Small	Mały
 Small berries	Małe jagody
 Small/normal · no seeds	Mały/zwykły · bez nasion
-Schedule junk processing and smelting on separate nights. If both are queued for the same night, smelting takes priority.	Wytop i obróbka złomu nie idą tej samej nocy. Wytop wygrywa.
-If junk processing and smelting are queued for the same night, smelting takes priority. Use Flux when the higher purity is worth its cost. Keep the furnace powered and the output slot clear.	Tej samej nocy wytop wygrywa z obróbką złomu. Topnik tylko gdy czystość się opłaca. Zasilanie i wyjście mają być wolne.
+Smelting and junk processing don't run on the same night. If both are set, smelting goes first.	Wytop i obróbka złomu nie idą tej samej nocy. Wytop wygrywa.
+If both are set for the same night, smelting goes first. Use Flux only when the higher purity is worth its cost. Keep the furnace powered and the output slot clear.	Tej samej nocy wytop wygrywa z obróbką złomu. Topnik tylko gdy czystość się opłaca. Zasilanie i wyjście mają być wolne.
 Solvent recovery module	Moduł odzysku rozpuszczalnika
 With a Solvent Recovery Module, only evaporated alcohol is eligible. Add this module's +50 Quality and -25 Efficiency in the fields above.	Odzysk rozpuszczalnika: wraca tylko alkohol. Dodaj +50 jakości i −25 sprawności tego modułu w polach wyżej.
 Sources	Źródła
 Specialist modules and power	Moduły specjalne i prąd
-With the default settings, Standard Yeast takes two nights to ferment. Age the bottle on a shelf or in an AgeWell.	Drożdże standardowe. Po jagodach, wodzie i nalaniu fermentuj przez noc. Leżakuj na półce albo w Dojrzewalniksie.
+Standard Yeast ferments in two nights with the default settings. Afterwards, age the bottle on a shelf or in an AgeWell.	Drożdże standardowe. Po jagodach, wodzie i nalaniu fermentuj przez noc. Leżakuj na półce albo w Dojrzewalniksie.
 Starting rent is higher and cash is 150. Figures from the Aquafarmer wiki and aquaculture guides.	Czynsz startowy jest wyższy, a gotówka to 150. Liczby z wiki hodowcy i poradników akwakultury.
-Starts 10×3 at 100 durability. Drop a metal ingot to add a row (up to 10×8, +20 max durability). Scrap repairs 50% of max. Below 20 durability, escapes begin.	Start 10×3 przy 100 trwałości. Rzuć sztabę metalu, żeby dodać rząd (do 10×8, +20 maks. trwałości). Złom naprawia 50 % maksimum. Poniżej 20 trwałości zaczynają się ucieczki.
+The cage starts at 10×3 with 100 durability. Use a Metal Ingot on it to add a row (up to 10×8) and 20 maximum durability. Scrap restores half of the maximum. Below 20 durability, rats start to escape.	Start 10×3 przy 100 trwałości. Rzuć sztabę metalu, żeby dodać rząd (do 10×8, +20 maks. trwałości). Złom naprawia 50 % maksimum. Poniżej 20 trwałości zaczynają się ucieczki.
 Step-by-step guide	Poradnik krok po kroku
-Still +75 g/night. Average genes ≈305 g on day 4. Mature from day 3.	Nadal +75 g/noc. Średnie geny ≈305 g w dniu 4. Dojrzałość od dnia 3.
+Still gains 75 g a night. With average genes, it weighs about 305 g on day 4. Rats can breed from day 3.	Nadal +75 g/noc. Średnie geny ≈305 g w dniu 4. Dojrzałość od dnia 3.
 Stock the pair and roe	Wpuść parę i ikrę
 Strain	Odcedź
 Sturgeon	Jesiotr
-Sum of the module percents. Every 25 points of Performance adds 1 unit of work per night.	Suma procentów modułów. Każde +25 dodaje 1 pracy.
-Synthetic yeast always locks to Gloomberry Wine. The wiki lists no price — set the synthetic cost yourself.	Drożdże syntetyczne zawsze dają wino z PonuroGód. Wiki nie podaje ceny — wpisz ją sam.
+The sum of your modules' percentages. Every 25 points add 1 unit of work per night.	Suma procentów modułów. Każde +25 dodaje 1 pracy.
+Synthetic Yeast always makes Gloomberry Wine. The wiki lists no price for it, so enter what you paid.	Drożdże syntetyczne zawsze dają wino z PonuroGód. Wiki nie podaje ceny — wpisz ją sam.
 Synthetic yeast price	Cena: Drożdże syntetyczne
 Synthetic → Gloomberry	Drożdże syntetyczne → wino z PonuroGód
 Take it out after those nights	Wyjmij po tych nocach
-Take the Day-2 Junker intro visit (wholesale discount) and the Day-5 scavenger scrap trade. Lower-Level Junkers sell 3–4 Scrap Metal plus wire, filament and electronics.	Weź wizytę wprowadzającą złomiarza dnia 2 (rabat hurtowy) i wymianę złomu dnia 5. Złomiarze niższego poziomu sprzedają 3–4 złomu metalu plus drut, filament i elektronikę.
-Takes .22 / high-cap / extended mags. Permit I (Low) makes sales legal. Start kit includes Poor and New copies.	Bierze magazynki .22 / o dużej pojemności / przedłużone. Pozwolenie I (niskie) legalizuje sprzedaż. Zestaw startowy ma kopię sfatygowaną i nową.
-Takes 10mm / high-cap / extended mags (shared with Sentinel Mk. III). Needs the Metal Printer module first.	Bierze magazynki 10 mm / dużej pojemności / przedłużone (wspólne z Sentinel Mk. III). Najpierw potrzebny jest moduł drukarki metalu.
+Buy from the Junker who first visits on day 2 (wholesale discount) and take the scavenger's scrap trade on day 5. Junkers from the Lower Level sell 3–4 Scrap Metal, plus wire, filament and Electronic Parts.	Weź wizytę wprowadzającą złomiarza dnia 2 (rabat hurtowy) i wymianę złomu dnia 5. Złomiarze niższego poziomu sprzedają 3–4 złomu metalu plus drut, filament i elektronikę.
+Takes .22, high-capacity and extended magazines. With a Class I permit (low class) you can sell it legally. The starting kit has one in poor condition and one new.	Bierze magazynki .22 / o dużej pojemności / przedłużone. Pozwolenie I (niskie) legalizuje sprzedaż. Zestaw startowy ma kopię sfatygowaną i nową.
+Takes 10mm, high-capacity and extended magazines, the same ones as the Sentinel Mk. III. You need the Metal Printer module first.	Bierze magazynki 10 mm / dużej pojemności / przedłużone (wspólne z Sentinel Mk. III). Najpierw potrzebny jest moduł drukarki metalu.
 Temperatures at a glance	Temperatury w skrócie
 That cell already has a module.	To pole ma już moduł.
 The '{}' line on the {} — not the container total	Wiersz „{}” na {} — nie suma pojemnika.
 The '{}' line on the {} — not the container total. Used when entered	Wiersz „{}” na {} — nie suma pojemnika. Po wpisaniu liczy się ta wartość.
-//! Step-by-step guides for Junker, Aquafarmer, Rat Wrangler and Gunsmith loops.
-//! Numbers come from community/wiki write-ups of the 1.0 Station build (2026-12).
-//! The 11 Dec 2026 update adds the Junker start, ruined machines, Recycler and Deconstructor.
-//! Furnace and dump figures stay on the 1.0.0.12 notes. Kit numbers are the wiki's beta table.
-
-use super::{HelpCard, tip_page};
-use crate::{use_tx, SpriteBench, StationPic, TxText};
-use leptos::prelude::*;
-
-struct FeedIcon {
-    src: &'static str,
-    label: TxText,
-}
-
-struct FishCard {
-    icon: &'static str,
-    name: TxText,
-    diet: TxText,
-    feeds: &'static [FeedIcon],
-    adult: TxText,
-    notes: TxText,
-}
-
-const FEED_MEAT: FeedIcon = FeedIcon {
-    src: 	Piec i wysypisko zostają przy notatkach 1.0.0.12. Recycler, Deconstructor, Scrapping I–III i narzędzia pakowania idą za stronami wiki aktualizacji z 11 grudnia 2026, sprawdzonymi 13 grudnia 2026. Kilka stron nadal mówi Open Beta, a infobox specjalizacji nadal mówi „wkrótce”. Zestaw na tej stronie to tabela beta 101-Rev2. Nie ma w niej premii reputacji ani pieca.
-The bay is the same 4×4 as the blender. Each module has its own shape. The numbers add up, and a solvent-recovery piece returns alcohol only.	Pole jest tym samym 4×4 co w blenderze. Każdy moduł ma własny kształt. Liczby się sumują, a element odzysku rozpuszczalnika oddaje tylko alkohol.
+The bay is 4×4, the same as the blender's. Modules come in different shapes, and their numbers add up. A Solvent Recovery Module returns alcohol only.	Pole jest tym samym 4×4 co w blenderze. Każdy moduł ma własny kształt. Liczby się sumują, a element odzysku rozpuszczalnika oddaje tylko alkohol.
 The blended mixture also holds {} and other things besides {}. Enter only the '{}' line.	Po wymieszaniu jest też {}, nie tylko {}. Wpisz tylko wiersz „{}”.
 The calculators stay free. The amount is kept as a note and is not charged to a card.	Kalkulatory zostają darmowe. Kwota zostaje notatką i nie schodzi z karty.
 The crop you selected.	Wybrana uprawa.
-The full note is under this heading. To correct a figure, send the in-game line from Contact.	Pełna notatka jest pod tym nagłówkiem. Aby poprawić liczbę, wyślij wiersz z gry ze strony Kontakt.
-The icons above are gear and creature details. The Help card opens this tip page.	Ikony u góry to wyposażenie i stworzenia. Karta Pomoc otwiera te wskazówki.
+Found a wrong number? Send us what the game shows from the Contact page.	Pełna notatka jest pod tym nagłówkiem. Aby poprawić liczbę, wyślij wiersz z gry ze strony Kontakt.
+Click the icons above for details on gear and animals. The Help card opens this page.	Ikony u góry to wyposażenie i stworzenia. Karta Pomoc otwiera te wskazówki.
 The machine sits on the left, materials on the right. Hover over or select a step to see the instructions.	Maszyna po lewej, materiały po prawej. Najedź albo naciśnij krok, żeby zobaczyć sposób.
 Enter the price you paid for Synthetic Yeast. The default is 0 credits.	Strona drożdży syntetycznych nie podaje ceny, więc tu jest 0. Zmień, jeśli znasz cenę.
 The tips below cover score, aging, power and profit. Click a yeast icon to go back to the comparison.	Porady poniżej obejmują wynik, leżakowanie, moc i zysk. Kliknij ikonę drożdży, żeby wrócić do porównania.
 The tips below cover shared modules, crop modules and profit. Click a crop icon to go back to the comparison.	Porady poniżej obejmują wspólne moduły, moduły upraw i zysk. Kliknij ikonę uprawy, żeby wrócić do porównania.
 The yeast you selected.	Wybrane drożdże.
-This changes power. 100 brings a night down to 1 kJ.	To zmienia prąd. 100 schodzi z nocą do 1 kJ.
-This is the first part of making {} from {}. Sizes can be mixed. Do the five checks below, in order.	To pierwsza część robienia {} z {}. Rozmiary można mieszać. Pięć kontroli poniżej, po kolei.
+Higher values use less power. At 100, a night takes 1 kJ.	To zmienia prąd. 100 schodzi z nocą do 1 kJ.
+Start by making {} from {}. Sizes can be mixed. Follow the five steps below in order.	To pierwsza część robienia {} z {}. Rozmiary można mieszać. Pięć kontroli poniżej, po kolei.
 This is the tooltip weights added together. If you enter it, the estimate uses weight instead of size, at 0.84 mL per gram.	To suma wag z podpowiedzi. Jeśli ją wpiszesz, szacunek liczy wagę zamiast objętości, po 0,84 mL na gram.
 This is what each crop gives you	Co daje każda uprawa
 Tilapia	Tilapia
@@ -591,19 +566,19 @@ Tilapia: roe (0) → fry (1) → juvenile 50 g (3) → adolescent 200 g (5) → 
 Tips	Wskazówki
 Tips · measured values	Wskazówki · pomiary
 Toolbox	Skrzynka narzędziowa
-Tools are not consumed on normal scav (except Hoarder debris piles). Pack them in a Toolbox (4×3) to free bag space.	Przy zwykłym zbieraniu narzędzia się nie zużywają (poza stertami chomika). Spakuj je do skrzynki (4×3), żeby zwolnić torbę.
-Top up with traps	Uzupełnij pułapkami
+Normal searches don't use up tools; only the debris piles from the Hoarder trait do. Pack them in a Toolbox (4×3) to save bag space.	Przy zwykłym zbieraniu narzędzia się nie zużywają (poza stertami chomika). Spakuj je do skrzynki (4×3), żeby zwolnić torbę.
+Catch more rats with traps	Uzupełnij pułapkami
 Total weight	Łączna waga
 Traps · calories	Pułapki · kalorie
 USD	USD
-Under 180 g takes 2 cage cells. Fast growth, still cannot mate.	Poniżej 180 g zajmuje 2 pola klatki. Szybki wzrost, jeszcze bez parzenia.
+Rats under 180 g take up 2 cage cells. They grow fast but can't mate yet.	Poniżej 180 g zajmuje 2 pola klatki. Szybki wzrost, jeszcze bez parzenia.
 See the guide below each calculator for its formula and a worked example.	Pod każdą stroną jest notatka, jak ten wynik jest liczony.
-Under or over	Niedojrzałe lub przejrzałe
+Under- or overripe	Niedojrzałe lub przejrzałe
 Units produced	Wyprodukowano
 Update Log	Dziennik zmian
 Use Language (top right) to change the display language.	Menu Język w prawym górnym rogu zmienia język.
-Use Parts on an owned gun to try one condition step (Poor→…→Excellent). Success or fail still spends Parts; repeats raise the chance.	Użyj części na własnej broni, żeby spróbować jednego stopnia stanu (sfatygowana→…→doskonała). Sukces i porażka i tak zużywają części; powtórki podnoszą szansę.
-Usual numbers	Zwykłe liczby
+Use a Gun Part on a gun you own to try to raise its condition by one step, from Poor up to Excellent. The part is used up whether it works or not, and each retry has a better chance.	Użyj części na własnej broni, żeby spróbować jednego stopnia stanu (sfatygowana→…→doskonała). Sukces i porażka i tak zużywają części; powtórki podnoszą szansę.
+Default numbers	Zwykłe liczby
 Watch the life stages	Pilnuj etapów życia
 Water	Woda
 Weapon Permit	Pozwolenie na broń
@@ -614,7 +589,7 @@ Read how this Probably Stolen fan site handles browser settings, contact submiss
 What you have	To, co masz
 When measured {} differs from the estimate	Gdy zmierzone {} różni się od szacunku
 See calculator and guide updates, including the game version used to verify each set of figures.	Kiedy kalkulatory Probably Stolen i ich notatki były sprawdzane i co zmieniono.
-When to type a measured value	Kiedy wpisać pomiar
+When to enter a measured value	Kiedy wpisać pomiar
 When {} is almost gone, fine-tune with {} diluted to about 10% in water.	Gdy {} prawie znika, dostrajaj {} rozcieńczonym do około 10 % w wodzie.
 Why the score changes	Dlaczego wynik się zmienia
 Wild ferment · power 1	Dzika fermentacja · prąd 1
@@ -622,10 +597,10 @@ Wire	Drut
 Wire Cutter	Szczypce do drutu
 Wire · screws · crowbar	Drut · śruby · łom
 With fresh filters, strain with {} first, then with {}, then with {} once more.	Świeżymi filtrami odcedź najpierw {}, potem {}, a potem jeszcze raz {}.
-Without a dispenser, drop loose food every night. Newborns start hungry — one missed night risks starvation.	Bez dozownika co noc rzucaj karmę luzem. Noworodki startują głodne — ominięta noc grozi głodem.
-If you started with a different specialization, bait a Mouse Trap, then buy Ranching in Wild's Network (750 on Mark Up) for a weekly Rat Rancher.	Bez tego startu nałóż przynętę na pułapkę, potem kup Hodowlę w sieci Wilda (750 z narzutem), żeby co tydzień przychodził hodowca szczurów.
-If you started with a different specialization, unlock Aquaculture in Wild's Network after completing Water Trading and reaching 400 favor. A retired aquafarmer visits about once a week.	Bez tego startu kup Akwakulturę w sieci Wilda (400 przychylności, trzeba handlu wodą), żeby dostać zestaw; emerytowany hodowca odwiedza co tydzień.
-If you started with a different specialization, buy Retired Gunsmith in Wild's Network for 650 credits. Thursdays bring chips, filament, mods, and modules. More permits unlock rarer chips.	Bez tego startu kup emerytowanego rusznikarza w sieci Wilda za 650 cr. W czwartki przynosi chipy, filament, mody i moduły (więcej pozwoleń → rzadsze chipy).
+Without a feed dispenser, put food in the cage every night. Newborns start hungry, so missing a single night can starve them.	Bez dozownika co noc rzucaj karmę luzem. Noworodki startują głodne — ominięta noc grozi głodem.
+If you started as something else, bait a Mouse Trap first, then buy Ranching in Wild's Network once Mark Up reaches 750. A Rat Rancher will then visit once a week.	Bez tego startu nałóż przynętę na pułapkę, potem kup Hodowlę w sieci Wilda (750 z narzutem), żeby co tydzień przychodził hodowca szczurów.
+If you started as something else, unlock Aquaculture in Wild's Network after completing Water Trading and reaching 400 favor. You get the starting equipment, and a retired aquafarmer visits about once a week.	Bez tego startu kup Akwakulturę w sieci Wilda (400 przychylności, trzeba handlu wodą), żeby dostać zestaw; emerytowany hodowca odwiedza co tydzień.
+If you started as something else, buy Retired Gunsmith in Wild's Network for 650 credits. He then comes every Thursday with chips, filament, mods and modules. The more permits you have, the rarer the chips.	Bez tego startu kup emerytowanego rusznikarza w sieci Wilda za 650 cr. W czwartki przynosi chipy, filament, mody i moduły (więcej pozwoleń → rzadsze chipy).
 Work	Praca
 Work/night	Praca/noc
 Write a message first.	Najpierw napisz wiadomość.
@@ -633,9 +608,9 @@ Write how many you have	Podaj, ile masz
 Report an incorrect result, flag a missing step, or leave a donation note.	Napisz, gdy liczba jest zła albo brakuje kroku, albo zostaw notatkę o darowiźnie.
 Wrong number	Zła liczba
 Yeast	Drożdże
-Yeast cost 0 while using the reactor. Same power as normal yeast, but it occupies the machine.	Koszt drożdży 0, dopóki działa reaktor. Ta sama moc co zwykłe drożdże, ale zajmuje maszynę.
-Yeast cost 0. Hardest to start and usually low score — berry and water grades matter more.	Koszt drożdży 0. Najtrudniej zacząć i zwykle niski wynik — bardziej liczą się klasy jagód i wody.
-Yeast icons compare profit. Help opens the score, aging and power tips.	Ikony drożdży porównują zysk. Pomoc otwiera wynik, leżakowanie i prąd.
+With the reactor, yeast is free. It ferments as strongly as standard yeast, but you need room for the machine.	Koszt drożdży 0, dopóki działa reaktor. Ta sama moc co zwykłe drożdże, ale zajmuje maszynę.
+No yeast cost, but it is the hardest to start and usually scores low, so berry and water grades matter more.	Koszt drożdży 0. Najtrudniej zacząć i zwykle niski wynik — bardziej liczą się klasy jagód i wody.
+Click the yeast icons to compare profit. Help explains score, aging and power.	Ikony drożdży porównują zysk. Pomoc otwiera wynik, leżakowanie i prąd.
 Yeast icons with details, plus grade and profit calc.	Ikony drożdży ze szczegółami oraz klasa i zysk.
 Yeast · click to view	Drożdże · kliknij
 Yield {}%	Wydajność {}%
@@ -644,7 +619,7 @@ cr/kJ	cr/kJ
 does not finish	nie kończy się
 does not start	nie startuje
 injectors	iniektory
-kcal/credit: Pilk & Icecream 37.5 → Peat 32 → Nutrifruit 20. Peat is canned — dispenser only.	kcal/kredyt: Pilk i lody 37,5 → torf 32 → Nutrifruit 20. Torf jest w puszce — tylko dozownik.
+Calories per credit: Pilk and Bei's Icecream 37.5, Peat 32, Nutrifruit 20. Peat is canned, so it only works in a dispenser.	kcal/kredyt: Pilk i lody 37,5 → torf 32 → Nutrifruit 20. Torf jest w puszce — tylko dozownik.
 locked {}°C	zablokowane {} °C
 max 160°C	maks. 160 °C
 never	nigdy
@@ -659,8 +634,8 @@ pills (diluted, estimate)	tabletki (rozcieńczone, szacunek)
 {} a night · {}	{} na noc · {}
 {} a night · {} nights · {}	{} na noc · {} nocy · {}
 {} bottles	Butelki: {}
-{} breaks from 55°C, {} from 60°C, {} from 70°C, and {} from 100°C.	{} psuje się od 55 °C, {} od 60 °C, {} od 70 °C, a {} od 100 °C.
-{} c  (base {} × {})	{} c (baza {} × {})
+{} breaks down from 55°C, {} from 60°C, {} from 70°C and {} from 100°C.	{} psuje się od 55 °C, {} od 60 °C, {} od 70 °C, a {} od 100 °C.
+{} cr  (base {} × {})	{} c (baza {} × {})
 {} can mix small, normal and large in one pot. Estimated {} adds the size averages.	{} może mieszać mały, zwykły i duży w jednym garnku. Szacowane {} dodaje średnie.
 {} count	Liczba: {}
 {} efficiency	Sprawność {}
@@ -677,14 +652,14 @@ pills (diluted, estimate)	tabletki (rozcieńczone, szacunek)
 {} quality	Jakość {}
 {} scales with weight, so entering the summed tooltip weight in 'Total weight' is more accurate.	{} zależy od wagi, więc wpisanie sumy wag z podpowiedzi w „Łączna waga” jest dokładniejsze.
 {} yield	Wydajność {}
-{} {} (1/4 of the {}) is full speed. Less is slower, and more is not faster. It is not used up.	{} {} (1/4 {}) to pełna prędkość. Mniej jest wolniej, więcej nie jest szybciej. Nie zużywa się.
+Add {} {} (1/4 of the {}) for full speed. Less is slower, and more doesn't help. It is not used up.	{} {} (1/4 {}) to pełna prędkość. Mniej jest wolniej, więcej nie jest szybciej. Nie zużywa się.
 {} · alcohol only	{} · tylko alkohol
 {} · cannot dry	{} · nie suszy
-{}, {} and {} can't be removed once overdosed ({} and {} cancel each other). Add little by little and scan.	{}, {} i {} po przedawkowaniu już nie schodzą ({} i {} znoszą się). Dodawaj po trochu i skanuj.
+{}, {} and {} can't be removed if you add too much, except that {} and {} cancel each other out. Add a little at a time and scan.	{}, {} i {} po przedawkowaniu już nie schodzą ({} i {} znoszą się). Dodawaj po trochu i skanuj.
 {}s · ×{}	{} s · ×{}
 ~{}	~{}
-© Questing Goose Studio. The name Probably Stolen, its sprites and its pictures stay with their owners. This page only shows those assets as a fan tool.	© Questing Goose Studio. Nazwa Probably Stolen, jej duszki i obrazki zostają u właścicieli. Ta strona pokazuje je tylko jako narzędzie fanowskie.
-−17 g/night and Fertility −15%. From day 14×Longevity: 75% chance of old-age death each night.	−17 g/noc i płodność −15 %. Od dnia 14×długowieczność: 75 % szansy na śmierć ze starości każdej nocy.
+© Questing Goose Studio. The name Probably Stolen, its sprites and its artwork belong to their owners. This fan site only uses game images in its guides and calculators.	© Questing Goose Studio. Nazwa Probably Stolen, jej duszki i obrazki zostają u właścicieli. Ta strona pokazuje je tylko jako narzędzie fanowskie.
+Loses 17 g and 15% Fertility every night. From day 14 × Longevity, it has a 75% chance to die of old age each night.	−17 g/noc i płodność −15 %. Od dnia 14×długowieczność: 75 % szansy na śmierć ze starości każdej nocy.
 lang.en	English
 lang.ko	한국어 (한글 패치)
 lang.zh	中文
@@ -716,8 +691,8 @@ small {}	mały {}
 {} (first {})	{} (pierwsze {})
 Note for this screen	Opis tego ekranu
 Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	Obliczenia chemii, warzenia i hydroponiki oraz przewodniki krok po kroku: złom, ryby, szczury i broń.
-Report an incorrect result or a missing step. Donations go through Buy Me a Coffee.	Napisz, gdy liczba jest zła albo brakuje kroku. Darowizny idą przez Buy Me a Coffee.
-The calculators stay free. Donations go through Buy Me a Coffee. This site never sees the card number.	Kalkulatory zostają darmowe. Darowizny idą przez Buy Me a Coffee. Ta strona nie widzi numeru karty.
+Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	Napisz, gdy liczba jest zła albo brakuje kroku. Darowizny idą przez Buy Me a Coffee.
+The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	Kalkulatory zostają darmowe. Darowizny idą przez Buy Me a Coffee. Ta strona nie widzi numeru karty.
 Donate on Buy Me a Coffee	Wspomóż na Buy Me a Coffee
 Buy Me a Coffee QR code	Kod QR Buy Me a Coffee
 Start a new batch	Nowa partia
@@ -753,8 +728,8 @@ Mix	Mieszanie
 Finish	Wykończenie
 Assemble	Montaż
 Clean	Czyszczenie
-Under 45% purity is refused	Czystość poniżej 45% jest odrzucana
-Enter a round count	Podaj liczbę naboi
+Purity below 45% is refused	Czystość poniżej 45% jest odrzucana
+Enter the number of rounds	Podaj liczbę naboi
 For {} × {}	Na: {} × {}
 {} uses per 50 mL	Porcje na 50 mL: {}
 Finished	Gotowe
@@ -764,17 +739,315 @@ Best {}	Najlepiej {}
 One less: {}	Jeden mniej: {}
 One more: {}	Jeden więcej: {}
 Row {}, column {}	Wiersz {}, kolumna {}
-Choose the round and how many you want. Purity and heat follow the equipment below. Electronic parts and scrap are what you fitted on the press.	Wybierz nabój i liczbę. Czystość i grzanie zależą od sprzętu poniżej. Części elektroniczne i złom to te zamontowane w prasie.
+Choose the ammo and how many rounds you want. Purity and heating follow the equipment settings below. Electronic Parts and scrap are the ones you put in the press.	Wybierz nabój i liczbę. Czystość i grzanie zależą od sprzętu poniżej. Części elektroniczne i złom to te zamontowane w prasie.
 Before	Przed
 After	Po
 Total	Razem
-The container before this step and after it.	Zawartość pojemnika przed tym krokiem i po nim.
+What is in the container before and after this step.	Zawartość pojemnika przed tym krokiem i po nim.
 Microbes die once the mix is 40% alcohol or more.	Mikroby giną, gdy mieszanina ma co najmniej 40% alkoholu.
 Steps done	Gotowe kroki
 Gear · click to view	Wyposażenie · kliknij, by zobaczyć
 Growth stages · click to view	Etapy wzrostu · kliknij, by zobaczyć
 Prints and reloading · click to view	Wydruki i elaboracja · kliknij, by zobaczyć
 Click an icon and its details appear here.	Kliknij ikonę, a szczegóły pojawią się tutaj.
-The machine sits on the left, materials on the right. Click a step to see the instructions.	Maszyna po lewej, materiały po prawej. Kliknij krok, żeby zobaczyć sposób.
-Tick the box or press Step done to mark a step complete. Clear the tick to undo it.	Zaznacz pole albo naciśnij „Krok gotowy”, żeby oznaczyć krok. Odznacz pole, żeby to cofnąć.
+Machines are on the left and materials on the right. Click a step to see how to do it.	Maszyna po lewej, materiały po prawej. Kliknij krok, żeby zobaczyć sposób.
+Tick the box or press Step done to mark a step as finished. Clear the tick to undo it.	Zaznacz pole albo naciśnij „Krok gotowy”, żeby oznaczyć krok. Odznacz pole, żeby to cofnąć.
 Click a step on the counter or in the list to see the instructions.	Kliknij krok na ladzie albo na liście, żeby zobaczyć sposób.
+.22 SR non-lethal	.22 SR nieśmiercionośny
+.22 SR	.22 SR
+.22 SR AP	.22 SR przeciwpancerny
+10mm non-lethal	10 mm nieśmiercionośny
+10mm	10 mm
+10mm AP	10 mm przeciwpancerny
+12-gauge non-lethal	Kaliber 12 nieśmiercionośny
+12-gauge	Kaliber 12
+12-gauge flechette	Kaliber 12 flechette
+25mm less-than-lethal	25 mm o obniżonej śmiercionośności
+25mm high explosive	25 mm odłamkowo-burzący
+25mm AP	25 mm przeciwpancerny
+25mm airburst	25 mm wybuchający w powietrzu
+Primers, projectiles and casings (each)	Spłonki, pociski i łuski (każdych)
+Restricted chemical bottles (150 mL)	Butelki chemikaliów objętych ograniczeniami (150 ml)
+Casings recovered	Odzyskane łuski
+Powder uses per 50 mL	Porcje prochu z 50 ml
+Rejected	Odrzucone
+Finisher runs	Uruchomienia wykańczacza
+Powder uses needed for these rounds	Potrzebne porcje prochu
+Reloading press, per night	Prasa na noc
+{} kJ · {} work	{} kJ · praca {}
+Nights · total energy	Noce · łączna energia
+{} nights · {} kJ	Noce: {} · {} kJ
+Powder uses produced	Uzyskane porcje prochu
+{} cr  (90 cr per 60 uses, no grade multiplier)	{} cr  (60 porcji = 90 cr, bez mnożnika jakości)
+The {} rejects gunpowder below 45% purity. This batch is at {}.	{} nie przyjmuje prochu o czystości poniżej 45%. Ta partia ma {}.
+Pharma Grade gives 45 uses per 50 mL. Lab Pure (99%) gives 60, but that takes 3 {} modules. A 2nd module alone does not raise the yield.	Jakość farmaceutyczna daje 45 porcji z 50 ml. Laboratoryjna (99%) daje 60, ale wymaga 3 modułów ({}). Sam drugi moduł nie zwiększa wydajności.
+With no modules, the {} stays at 99°C. Charcoal needs 130–150°C, and killing the saltpeter culture takes 100°C.	{}: bez modułów temperatura stoi na 99°C. Węgiel wymaga 130–150°C, a zabicie kultury saletry 100°C.
+With 1 module, the {} heats straight to 160°C, but charcoal burns above 150°C. You need 2 modules to stop at 100°C and at 130–150°C.	{}: z 1 modułem temperatura jest ustawiona na 160°C, a węgiel powyżej 150°C się spala. Aby zatrzymać się na 100°C i 130–150°C, potrzebujesz 2 modułów.
+The wiki lists casing cleaning only for .22 and 10mm, so no cleaning work is added for this caliber.	Wiki podaje czyszczenie łusek tylko dla .22 i 10 mm, więc dla tego kalibru nie doliczamy pracy.
+0 (rejected)	0 (odrzucone)
+Blend meal caps, dream caps or nutrifruit, then dry the mix completely in the {}. To get {} of charcoal, heat the dry mix on the {} at 130–150°C; above 150°C it burns. With nutrifruit, first add {} equal to the protein volume and strain it through a {}. You need about {} of dry material: the Complete Chemist Guide (101-Rev5) says dry starch, sugar and plant matter turn into half their volume of charcoal. The in-game manual mentions only plant matter and starch, and gives no ratio. Sugar mixed 1:1 with acid or base turns into debris, not charcoal.	Zmiel czapki posiłkowe, snówki albo pożywnowoce i całkowicie wysusz masę ({}). Aby uzyskać {} węgla, podgrzej suchą masę do 130–150°C ({}); powyżej 150°C się spali. Przy pożywnowocach najpierw dodaj {} w ilości równej białku i przecedź ({}). Potrzeba około {} suchej masy: według Complete Chemist Guide (101-Rev5) sucha skrobia, cukier i materia roślinna dają połowę swojej objętości węgla. Podręcznik w grze wymienia tylko materię roślinną i skrobię, bez proporcji. Cukier zmieszany 1:1 z kwasem lub zasadą zamienia się w osad, nie w węgiel.
+Blend animal feces into organic waste. Add catalytic culture (1/20 of the waste volume) and minerals from a hydroponic nutrient tablet (1/40). Keep the mix at 20–40°C; room temperature is fine, so don't heat it yet. Once it has converted, add water, strain it through a {}, heat it to 100°C to kill the culture, and dry it in the {} until you have {} of saltpeter. Temperatures above 70°C, chlorine and UV light all kill the culture while it is still working. If you buy saltpeter instead, a bottle holds 150 mL and this batch needs {} of them. The Complete Chemist Guide says about a quarter of the organic waste becomes saltpeter and the culture is not used up, so plan on roughly {} of waste. The in-game manual gives no yield.	Zmiel odchody zwierząt na odpady organiczne. Dodaj kulturę katalityczną (1/20 objętości odpadów) i minerały z tabletki odżywczej do hydroponiki (1/40). Trzymaj mieszankę w 20–40°C; wystarczy temperatura pokojowa, więc jeszcze nie podgrzewaj. Gdy reakcja się skończy, dodaj wodę, przecedź ({}), podgrzej do 100°C, żeby zabić kulturę, i susz ({}), aż zostanie {} saletry. Temperatura powyżej 70°C, chlor i promienie UV zabijają pracującą kulturę. Jeśli kupujesz saletrę, butelka ma 150 ml; na tę partię potrzeba butelek: {}. Według Complete Chemist Guide około jedna czwarta odpadów organicznych staje się saletrą, a kultura się nie zużywa, więc przygotuj około {} odpadów. Podręcznik w grze nie podaje wydajności.
+Put {} of {}, {} of {} and {} of {} in one container. That is the 75/15/10 ratio, and each 50 mL makes one batch; you are making {}. Don't filter the mix, because that would take out the charcoal and sulfur. The {} switches between 0.10 mL and 0.05 mL doses. It costs 150 credits, and the Retired Chemist brings one on 50% of visits once you own that network upgrade. Sulfur comes in Common Chemical Supplies.	Wsyp do jednego pojemnika {} ({}), {} ({}) i {} ({}). To proporcja 75/15/10; 50 ml to jedna partia, a tu liczba partii to {}. Nie filtruj mieszanki, bo stracisz węgiel i siarkę. {} przełącza się między 0,10 ml a 0,05 ml. Kosztuje 150 kredytów, a po ulepszeniu sieci emerytowany chemik przynosi ją przy 50% wizyt. Siarka jest w zwykłych środkach chemicznych.
+Dry the mix, select '{}' on the {} and press Output. Each run uses {} and gives {} uses at this grade. {} runs give {} uses in total. A full handful is 60 uses and lists at 90 credits. Anything under 45% purity is rejected.	Wysusz mieszankę, wybierz „{}” ({}) i naciśnij Output. Jedno uruchomienie zużywa {} i przy tej jakości daje porcji: {}. Uruchomienia: {}, razem porcji: {}. Pełna garść to 60 porcji, cena katalogowa 90 kredytów. Czystość poniżej 45% jest odrzucana.
+Load {} × {}. Each round takes {} work, {} uses of gunpowder, and one primer, one projectile and one casing. The press does {} work and uses {} kJ a night. Assembly and casing cleaning share that work, so the whole job takes {} nights and {} kJ. Each common Electronic Part saves 2 kJ a night. Each Scrap Metal adds 10 work and 2 kJ. The wiki doesn't say how many slots the press has, so this calculator allows up to 4 of each, like the other machines.	Załaduj {} × {}. Jeden nabój wymaga {} pracy, {} porcji prochu oraz spłonki, pocisku i łuski. Prasa wykonuje {} pracy i zużywa {} kJ na noc. Montaż i czyszczenie łusek dzielą tę pracę, więc całość zajmie nocy: {}, a energii: {} kJ. Każda zwykła część elektroniczna oszczędza 2 kJ na noc. Każdy złom dodaje 10 pracy i 2 kJ. Wiki nie podaje liczby gniazd, więc tu można włożyć do 4 sztuk każdego, jak w innych maszynach.
+Clean used casings	Wyczyść zużyte łuski
+Cleaning one full stack of 10 used casings takes {} work. With {} Scrap Metal fitted, each stack gives back {} casings. {} stacks give {} casings and take {} work, done on the same nights as the assembly above. Leave the field at 0 to skip this step.	Wyczyszczenie pełnego stosu 10 zużytych łusek wymaga {} pracy. Przy zamontowanym złomie ({}) każdy stos zwraca łusek: {}. Stosy: {}, łuski: {}, praca: {}; wszystko w te same noce co montaż. Zostaw 0, aby pominąć ten krok.
+The wiki has no cleaning recipe for this caliber. A stack of .22 casings takes 50 work, and a stack of 10mm takes 80.	Wiki nie ma przepisu na czyszczenie tego kalibru. Stos .22 wymaga 50 pracy, a stos 10 mm 80.
+Turn dream caps into Nomore (naloxone) injectors. Change the number of caps, their weight, mush, protein or extract, and the other fields update to match.	Przerób snówki na wstrzykiwacze Nomore (nalokson). Zmień liczbę, wagę, papkę, białko lub ekstrakt, a pozostałe pola się dopasują.
+Gunpowder → ammo	Proch → amunicja
+Mix 75/15/10, make gunpowder in the finisher, and let the press load ammo overnight. The powder must be at least 45% pure.	Zmieszaj 75/15/10, zrób proch w wykańczaczu i zostaw prasę na noc, by złożyła amunicję. Proch musi mieć co najmniej 45% czystości.
+Change any field and the number of caps, weight, mush, protein and extract update together. If you enter a measured mush volume, it is matched with large caps first, then normal, then small.	Zmień dowolne pole, a liczba, waga, papka, białko i ekstrakt zmienią się razem. Zmierzona ilość papki przeliczana jest najpierw na duże, potem na zwykłe, a na końcu na małe kapelusze.
+Total weight of all the caps. If you change it, the caps are recounted as large first, then normal, then small.	Łączna waga kapeluszy. Po zmianie liczba jest przeliczana: najpierw duże, potem zwykłe, potem małe.
+Calculated from the number of caps. If you enter a measured amount, the caps are recounted as large first, then normal, then small, and weight, protein and extract update to match.	Obliczone z liczby kapeluszy. Po wpisaniu pomiaru liczba jest przeliczana (duże, potem zwykłe, potem małe), a waga, białko i ekstrakt się dopasowują.
+Calculated from the number of caps. If you change it, the caps are recounted as large first, then normal, then small.	Obliczone z liczby kapeluszy. Po zmianie liczba jest przeliczana: najpierw duże, potem zwykłe, potem małe.
+50% of the mush. If you change it, the caps are recounted as large first, then normal, then small.	50% papki. Po zmianie liczba kapeluszy jest przeliczana: najpierw duże, potem zwykłe, potem małe.
+Change the count, mush, protein or extract, and the others update to match. If you enter a measured mush volume, the count changes to fit it.	Zmień liczbę, papkę, białko lub ekstrakt, a pozostałe pola się dopasują. Po wpisaniu zmierzonej papki liczba zmieni się odpowiednio.
+Calculated from the count. If you enter a measured amount, the count, protein and extract change to fit it.	Obliczone z liczby sztuk. Po wpisaniu pomiaru liczba, białko i ekstrakt się dopasują.
+Calculated from the count. If you change it, the count is adjusted to match.	Obliczone z liczby sztuk. Po zmianie liczba się dopasuje.
+50% of the mush. If you change it, the count and the other fields update to match.	50% papki. Po zmianie liczba i pozostałe pola się dopasują.
+Change the count, weight, mush, fat or protein, and the others update to match. If you enter a measured mush volume, the count changes to fit it.	Zmień liczbę, wagę, papkę, tłuszcz lub białko, a pozostałe pola się dopasują. Po wpisaniu zmierzonej papki liczba zmieni się odpowiednio.
+Each bean weighs 80 g. If you change the weight, the count, mush, fat and protein update to match.	Jedno ziarno waży 80 g. Po zmianie wagi dopasują się liczba, papka, tłuszcz i białko.
+Calculated from the count. If you enter a measured amount, the count is adjusted to match.	Obliczone z liczby sztuk. Po wpisaniu pomiaru liczba się dopasuje.
+Ammo type	Rodzaj amunicji
+Number of rounds	Liczba nabojów
+rounds	szt.
+Each round uses one primer, one projectile and one casing.	Każdy nabój wymaga spłonki, pocisku i łuski.
+Electronic Parts fitted	Zamontowane części elektroniczne
+pcs.	szt.
+Each common Electronic Part saves 2 kJ a night. The wiki doesn't give a slot count, so the limit here is 4.	Każda zwykła część elektroniczna oszczędza 2 kJ na noc. Wiki nie podaje liczby gniazd, więc limit wynosi tu 4.
+Scrap Metal fitted	Zamontowany złom
+Each piece adds 10 work and 2 kJ. When cleaning casings, every 2 pieces return one extra casing.	Każda sztuka dodaje 10 pracy i 2 kJ. Przy czyszczeniu każde 2 sztuki zwracają o jedną łuskę więcej.
+Used casings to clean	Łuski do czyszczenia
+stacks of 10	stosów po 10
+A stack of .22 casings takes 50 work, and a stack of 10mm takes 80. Other calibers have no cleaning recipe.	Stos łusek .22 wymaga 50 pracy, a stos 10 mm 80. Inne kalibry nie mają przepisu.
+Charcoal 130–150°C · 45% purity or more	Węgiel 130–150°C · czystość od 45%
+Click a product icon and enter how many ingredients you have. The weight, mush, protein, extract and steps all update. Tick off each step as you finish it.	Kliknij ikonę produktu i wpisz, ile masz składników. Waga, papka, białko, ekstrakt i kroki się zaktualizują. Odhaczaj każdy ukończony krok.
+If you enter a measured mush volume, it is matched with large caps first, then normal, then small, and the other fields update to match. Enter the figure on the scanner's mush line, not the total in the container.	Zmierzona papka jest przeliczana najpierw na duże, potem na zwykłe, a na końcu na małe kapelusze, a pozostałe pola się dopasowują. Wpisz wartość z wiersza papki w spektrometrze, a nie sumę w pojemniku.
+Your modules and numbers are saved in this browser, so they survive a refresh. Nothing is sent to the server.	Moduły i liczby zapisują się w tej przeglądarce i zostają po odświeżeniu. Nic nie jest wysyłane na serwer.
+How the linked fields work	Jak działają powiązane pola
+The number of caps, weight, mush, protein and extract all describe the same batch. For example, enter 3 normal caps and the other fields fill in for three caps of 32.5 g each.	Liczba, waga, papka, białko i ekstrakt opisują tę samą partię. Na przykład po wpisaniu 3 zwykłych kapeluszy pozostałe pola wypełnią się dla trzech kapeluszy po 32,5 g.
+A measured mush volume is matched with large caps first. What is left over is matched with normal caps, then small ones, and weight, protein and extract are worked out from that count.	Zmierzona papka jest przeliczana najpierw na duże kapelusze, reszta na zwykłe, a potem na małe. Z tej liczby wynikają waga, białko i ekstrakt.
+The calculator assumes 20.5 g for a small cap, 32.5 g for a normal one and 75 g for a large one. If you change the total weight, it is split into large caps first, then normal, then small.	Kalkulator przyjmuje 20,5 g dla małego kapelusza, 32,5 g dla zwykłego i 75 g dla dużego. Zmieniona łączna waga dzielona jest najpierw na duże, potem na zwykłe, potem na małe.
+If you change the number of {} modules, the count and weight stay the same, but mush, protein and extract are recalculated.	Gdy zmienisz liczbę modułów ({}), liczba sztuk i waga zostają, a papka, białko i ekstrakt są przeliczane.
+The blended mix contains {} as well as {}. Enter only the '{}' line in the mush field.	Zmielona mieszanka zawiera {} oprócz {}. W pole papki wpisz tylko wiersz „{}”.
+Extract is always 50% of the mush. If you change the extract, the mush becomes twice that amount and the caps are recounted, large first.	Ekstrakt to zawsze 50% papki. Gdy go zmienisz, papka przyjmie dwukrotność tej wartości, a kapelusze zostaną przeliczone, zaczynając od dużych.
+When {} is almost gone, finish with {} diluted to about 10% in water. A {} costs 150 credits; once you own the Retired Chemist upgrade, he brings one on 50% of visits. While it is empty, you can switch it between 0.10 mL and 0.05 mL.	Gdy {} prawie zniknie, dokończ, używając: {} rozcieńczony wodą do około 10%. {} kosztuje 150 kredytów; po ulepszeniu emerytowany chemik przynosi ją przy 50% wizyt. Pustą można przełączać między 0,10 ml a 0,05 ml.
+Since the 11 December patch, sugar turns into debris when it meets acid, base or high heat. The Complete Chemist Guide (101-Rev5) says sugar reacts 1:1 with acid or base, and that dry sugar, starch and plant matter heated to 130–150°C turn into half their volume of charcoal, which a water filter catches. The in-game manual gives no ratio and mentions only plant matter and starch. Of the products on this site, only caffeine and Nomore survive that heat. Dream and Nightmare extracts break down first.	Od łatki z 11 grudnia cukier zamienia się w osad pod wpływem kwasu, zasady lub wysokiej temperatury. Według Complete Chemist Guide (101-Rev5) cukier reaguje z kwasem lub zasadą 1:1, a suchy cukier, skrobia i materia roślinna w 130–150°C dają połowę swojej objętości węgla, który zatrzymuje filtr do wody. Podręcznik w grze nie podaje proporcji i wymienia tylko materię roślinną i skrobię. Z produktów na tej stronie taką temperaturę wytrzymują tylko kofeina i Nomore. Ekstrakty ze snówki i koszmarówki rozkładają się wcześniej.
+Change the ingredient count, weight, mush, protein or extract, and the others update to match. For example, enter 3 normal caps to fill in the amounts for three. A measured mush volume is matched with large caps first, then normal, then small.	Zmień liczbę, wagę, papkę, białko lub ekstrakt, a pozostałe pola się dopasują. Na przykład 3 zwykłe kapelusze wypełnią ilości dla trzech sztuk. Zmierzona papka przeliczana jest najpierw na duże, potem na zwykłe, potem na małe kapelusze.
+Figures for Dream, Nightmare, caffeine, Nomore and Phanta are for game version 1.0.0.12 (sources: the Chemistry and component pages on probablystolen.wiki.gg, plus xpjournal.com, treyexgaming.com and prodigygamers.com). Gunpowder and reloading figures come from the wiki as of 11 December 2026. Drug value = base price × grade multiplier. Gunpowder sells for 90 credits per 60 uses, with no grade multiplier. Icons and hero art are assets from Probably Stolen, used here for a fan tool; all rights belong to their owners.	Dane dla Proszku Snów, Proszku Koszmarów, kofeiny, Nomore i Fenty dotyczą wersji gry 1.0.0.12 (źródła: strony o chemii i składnikach na probablystolen.wiki.gg oraz xpjournal.com, treyexgaming.com i prodigygamers.com). Proch i elaboracja według wiki z 11 grudnia 2026. Wartość narkotyku = cena bazowa × mnożnik jakości. Proch kosztuje 90 kredytów za 60 porcji, bez mnożnika. Ikony i główna grafika pochodzą z Probably Stolen i służą tu narzędziu fanowskiemu; wszelkie prawa należą do właścicieli.
+No data	Brak danych
+Keep these for breeding and sell eel fillets instead. The meat you get is 90% of the calories a fish has absorbed, not counting what is still locked in eggs; body weight doesn't matter. A meat-heavy diet speeds growth by up to 25%, while Industrial Fish Feed alone slows it by up to 25%. If Gutterflow Pellets go over 25% of a fish's lifetime calories, its meat drops to Trash Grade. Exactly 25% is still fine.	Trzymaj je do rozrodu, a na sprzedaż przeznacz filety z węgorza. Mięso to 90% przyswojonych kalorii, bez tych wciąż uwięzionych w ikrze; waga nie ma znaczenia. Dieta bogata w mięso przyspiesza wzrost do 25%, a sam pokarm przemysłowy spowalnia go do 25%. Jeśli granulat Gutterflow przekroczy 25% kalorii z całego życia, mięso spada do jakości śmieciowej. Równe 25% jest jeszcze w porządku.
+Immune to waste. It removes heavy metals, chemical and physical contaminants from the water, and eating pellets never lowers its meat grade. You get 85% of absorbed calories as meat. Load these fillets into the eel and sturgeon dispensers.	Odporna na odpady. Usuwa z wody metale ciężkie oraz zanieczyszczenia chemiczne i fizyczne, a granulat nigdy nie obniża jakości jej mięsa. 85% przyswojonych kalorii staje się mięsem. Te filety wkładaj do dozowników węgorzy i jesiotrów.
+Needs clean water and takes double damage from waste. You get 70% of absorbed calories as meat, plus one Tilapia Skin Graft per 200 g of body weight. The roe is medical grade too. Keep it out of the gutter tilapia's tank.	Potrzebuje czystej wody i dostaje podwójne obrażenia od odpadów. 70% przyswojonych kalorii staje się mięsem, a każde 200 g wagi daje jeden Tilapia Skin Graft. Ikra też jest medyczna. Nie wkładaj jej do zbiornika tilapii kanałowej.
+Does not breed. You get 90% of absorbed calories as meat. When the tooltip shows 3,000 Meat kcal, you can cut six 500 kcal Eel Fillets with nothing wasted. With the dispenser set to 85% and always stocked with meat, that happens at growth age 18, at about 2,400 g. Setting it to 100% gives only 2,964 kcal at the same age, one night short. It eats live fish that weigh up to 20% of its own weight, so keep fry away.	Nie rozmnaża się. 90% przyswojonych kalorii staje się mięsem. Gdy podpowiedź pokazuje 3 000 kcal Meat, wychodzi sześć filetów z węgorza po 500 kcal bez resztek. Przy dozowniku na 85% i stałym zapasie mięsa następuje to w wieku wzrostu 18, przy około 2 400 g. Przy 100% w tym samym wieku jest tylko 2 964 kcal, czyli brakuje jednej nocy. Zjada żywe ryby do 20% swojej wagi, więc trzymaj narybek osobno.
+You get only 75% of absorbed calories as meat, so don't raise it for fillets. An adult or elder charges its own RAS battery, and each battery next to the tank, by 3 kJ a night. Keep it away from fry.	Tylko 75% przyswojonych kalorii staje się mięsem, więc nie hoduj go na filety. Dorosły lub stary co noc ładuje o 3 kJ baterię swojego RAS i każdą baterię obok zbiornika. Trzymaj go z dala od narybku.
+Always female. From adulthood (growth age 18), she gains up to 40 g of eggs on each night she ages with at least 90% health. The egg sac stops growing at 525 g as an adult, or 750 g as an elder (age 34). Operate once it stops. Operating at 100 g costs more health and gives only one jar. Jars 1–11 over her lifetime are caviar. From jar 17 on, surgery gives only sturgeon roe, so let the sac fill and slaughter her instead: the eggs left inside become caviar.	Zawsze samica. Od dorosłości (wiek wzrostu 18) w każdą noc, gdy starzeje się przy zdrowiu co najmniej 90%, przybywa do 40 g ikry. Worek przestaje rosnąć przy 525 g u dorosłej lub 750 g u starej (wiek 34) i wtedy operuj. Operacja przy 100 g kosztuje więcej zdrowia i daje jeden słoik. Słoiki 1–11 w jej życiu to kawior. Od 17. operacja daje już tylko ikrę jesiotra, więc pozwól workowi się napełnić i ubij ją: pozostała ikra stanie się kawiorem.
+Click a fish to see only its steps. Machines are on the left, materials on the right.	Kliknij rybę, aby zobaczyć tylko jej kroki. Maszyny są po lewej, materiały po prawej.
+Recycler	Recycler
+Deconstructor	Deconstructor
+Scrap Compactor	Zgniatarka złomu
+Wire Spooler	Nawijarka drutu
+Parts Organizer	Organizer na części
+Ruined Machine	Zniszczona maszyna
+225 cr · 6 energy and 4 items a night	225 cr · 6 energii i 4 przedmioty na noc
+Takes 3×3 cells, with 7×5 input and output. By default it uses 6 energy a night, processes 4 items and has no yield bonus. You can fit up to 2 Module Bay Expansion Kits; each raises its base value by 100.	Zajmuje 3×3 pola, wejście i wyjście mają po 7×5. Standardowo: 6 energii i 4 przedmioty na noc, bez premii do uzysku. Mieści do 2 zestawów rozszerzenia komory; każdy podnosi wartość bazową o 100.
+With no bonus, each Junk gives 18% of a filament, 8% of a glass cullet and 26% of a scrap. That means 4 Junk are enough for one scrap (104%), 6 for one filament (108%) and 13 for one glass cullet (104%). The wiki doesn't say whether the leftover percentage carries over. One entry of finished ammunition returns 120% gunpowder for .22, 180% for 10mm, and 240% for 12 gauge and 25mm, plus 60% each of primer, casing and projectile, so a single .22 entry already gives a full gunpowder. Efficiency of +17/34/51/68% lowers the cost to 5/4/3/2 energy, and Performance of +13/38/63/88% raises the nightly limit to 5/6/7/8 items. Dr. Jackson always has one in stock if you own none, otherwise 25% of the time. Once you own Scrapping I, the Retired Junker sells it every Monday.	Bez premii każdy śmieć daje 18% filamentu, 8% stłuczki szklanej i 26% złomu. Na jeden złom wystarczą więc 4 sztuki (104%), na filament 6 (108%), a na stłuczkę 13 (104%). Wiki nie mówi, czy nadwyżka przechodzi dalej. Jedna pozycja gotowej amunicji zwraca 120% prochu dla .22, 180% dla 10 mm i 240% dla kalibru 12 i 25 mm oraz po 60% spłonki, łuski i pocisku; już jedna pozycja .22 daje pełny proch. Wydajność energetyczna +17/34/51/68% obniża zużycie do 5/4/3/2 energii, a osiągi +13/38/63/88% podnoszą limit do 5/6/7/8 przedmiotów. Dr. Jackson ma go zawsze, gdy żadnego nie masz, a w innym razie z szansą 25%. Po Scrapping I emerytowany złomiarz sprzedaje go w każdy poniedziałek.
+1,200 cr · 12 energy a night	1 200 cr · 12 energii na noc
+Takes 3×4 cells, with a 6×4 input and a 13×8 output. It uses 12 energy a night to remove 16 parts. It also disables anti-tamper devices and keycard locks and pulls out stuck modules.	Zajmuje 3×4 pola, wejście 6×4, wyjście 13×8. W ciągu nocy zużywa 12 energii i wyjmuje 16 części. Rozbraja też zabezpieczenia antysabotażowe i zamki na kartę oraz wyciąga zablokowane moduły.
+A fully stripped shell comes out already packed: a small machine gives 1 compacted scrap, 2 compacted junk and 1 wire spool, a medium one 2/4/2 and a large one 3/6/3. If you have already removed the screws, wires, access panels, structural panels and anti-tamper devices yourself, quality adds nothing. At 200% quality, each panel the machine removes gives 2 scrap instead of 1. If the output has room, you also get 1–3, 2–5 or 5–8 electronics from a small, medium or large machine. Energy use drops from 11 at +9% efficiency down to 7 at +42%. Parts per night rise from 17 at +4% performance up to 22 at +36%.	Całkowicie rozebrana obudowa wychodzi już spakowana: mała maszyna daje 1 sprasowany złom, 2 sprasowane śmieci i 1 szpulę drutu, średnia 2/4/2, duża 3/6/3. Jeśli śruby, przewody, panele dostępowe i konstrukcyjne oraz zabezpieczenie zdjęto już ręcznie, jakość nic nie dodaje. Przy jakości 200% każdy panel zdjęty przez maszynę daje 2 złomy zamiast 1. Jeśli na wyjściu jest miejsce, dostaniesz też 1–3, 2–5 lub 5–8 części elektronicznych zależnie od rozmiaru. Zużycie energii spada z 11 przy wydajności +9% do 7 przy +42%. Liczba części na noc rośnie z 17 przy osiągach +4% do 22 przy +36%.
+Packing tools	Narzędzia do pakowania
+Packs up to 20	Do 20 naraz
+The Scrap Compactor and Wire Spooler cost 250 credits each, and the Parts Organizer costs 300. Each takes 3×3 cells, has 6×3 of space inside and packs up to 20 items.	Zgniatarka złomu i nawijarka drutu kosztują po 250 kredytów, organizer 300. Każde zajmuje 3×3 pola, ma w środku 6×3 i pakuje do 20 sztuk.
+The compactor cuts panels like a Plasma Cutter and adds 10% scrap while you carry it. That bonus does not stack with a Plasma Cutter or a second compactor. The spooler cuts a wire together with every wire connected to it and adds 10% wire, which does not stack with a Wire Cutter. The organizer removes screws and anti-tamper devices and adds 10% screws. None of them can pack scrap, junk, wire or filament that is still hot. The patch notes call the last tool Electronic Organizer; it is the same item as the wiki's Parts Organizer.	Zgniatarka tnie panele jak przecinak plazmowy i daje 10% więcej złomu, gdy masz ją przy sobie. Premia nie łączy się z przecinakiem ani z drugą zgniatarką. Nawijarka przecina drut razem ze wszystkimi połączonymi i daje 10% więcej drutu, bez łączenia ze szczypcami. Organizer usuwa śruby i zabezpieczenia i daje 10% więcej śrub. Gorącego jeszcze złomu, śmieci, drutu i filamentu nie da się spakować. Electronic Organizer z listy zmian traktujemy tu jako ten sam przedmiot co Parts Organizer z wiki.
+Junk	Śmieci
+Scrap	Złom
+Filament	Filament
+Electronics	Elektronika
+Ingot	Sztabka
+Scanner	Skaner
+Plasma cutter	Przecinak plazmowy
+Wire cutter	Szczypce do drutu
+Start as a Junker or buy Scrapping I	Start jako złomiarz albo zakup Scrapping I
+The 11 December patch added the Junker start. According to the wiki's kit table (labeled beta 101-Rev2, on a page that still says Coming Soon), you begin with 400 credits, a shabby screwdriver, plasma cutter, wire cutter, small backpack and scav scanner, one small Ruined Machine and a shabby neon sign. The Mentor brings the sign on day 5, or you get it right away if you skip the intro. The table lists no reputation bonus and no furnace. This start already owns Scrapping I. Other starts pay 350 credits for it (×1.5 on Hard, ×2 on Challenge) and receive the sign, screwdriver, plasma cutter and wire cutter on the back counter.	Łatka z 11 grudnia dodała start złomiarza. Według tabeli z wiki (oznaczonej jako beta 101-Rev2, na stronie wciąż z napisem Coming Soon) zaczynasz z 400 kredytami, lichym śrubokrętem, przecinakiem plazmowym, szczypcami do drutu, małym plecakiem i skanerem złomu, jedną małą zniszczoną maszyną i lichym neonem. Neon przynosi mentor w 5. dniu, a po pominięciu wstępu masz go od razu. Tabela nie wymienia premii do reputacji ani pieca. Ten start ma już Scrapping I. Pozostałe płacą 350 kredytów (×1,5 na trudnym, ×2 w wyzwaniu) i dostają neon, śrubokręt, przecinak i szczypce na tylnej ladzie.
+Ruined machine	Zniszczona maszyna
+Buy ruined machines by size	Kupuj zniszczone maszyny według rozmiaru
+Put the Junker Neon Sign in the display case before you open. With Scrapping I, scavengers come to sell small machines. Scrapping II (400 credits) adds medium ones and Scrapping III (600 credits) large ones. Machines of the sizes you have unlocked can also turn up at the dump, but the wiki doesn't give the chance.	Przed otwarciem wstaw neon do gabloty. Ze Scrapping I zbieracze przychodzą sprzedawać małe maszyny. Scrapping II (400 kredytów) dodaje średnie, a Scrapping III (600 kredytów) duże. Odblokowane rozmiary mogą też trafić się na wysypisku, ale wiki nie podaje szansy.
+Strip machines by hand or in the Deconstructor	Rozbieraj ręcznie albo w Deconstructorze
+Remove the screws, open the access panel, take out the modules and the anti-tamper device, and only then cut the shell. If you use a plasma cutter or compactor on the machine itself, everything still inside is destroyed. The Deconstructor (1,200 credits, 12 energy and 16 parts a night) works overnight and removes locks and stuck modules even if you never opened a panel. A fully stripped small shell gives 1 compacted scrap, 2 compacted junk and 1 wire spool; a medium one gives 2/4/2 and a large one 3/6/3.	Wykręć śruby, otwórz panel dostępowy, wyjmij moduły i zabezpieczenie, a dopiero potem tnij obudowę. Użycie przecinaka lub zgniatarki na samej maszynie niszczy wszystko, co zostało w środku. Deconstructor (1 200 kredytów, 12 energii i 16 części na noc) pracuje nocą i wyjmuje zamki oraz zablokowane moduły, nawet jeśli nie otworzono żadnego panelu. Pusta mała obudowa daje 1 sprasowany złom, 2 sprasowane śmieci i 1 szpulę drutu, średnia 2/4/2, duża 3/6/3.
+Compactor	Zgniatarka
+Recycle the leftovers	Resztki do recyklingu
+The Recycler (225 credits) uses 6 energy to process 4 items a night. Feed it junk, glass shards, empty bottles, ammunition or printed items. With no bonus, 4 Junk are enough for one scrap (104%), 6 for one filament (108%) and 13 for one glass cullet (104%), since each Junk gives 26%, 18% and 8% of them. The wiki doesn't say whether the leftover percentage carries over. One entry of finished ammunition returns 120% gunpowder for .22, 180% for 10mm, and 240% for 12 gauge and 25mm, plus 60% each of primer, casing and projectile.	Recycler (225 kredytów) przerabia 4 przedmioty na noc za 6 energii. Przyjmuje śmieci, odłamki szkła, puste butelki, amunicję i wydruki. Bez premii jeden śmieć daje 26% złomu, 18% filamentu i 8% stłuczki, więc na złom potrzeba 4 sztuk (104%), na filament 6 (108%), a na stłuczkę 13 (104%). Wiki nie mówi, czy nadwyżka przechodzi dalej. Jedna pozycja gotowej amunicji zwraca 120% prochu dla .22, 180% dla 10 mm i 240% dla kalibru 12 i 25 mm oraz po 60% spłonki, łuski i pocisku.
+Pack your materials	Spakuj materiały
+The compactor (250) packs scrap and junk, the spooler (250) packs wire and filament, and the Parts Organizer (300) packs screws and electronic parts, up to 20 at a time. Let hot scrap, junk, wire and filament cool first, because they can't be packed. The compactor's +10% scrap does not stack with a Plasma Cutter, and the spooler's +10% wire does not stack with a Wire Cutter. Once you own Scrapping I, the Retired Junker sells these tools and both machines every Monday.	Zgniatarka (250) pakuje złom i śmieci, nawijarka (250) drut i filament, a organizer (300) śruby i części elektroniczne, do 20 naraz. Gorący materiał musi najpierw ostygnąć, inaczej się nie spakuje. +10% złomu nie łączy się z przecinakiem plazmowym, a +10% drutu ze szczypcami. Po Scrapping I emerytowany złomiarz sprzedaje te narzędzia i obie maszyny w każdy poniedziałek.
+Spooler	Nawijarka
+Organizer	Organizer
+Scrap, junk, wire and filament can't be packed while they are still hot.	Złomu, śmieci, drutu i filamentu nie da się spakować, dopóki są gorące.
+Furnace and dump figures are for version 1.0.0.12. Figures for the Recycler, Deconstructor, Scrapping I–III, packing tools and ammunition recycling come from the wiki pages for the 11 December 2026 update, checked on 13 December. Several of those pages are still marked Open Beta or Coming Soon. The starting kit is the wiki's beta 101-Rev2 table, which lists no reputation bonus and no furnace.	Dane o piecu i wysypisku dotyczą wersji 1.0.0.12. Recycler, Deconstructor, Scrapping I–III, narzędzia do pakowania i recykling amunicji według stron wiki o aktualizacji z 11 grudnia 2026, sprawdzonych 13 grudnia. Kilka z nich wciąż ma oznaczenie Open Beta lub Coming Soon. Zestaw startowy pochodzi z tabeli beta 101-Rev2, bez premii do reputacji i bez pieca.
+Tank and water	Zbiornik i woda
+Place both tanks and connect power	Ustaw oba zbiorniki i podłącz zasilanie
+You start with two shabby RAS units (recirculating tanks). Each has a water tank and an Energy Cell with 50 charge. If the cell runs out, the water stops circulating.	Zaczynasz z dwoma lichymi RAS (zbiornikami z recyrkulacją). Każdy ma zbiornik wody i ogniwo energii o ładunku 50. Gdy ogniwo się wyczerpie, woda przestaje krążyć.
+Tank	Zbiornik
+Keep the water level up for eggs and fry	Utrzymuj poziom wody dla ikry i narybku
+When the water runs low, eggs and fry die before the adults do. The starting kit includes two jugs of Ghostwater.	Gdy brakuje wody, ikra i narybek giną przed dorosłymi. W zestawie startowym są dwa kanistry widmowody.
+Give the breeding pair its own tank	Daj parze hodowlanej osobny zbiornik
+Put in the adult male, the adult female and the fertilized roe. Each fish needs 100 mL of water as a juvenile, 350 as an adolescent, 750 as an adult and 1,000 as an elder, so add up what every fish needs. Fish produce 0.5 mL of waste per 100 g of body weight. Waste starts hurting them at 3% of the tank and kills them at 8%.	Włóż dorosłego samca, dorosłą samicę i zapłodnioną ikrę. Jedna ryba potrzebuje wody: młoda 100 ml, podrostek 350, dorosła 750, stara 1 000; zsumuj potrzeby wszystkich. Na 100 g wagi powstaje 0,5 ml odpadów. Obrażenia zaczynają się przy 3% zbiornika, śmierć przy 8%.
+Feed them Industrial Fish Feed or meat	Karm pokarmem przemysłowym lub mięsem
+A recent diet of mostly meat speeds growth by up to 25%, and Industrial Fish Feed alone slows it by up to 25%. Half and half keeps the normal rate. Either way, 90% of absorbed calories become meat.	Ostatnio głównie mięsna dieta przyspiesza wzrost do 25%, a sam pokarm przemysłowy spowalnia go do 25%. Pół na pół daje zwykłe tempo. W każdym przypadku 90% przyswojonych kalorii staje się mięsem.
+Industrial feed	Pokarm przemysłowy
+Keep pellets to 25% of lifetime calories	Granulat do 25% kalorii z całego życia
+If Gutterflow Pellets make up more than 25% of the calories a fish has ever eaten, its meat becomes Trash Grade: it loses the Food tag and gets a −75 value modifier. Exactly 25% is safe. Emptying the dispenser does not erase what it has already eaten. For example, a fish that has eaten 2,000 kcal, 1,000 of it pellets, needs another 2,000 kcal of other food to get back to 25%.	Jeśli granulat Gutterflow przekroczy 25% wszystkich zjedzonych kalorii, mięso ma jakość śmieciową: traci etykietę Food i dostaje modyfikator wartości −75. Równe 25% jest bezpieczne. Opróżnienie dozownika nie kasuje tego, co już zjedzono. Na przykład ryba, która zjadła 2 000 kcal, w tym 1 000 z granulatu, potrzebuje kolejnych 2 000 kcal innego pokarmu, by wrócić do 25%.
+Gutterflow pellets	Granulat Gutterflow
+Breed a well-fed pair	Rozmnażaj dobrze nakarmioną parę
+A well-fed female has about a 15% chance to lay eggs each night. If a well-fed male of the same species fertilizes them, they become a cluster of six fry the next day and split into six fish two nights later. Hungry adults will eat eggs and fry before they touch pellets.	Najedzona samica co noc ma około 15% szansy na złożenie ikry. Jeśli zapłodni ją najedzony samiec tego samego gatunku, następnego dnia powstaje grupa sześciu sztuk narybku, a po dwóch nocach sześć osobnych ryb. Głodne dorosłe zjadają ikrę i narybek przed granulatem.
+They only age when Hunger is 263 or higher	Starzeją się tylko przy głodzie od 263
+A fish only ages on nights when its Hunger meter is at about 263 of 700 or higher (the fuller, the better fed). It is a fry on day 1, a juvenile of 50 g on day 3, an adolescent of 200 g on day 5, an adult of 450 g on day 8 and an elder of 600 g on day 13. From day 27 it has a 50% chance to die of old age every night.	Ryba starzeje się tylko w noce, gdy pasek głodu ma około 263 z 700 lub więcej (im wyżej, tym bardziej najedzona). Dzień 1 to narybek, dzień 3 młoda 50 g, dzień 5 podrostek 200 g, dzień 8 dorosła 450 g, dzień 13 stara 600 g. Od 27. dnia co noc ma 50% szansy na śmierć ze starości.
+Protect the breeding pair	Zachowaj parę hodowlaną
+Mark the pair and leave the keep-breeders option on, so only surplus males are cut up. Fillets come in 900, 400, 200 and 100 kcal pieces. The Meat Cleaver is used once on the live fish and once on the carcass.	Oznacz parę i zostaw włączoną opcję zachowania osobników hodowlanych, a na filety pójdą tylko nadmiarowe samce. Filety mają 900, 400, 200 i 100 kcal. Tasaka używa się raz na żywej rybie i raz na tuszy.
+Use them as your water-filter tank	Używaj ich zbiornika do filtrowania wody
+Gutter tilapia clean the water in their tank. Don't put graft tilapia in with them.	Tilapie kanałowe czyszczą wodę w swoim zbiorniku. Nie wkładaj do nich tilapii szczepionych.
+Make pellets with the press	Rób granulat prasą
+Feed them Gutterflow Pellets; their meat never loses grade for it, and 85% of absorbed calories become meat. Once you own Aquaculture, the retired aquafarmer sells the Gutterflow Press for 300 credits every Tuesday. Use it on a purifier (the press is used up) and that purifier turns organic waste into pellets. One bag holds 4,000 kcal and has a base value of 40 credits.	Karm je granulatem Gutterflow: jakość mięsa od tego nie spada, a 85% przyswojonych kalorii staje się mięsem. Po odblokowaniu Akwakultury emerytowany akwafarmer w każdy wtorek sprzedaje Gutterflow Press za 300 kredytów. Użyj jej na oczyszczaczu (prasa się zużywa), a będzie przerabiał odpady organiczne na granulat. Worek ma 4 000 kcal i wartość bazową 40 kredytów.
+They grow more slowly than regular tilapia	Rosną wolniej niż zwykła tilapia
+They breed the same way as tilapia but reach adulthood (450 g) on day 10, elder (600 g) on day 16, and can die of old age from day 33. Water needs are 100, 350, 750 and 1,000 mL from juvenile to elder. They only age on nights when Hunger is about 263 or higher.	Rozmnażają się jak tilapia, ale dorosłość (450 g) osiągają w 10. dniu, starość (600 g) w 16., a od 33. mogą umrzeć ze starości. Woda od młodej do starej: 100, 350, 750, 1 000 ml. Starzeją się tylko w noce z głodem od około 263.
+They remove contaminants from the water	Usuwają zanieczyszczenia z wody
+Organic waste doesn't harm them. Each night, every 100 g of fish removes 0.5 mL of heavy metal, chemical and physical contaminants.	Odpady organiczne im nie szkodzą. Każde 100 g ryby usuwa co noc 0,5 ml metali ciężkich oraz zanieczyszczeń chemicznych i fizycznych.
+Feed the extra fillets to eels and sturgeon	Nadmiar filetów daj węgorzom i jesiotrom
+Mark a breeding pair, then load the extra fillets into the eel and sturgeon dispensers. The Meat Cleaver is used once on the live fish and once on the carcass.	Oznacz parę hodowlaną, a nadmiar filetów włóż do dozowników węgorzy i jesiotrów. Tasaka używa się raz na żywej rybie i raz na tuszy.
+Keep the water clean	Utrzymuj czystą wodę
+They produce 1 mL of waste per 100 g of body weight. Waste starts hurting them at 1.5% of the tank and kills them at 4%. Keep them out of the gutter tilapia's tank.	Na 100 g wagi powstaje 1 ml odpadów. Obrażenia zaczynają się przy 1,5% zbiornika, śmierć przy 4%. Nie wkładaj ich do zbiornika tilapii kanałowych.
+Limit pellets to 25% here too	Tu też najwyżej 25% granulatu
+Feed them Industrial Fish Feed or meat. As with regular tilapia, the meat becomes Trash Grade if pellets go over 25% of lifetime calories.	Karm pokarmem przemysłowym lub mięsem. Jak u zwykłej tilapii, mięso ma jakość śmieciową, gdy granulat przekroczy 25% kalorii z całego życia.
+Keep only females for medical roe	Na ikrę medyczną trzymaj same samice
+Unfertilized roe keeps its medical tag. If a well-fed male fertilizes it, it loses both the food and medical tags, so add a male only when you want more fish.	Niezapłodniona ikra zachowuje etykietę medyczną. Zapłodniona przez najedzonego samca traci etykietę żywności i medyczną, więc dodawaj samca tylko wtedy, gdy chcesz więcej ryb.
+They grow at the same rate as regular tilapia	Rosną tak samo jak zwykła tilapia
+They are adults (450 g) on day 8 and elders (600 g) on day 13, and can die of old age from day 27. They only age on nights when Hunger is about 263 or higher.	W 8. dniu są dorosłe (450 g), w 13. stare (600 g), a od 27. mogą umrzeć ze starości. Starzeją się tylko w noce z głodem od około 263.
+Collect skin grafts and fillets	Zbieraj przeszczepy skóry i filety
+Butchering gives one Tilapia Skin Graft per 200 g of body weight, plus fillets worth 70% of the calories absorbed. Mark any fish you want to keep.	Ubój daje jeden Tilapia Skin Graft na 200 g wagi oraz filety o wartości 70% przyswojonych kalorii. Oznacz ryby, które chcesz zachować.
+Keep fry out of the eel tank	Nie wkładaj narybku do węgorzy
+Eels eat live fish that weigh up to 20% of their own weight. They don't breed, and they eat only meat.	Węgorze zjadają żywe ryby do 20% własnej wagi. Nie rozmnażają się i jedzą tylko mięso.
+Set the dispenser to 85% and stock it with meat	Ustaw dozownik na 85% i napełnij mięsem
+Don't let the meat run out. Eels only age on nights when Hunger is 300 of 800 or higher.	Nie dopuść, by zabrakło mięsa. Węgorze starzeją się tylko w noce z głodem od 300 z 800.
+Growth stages and water	Etapy wzrostu i woda
+An eel starts as a juvenile of about 150 g, becomes an adolescent (600 g) on day 5, an adult (1,400 g) on day 10 and an elder (2,400 g) on day 18. Those stages need 200, 600, 1,200 and 2,000 mL of water.	Węgorz zaczyna jako młody, około 150 g, w 5. dniu jest podrostkiem (600 g), w 10. dorosły (1 400 g), a w 18. stary (2 400 g). Kolejne etapy wymagają 200, 600, 1 200 i 2 000 ml wody.
+Butcher at 3,000 Meat kcal	Ubij przy 3 000 kcal Meat
+That gives six 500 kcal Eel Fillets with nothing wasted. With the dispenser at 85% and meat always in stock, eels get there at growth age 18. If you set the target to 100%, they have only 2,964 kcal at that age, so feed them one more night.	Wychodzi sześć filetów z węgorza po 500 kcal bez resztek. Przy dozowniku na 85% i stałym zapasie mięsa następuje to w wieku wzrostu 18. Przy 100% jest wtedy tylko 2 964 kcal, więc karm jeszcze jedną noc.
+A 7th fillet takes until age 33	Siódmy filet dopiero w wieku 33
+At 3,510 kcal the fillets have a base value of 952 credits, against 816 for six. Getting there takes 15 more nights and about 540 kcal of meat, so butcher at six if you have a juvenile ready to replace it. From age 33 to 35 it gains weight but no extra meat.	Przy 3 510 kcal filety mają wartość bazową 952 kredytów, a sześć sztuk 816. Trwa to 15 nocy dłużej i kosztuje około 540 kcal mięsa, więc ubij przy sześciu, jeśli masz młodego na wymianę. Od wieku 33 do 35 przybywa wagi, ale nie mięsa.
+Old age starts on day 36	Starość od 36. dnia
+From then on it has a 50% chance to die of old age each night, before it eats. The meat stays in the carcass, so butcher it before another fish eats it. You still get 90% of absorbed calories as meat.	Od tej pory co noc, jeszcze przed karmieniem, ma 50% szansy na śmierć ze starości. Mięso zostaje w tuszy, więc rozbierz ją, zanim zje ją inna ryba. Nadal dostajesz 90% przyswojonych kalorii.
+Get replacements through Aquaculture II	Uzupełniaj dzięki Akwakulturze II
+Unlocking it gives you two young eels, and the retired aquafarmer sells more. Eels never hatch in the tank.	Po odblokowaniu dostajesz dwa młode węgorze, a kolejne sprzedaje emerytowany akwafarmer. W zbiorniku nigdy się nie wylęgają.
+Put the tank next to your batteries	Ustaw zbiornik obok baterii
+Place it next to the batteries you want to charge, and keep fry out. Electric eels eat only meat and don't breed. Only 75% of absorbed calories become meat.	Ustaw go obok baterii, które chcesz ładować, i nie wkładaj narybku. Węgorze elektryczne jedzą tylko mięso i się nie rozmnażają. Tylko 75% przyswojonych kalorii staje się mięsem.
+They only age when Hunger is 450 or higher	Starzeją się tylko przy głodzie od 450
+Growth and water needs match the regular eel, but the Hunger meter goes up to 1,200 and they don't age on nights when it is below 450. A starving electric eel gives no power.	Wzrost i zapotrzebowanie na wodę są jak u zwykłego węgorza, ale pasek głodu sięga 1 200, a poniżej 450 się nie starzeją. Głodujący węgorz nie daje prądu.
+Older eels give more power	Starsze węgorze dają więcej prądu
+Every night it isn't starving, a juvenile gives 1 kJ, an adolescent 2 kJ, and an adult or elder 3 kJ. That charges the tank's own RAS battery and every battery or rechargeable device next to the tank.	W każdą noc bez głodu młody daje 1 kJ, podrostek 2 kJ, a dorosły lub stary 3 kJ. To ładuje baterię RAS zbiornika oraz każdą baterię i urządzenie ładowalne obok.
+Check the batteries every morning	Co rano sprawdzaj baterie
+Before you sleep, check the eel's stage and Hunger. The tank runs on its own cell, and the eel recharges that same cell.	Przed snem sprawdź etap i głód węgorza. Zbiornik działa na własnym ogniwie, a węgorz ładuje to samo ogniwo.
+Replace old eels to keep the power going	Wymieniaj stare węgorze, by nie stracić prądu
+Don't wait for Meat kcal to build up, since you aren't raising it to sell. From day 36 it has a 50% chance to die of old age each night. Buy replacements from the retired aquafarmer.	Nie czekaj, aż urosną kcal Meat, bo nie hodujesz go na sprzedaż. Od 36. dnia co noc ma 50% szansy na śmierć ze starości. Nowe kupisz u emerytowanego akwafarmera.
+Buy a sturgeon after unlocking Aquaculture II	Kup jesiotra po odblokowaniu Akwakultury II
+The retired aquafarmer sells them as adolescents at growth age 10. They are always female and don't breed. Eggs start growing once she is an adult, at growth age 18.	Emerytowany akwafarmer sprzedaje je jako podrostki w wieku wzrostu 10. To zawsze samice i nie rozmnażają się. Ikra zaczyna rosnąć u dorosłej, od wieku 18.
+Feed her meat and give her enough water	Karm mięsem i zapewnij dość wody
+Sturgeon eat only meat. They need 500 mL of water as juveniles, 1,500 as adolescents, 3,000 as adults and 4,000 as elders. On nights when Hunger is below 300 of 800, she doesn't age and her eggs don't grow.	Jesiotry jedzą tylko mięso. Potrzebują wody: młody 500 ml, podrostek 1 500, dorosły 3 000, stary 4 000. W noce z głodem poniżej 300 z 800 nie starzeje się, a ikra nie rośnie.
+Wait until the egg sac is full: 525 g or 750 g	Czekaj na pełny worek: 525 g lub 750 g
+She gains up to 40 g of eggs on each night she ages with at least 90% of maximum health (135 if the maximum is 150). The sac stops at 525 g for an adult and 750 g for an elder (from day 34).	W każdą noc, gdy starzeje się przy zdrowiu co najmniej 90% maksimum (135, jeśli maksimum to 150), przybywa do 40 g ikry. Worek staje przy 525 g u dorosłej i 750 g u starej (od 34. dnia).
+Operate once the sac stops growing	Operuj, gdy worek przestanie rosnąć
+Use a Surgery Toolset on the living fish; the tool is not used up. She needs at least 100 g of eggs and more health than the damage she will take, which is maximum health × [0.2 + 0.3 × (1 − eggs ÷ cap)]. With a full sac that is 20%, or 30 points if the maximum is 150. Operating at just 100 g does more damage and gives only one jar.	Użyj Surgery Toolset na żywej rybie; narzędzie się nie zużywa. Musi mieć co najmniej 100 g ikry i więcej zdrowia niż wyniosą obrażenia: maksymalne zdrowie × [0,2 + 0,3 × (1 − ikra ÷ limit)]. Przy pełnym worku to 20%, czyli 30 punktów przy maksimum 150. Operacja przy samych 100 g zadaje więcej obrażeń i daje jeden słoik.
+5 jars from an adult, 7 from an elder	5 słoików od dorosłej, 7 od starej
+Operating on a full adult sac takes 500 g and leaves 25 g. A full elder sac gives up 700 g and keeps 50 g. What is left counts toward the next fill.	Z pełnego worka dorosłej pobierasz 500 g, a zostaje 25 g; u starej 700 g i 50 g. Reszta liczy się do następnego napełnienia.
+Let her recover to 90% health	Daj jej wrócić do 90% zdrowia
+If she was at full health and lost 20% in surgery, one night heals 10% of maximum health, provided she takes no other damage, the tank has power and she is at least half fed. Her eggs then start growing again, by up to 40 g a night.	Jeśli była w pełni zdrowa i straciła 20% przez operację, jedna noc leczy 10% maksymalnego zdrowia, o ile nie dozna innych obrażeń, zbiornik ma zasilanie, a ona jest najedzona co najmniej w połowie. Potem ikra znów rośnie, do 40 g na noc.
+If she is close to elder, wait for the bigger sac	Blisko starości poczekaj na większy worek
+With a steady supply of meat, a new adult reaches 525 g about two nights before she becomes an elder, and her eggs don't grow on those last nights. In that case, wait for 7 jars at 750 g. If she is already stuck at 525 g with many nights to go before elder, take the 5 jars now.	Przy stałym zapasie mięsa świeżo dorosła osiąga 525 g około dwóch nocy przed starością, a przez te noce ikra nie rośnie. Wtedy poczekaj na 7 słoików przy 750 g. Jeśli stoi już na 525 g, a do starości daleko, weź 5 słoików teraz.
+Keep count of the jars from each fish	Licz słoiki z każdej ryby
+The count runs for her whole life and never resets. Jars 1–11 are caviar, with a base value of 240 credits. Jars 12, 14 and 16 are sturgeon roe, at 120 credits, while 13 and 15 are caviar again. Every jar has 225 kcal, and eggs taken by surgery never hatch.	Licznik działa przez całe jej życie i się nie zeruje. Słoiki 1–11 to kawior (wartość bazowa 240 kredytów), 12, 14 i 16 to ikra jesiotra (120 kredytów), a 13 i 15 znów kawior. Każdy ma 225 kcal, a ikra pobrana operacyjnie nigdy się nie wylęga.
+After jar 16, slaughter her with a full sac	Po 16. słoiku ubij ją z pełnym workiem
+From jar 17 on, surgery gives only roe, so let the sac fill and slaughter her instead. Every full 100 g still inside becomes a jar of caviar, and you get the fillets too. If you can, do it with a full elder sac: that is seven jars worth 240 credits each.	Od 17. słoika operacja daje tylko ikrę jesiotra, więc pozwól workowi się napełnić i ubij ją. Każde pełne 100 g w środku staje się słoikiem kawioru, a do tego masz filety. Najlepiej z pełnym workiem starej: siedem słoików po 240 kredytów.
+Protect her, and be ready for old age	Oznacz ją i przygotuj się na starość
+Leave the option to spare egg layers on. From growth age 80 she has a 50% chance to die of old age each night. If she does, butcher the carcass that morning, because the eggs are only collected when you butcher her. Keep space free too: a jar with nowhere to go is destroyed but still counts as an operation.	Zostaw włączoną opcję oszczędzania niosek. Od wieku wzrostu 80 co noc ma 50% szansy na śmierć ze starości. Jeśli padnie, rozbierz tuszę tego samego ranka, bo ikrę dostaje się dopiero przy rozbiorze. Zostaw też wolne miejsce: słoik, który nie ma gdzie stanąć, przepada, ale i tak się liczy.
+For tilapia, a meat diet changes only growth speed (up to 25% faster), not how much meat you get. Industrial Fish Feed alone can slow growth by up to 25%.	U tilapii dieta mięsna przyspiesza tylko wzrost (do 25%), a nie zwiększa ilości mięsa. Sam pokarm przemysłowy może go spowolnić do 25%.
+If you own both the Rustwater and Gutterflow network upgrades, you can switch the faucet between them (per the 11 December patch notes).	Mając ulepszenia sieci dla rdzawody i kanalizówy, możesz przełączać kran między nimi (lista zmian z 11 grudnia).
+Since the 11 December patch, a purifier at 100 quality reaches 99.91% purity, just enough to count as Pure Water. The wiki table still shows the old 99.90%, which sat right on the threshold.	Od łatki z 11 grudnia oczyszczacz o jakości 100 osiąga czystość 99,91%, czyli akurat dość na czystą wodę. Tabela wiki wciąż podaje dawne 99,90%, które leżało dokładnie na progu.
+The Aquafarmer start has higher rent and 150 starting credits. Meat and caviar figures follow the wiki's Recirculating Aquaculture System page and sturgeon notes, checked on 15 December 2026; the Gutterflow Press follows the wiki as of 13 December. The 3,000 kcal mark for eels assumes a dispenser at 85% that never runs out of meat. If the in-game tooltip shows something else, trust the tooltip.	Start akwafarmera ma wyższy czynsz i 150 kredytów. Dane o mięsie i kawiorze pochodzą ze strony wiki Recirculating Aquaculture System i notatek o jesiotrach, sprawdzonych 15 grudnia 2026; Gutterflow Press według wiki z 13 grudnia. 3 000 kcal u węgorza zakłada dozownik na 85% i stały zapas mięsa. Jeśli podpowiedź w grze mówi co innego, zaufaj podpowiedzi.
+Click a fish to see the steps for that species. You start with two RAS units, an adult pair of tilapia, fertilized roe and feed.	Kliknij rybę, aby zobaczyć kroki dla tego gatunku. Zaczynasz z dwoma RAS, dorosłą parą tilapii, zapłodnioną ikrą i pokarmem.
+Goal: keep tilapia for breeding, sell eel fillets at 3,000 Meat kcal, and take sturgeon eggs once the sac stops at 525 g or 750 g.	Cel: tilapie zostaw do rozrodu, filety z węgorza sprzedawaj przy 3 000 kcal Meat, a ikrę jesiotra pobieraj, gdy worek stanie na 525 g lub 750 g.
+Fish · click to view	Ryby · kliknij, aby zobaczyć
+Click an icon to show only that fish's steps below.	Kliknij ikonę, aby poniżej zobaczyć tylko kroki dla tej ryby.
+Rat	Szczur
+Pilk	Pilk
+Breeding pairs	Pary hodowlane
+Cleaver	Tasak
+Trap	Pułapka
+Cheese	Ser
+With a permit, weapons and ammo of that class no longer count as contraband, but you keep only half of the contraband markup. If a permit is in the display case at the start of the day, a matching buyer may come, and the chance rises after each day without one: 50, 75, then 100% for Class I; 40, 60, 80, then 100% for Class II; 35, 52, 70, 87, then 100% for Class III. A visit resets it. Checked against the wiki's Display Case page on 13 December 2026.	Z pozwoleniem broń i amunicja tej klasy nie są już kontrabandą, ale zostaje ci tylko połowa narzutu. Jeśli na początku dnia pozwolenie leży w gablocie, może przyjść odpowiedni kupiec, a szansa rośnie po każdym dniu bez wizyty: klasa I 50, 75, potem 100%; II 40, 60, 80, potem 100%; III 35, 52, 70, 87, potem 100%. Wizyta ją zeruje. Sprawdzono 13 grudnia 2026 na stronie Display Case w wiki.
+Reloading press	Prasa do elaboracji
+Works overnight · 3×4	Pracuje nocą · 3×4
+Unlocked by the upgrade after Retired Gunsmith. Base price 150 credits. Each night it does 40 work and uses 6 kJ. An Electronic Part saves 2 kJ; a Scrap Metal adds 10 work and 2 kJ.	Odblokowuje ją ulepszenie po rusznikarzu na emeryturze. Cena bazowa 150 kredytów. Na noc wykonuje 40 pracy i zużywa 6 kJ. Część elektroniczna oszczędza 2 kJ; złom dodaje 10 pracy i 2 kJ.
+The slots for projectiles, powder and casings to clean are 4×4. Casings, primers and finished ammo get 6×4, and cleaned casings 8×3. Each caliber needs its own casing and projectile, but they all share one primer and one gunpowder. A standard .22 round takes 20 work and 2 powder uses, 10mm takes 30 and 3, 12-gauge 40 and 4, and 25mm high explosive 80 and 4. Cleaning takes 50 work per stack of .22 and 80 per stack of 10mm. Every 2 scrap return one extra casing.	Miejsca na pociski, proch i brudne łuski mają po 4×4, na łuski, spłonki i gotową amunicję 6×4, a na czyste łuski 8×3. Każdy kalibr ma własną łuskę i pocisk, ale spłonka i proch są wspólne. Zwykły .22 wymaga 20 pracy i 2 porcji prochu, 10 mm 30 i 3, kaliber 12 40 i 4, a 25 mm wybuchowy 80 i 4. Czyszczenie kosztuje 50 pracy za stos .22 i 80 za stos 10 mm. Co 2 złomy wraca jedna łuska więcej.
+Stinger SMG	Stinger SMG
+.22 · medium-class contraband	.22 · kontrabanda średniej klasy
+Needs the Metal and CNC modules. A 500-credit chip, 1 ingot, 2 scrap and 4 nights make one frame; add one Gun Part to finish it. The gun has a base value of 170 credits.	Wymaga modułów metalu i CNC. Chip za 500 kredytów, 1 sztabka, 2 złomy i 4 noce dają szkielet; jeden element broni go wykańcza. Broń ma wartość bazową 170 kredytów.
+It takes .22 magazines, but no stock. The frame alone has a base value of 110 credits. Repairing it with Gun Parts works 75% of the time.	Pasują magazynki .22, ale żadna kolba. Sam szkielet ma wartość bazową 110 kredytów. Naprawa elementami broni udaje się w 75% przypadków.
+Decker Heavy SMG	Decker Heavy SMG
+10mm · high-class contraband	10 mm · kontrabanda wysokiej klasy
+Needs the Metal and CNC modules. A 600-credit chip, 2 ingots, 1 scrap and 4 nights make one frame; add one Gun Part to finish it. The gun has a base value of 200 credits.	Wymaga modułów metalu i CNC. Chip za 600 kredytów, 2 sztabki, 1 złom i 4 noce dają szkielet; jeden element broni go wykańcza. Broń ma wartość bazową 200 kredytów.
+It takes 10mm SMG magazines, but no stock. The frame alone has a base value of 130 credits. Repairs work 70% of the time.	Pasują magazynki SMG 10 mm, ale żadna kolba. Sam szkielet ma wartość bazową 130 kredytów. Naprawa udaje się w 70% przypadków.
+Double Barrel	Dubeltówka
+12-gauge · prints as a finished gun	Kaliber 12 · wychodzi gotowa
+Needs only the Metal module. A 400-credit chip, 1 Gun Part, 3 scrap and 2 nights print a finished shotgun with a base value of 100 credits.	Wystarczy moduł metalu. Chip za 400 kredytów, 1 element broni, 3 złomy i 2 noce dają gotową strzelbę o wartości bazowej 100 kredytów.
+It takes no magazine, suppressor or compensator. The stock slot fits a Double Barrel Stock or a pistol grip. It is medium-class contraband, and repairs work 85% of the time. Printer quality affects the gun's stats.	Nie pasuje magazynek, tłumik ani kompensator. W miejsce kolby wchodzi Double Barrel Stock albo chwyt pistoletowy. To kontrabanda średniej klasy, a naprawa udaje się w 85% przypadków. Jakość drukarki wpływa na statystyki.
+Printer	Drukarka
+Nestfire	Nestfire
+Ironcraft	Ironcraft
+Gun parts	Elementy broni
+Metal printer	Drukarka metalu
+CNC	CNC
+.22 mag	Magazynek .22
+10mm mag	Magazynek 10 mm
+Put the permit in the display case before the day starts; if you add it after opening, it takes effect the next day. Class I attracts a Lower Level citizen (50%, 75%, then 100%), Class II a mercenary (40, 60, 80, then 100%) and Class III an Upper Level citizen (35, 52, 70, 87, then 100%). The chance is the base × (2 + missed days) ÷ 2, up to 100%; the wiki rounds the 52.5% and 87.5% for Class III down. A visit resets the count, and a day when the shop was already full of regular customers still counts as missed. These buyers take a regular customer slot and are checked in the order I, II, III. When weapon prices are up 15%, the chance is multiplied by 1.15. Lower Level citizens want basic weapons, mercenaries mid-tier ones and Upper Level citizens high-tier ones. A “Best gun” order pays 50% above market price.	Włóż pozwolenie do gabloty przed początkiem dnia; dodane po otwarciu działa od następnego. Klasa I przyciąga mieszkańca dolnego poziomu (50, 75, potem 100%), II najemnika (40, 60, 80, potem 100%), a III mieszkańca górnego poziomu (35, 52, 70, 87, potem 100%). Szansa = bazowa × (2 + dni bez wizyty) ÷ 2, maksymalnie 100%; wiki zaokrągla w dół 52,5% i 87,5% klasy III. Wizyta zeruje licznik, a dzień, w którym sklep był już pełny, też się liczy jako dzień bez wizyty. Ci kupcy zajmują miejsce zwykłego klienta i są losowani w kolejności I, II, III. Gdy ceny broni rosną o 15%, szansę mnoży się przez 1,15. Dolny poziom chce broni podstawowej, najemnicy średniej, a górny wysokiej klasy. Zlecenie „najlepsza broń” płaci 50% ponad cenę rynkową.
+Permit	Pozwolenie
+Print the new frames and the shotgun	Wydrukuj nowe szkielety i strzelbę
+The Stinger and Decker frames need the Metal and CNC modules, 4 nights each, and one Gun Part to finish. A Stinger takes a 500-credit chip, 1 ingot and 2 scrap; a Decker takes a 600-credit chip, 2 ingots and 1 scrap. The double barrel needs only the Metal module: a 400-credit chip, 1 Gun Part, 3 scrap and 2 nights give a finished shotgun. Click the icons below for caliber and contraband class.	Szkielety Stinger i Decker wymagają modułów metalu i CNC, po 4 noce oraz jednego elementu broni na koniec. Stinger: chip za 500 kredytów, 1 sztabka, 2 złomy; Decker: chip za 600 kredytów, 2 sztabki, 1 złom. Dubeltówka potrzebuje tylko modułu metalu: chip za 400 kredytów, 1 element broni, 3 złomy i 2 noce dają gotową strzelbę. Kaliber i klasę kontrabandy pokazują ikony poniżej.
+Stinger	Stinger
+Decker	Decker
+Double barrel	Dubeltówka
+Get a reloading press	Zdobądź prasę do elaboracji
+Buy the Ammo Reloading upgrade after Retired Gunsmith (650 credits; the Gunsmith start already has it). The wiki pages used here don't list the price of Ammo Reloading. The press itself has a base value of 150 credits without parts. The starter kit includes 60 uses of gunpowder, 50 primers and some casings, and the Thursday gunsmith brings more supplies from then on. The Gunsmith Storage Bay can hold the new components.	Po rusznikarzu na emeryturze (650 kredytów, start rusznikarza już go ma) kup ulepszenie Ammo Reloading. Użyte strony wiki nie podają jego ceny. Sama prasa bez części ma wartość bazową 150 kredytów. Zestaw startowy zawiera 60 porcji prochu, 50 spłonek i łuski, a potem kolejne materiały przynosi czwartkowy rusznikarz. Nowe elementy mieszczą się w schowku rusznikarza.
+Press	Prasa
+Prepare casings, primers and gunpowder	Przygotuj łuski, spłonki i proch
+The .22 casing chip turns 3 scrap and 24 work into 15 casings (they stack to 20). The primer chip turns 1 scrap, 30 gunpowder and 48 work into two handfuls of 50, and those primers fit every caliber. Projectiles and other casings have their own chips. The Chemistry page works out the gunpowder: 2 uses per .22 round, 3 per 10mm, and 4 per 12-gauge or 25mm.	Chip łusek .22 zamienia 3 złomy i 24 pracy w 15 łusek (stos do 20). Chip spłonek zamienia 1 złom, 30 prochu i 48 pracy w dwie garście po 50, pasujące do każdego kalibru. Pociski i inne łuski mają własne chipy. Proch policzysz na stronie chemii: 2 porcje na .22, 3 na 10 mm, 4 na kaliber 12 i 25 mm.
+.22 casings	Łuski .22
+Load the press overnight	Elaboruj przez noc
+By default the press does 40 work a night for 6 kJ, shared between assembly and casing cleaning. Each electronic part saves 2 kJ. Each scrap adds 10 work and 2 kJ, and every 2 scrap return one extra cleaned casing. Projectiles, powder and casings to clean go into 4×4 slots; casings, primers and finished ammo into 6×4; cleaned casings into 8×3. The wiki lists no cleaning recipe for 12-gauge or 25mm.	Standardowo prasa wykonuje 40 pracy na noc za 6 kJ; dzielą ją montaż i czyszczenie łusek. Każda część elektroniczna oszczędza 2 kJ. Każdy złom dodaje 10 pracy i 2 kJ, a co 2 złomy wraca jedna czysta łuska więcej. Pociski, proch i brudne łuski trafiają w miejsca 4×4, łuski, spłonki i gotowa amunicja w 6×4, a czyste łuski w 8×3. Wiki nie podaje czyszczenia dla kalibru 12 i 25 mm.
+.22	.22
+Use the Gunpowder card on the Chemistry page to plan powder and reloading. Each 50 mL needs 37.5 mL of saltpeter, 7.5 mL of charcoal and 5 mL of sulfur. A .22 round takes 2 uses, a 10mm round 3, and a 12-gauge or 25mm round 4. If you recycle finished ammunition, one entry returns 120% gunpowder for .22, 180% for 10mm, and 240% for 12-gauge and 25mm.	Proch i elaborację zaplanujesz na karcie Proch na stronie chemii. Na 50 ml potrzeba 37,5 ml saletry, 7,5 ml węgla i 5 ml siarki. Nabój .22 zużywa 2 porcje, 10 mm 3, a kaliber 12 i 25 mm 4. Przy recyklingu gotowej amunicji jedna pozycja zwraca 120% prochu dla .22, 180% dla 10 mm i 240% dla kalibru 12 i 25 mm.
+Printer figures, permit prices and reputation requirements are for version 1.0.0.12. Buyer chances follow the wiki's Display Case page, checked on 13 December 2026. The press, Stinger, Decker and Double Barrel follow the wiki as of 11 December 2026, which doesn't list the price of the Ammo Reloading upgrade.	Dane drukarki, ceny pozwoleń i wymagana reputacja dotyczą wersji 1.0.0.12. Szanse na kupców według strony Display Case w wiki, sprawdzonej 13 grudnia 2026. Prasa, Stinger, Decker i dubeltówka według wiki z 11 grudnia 2026, gdzie nie ma ceny Ammo Reloading.
+Print guns, parts and mods, load ammunition overnight, and sell it all under a weapon permit. You start with a 3D Printer, a Liberator, a Nestfire, some mods and ammo, a Screwdriver and a Class I permit.	Drukuj broń, części i modyfikacje, nocą elaboruj amunicję i sprzedawaj wszystko z pozwoleniem na broń. Zaczynasz z drukarką 3D, Liberatorem, Nestfire, modyfikacjami i amunicją, śrubokrętem i pozwoleniem klasy I.
+Goal: match the chip, modules and materials, finish frames with Gun Parts, load ammo on the press, then fit mods to meet each order.	Cel: dobierz chip, moduły i materiały, wykończ szkielety elementami broni, załaduj amunicję na prasie i zamontuj modyfikacje pod każde zamówienie.
+You're on probablycalc.com.	Jesteś na probablycalc.com.
+Max purity 88→94%, Near Pharma ×1.40 → Pharma ×1.85	Maks. czystość 88→94%, prawie farmaceutyczna ×1,40 → farmaceutyczna ×1,85
+Yield 65→80%	Uzysk 65→80%
+80→90%	80→90%
+90→95→100%	90→95→100%
+Heats to 160°C (unlocks Phanta)	Grzeje do 160°C (umożliwia Fentę)
+Only if you make Phanta	Tylko do Fenty
+97→99%; top grade ×2.35 if perfectly pure	97→99%; najwyższa jakość ×2,35 przy idealnej czystości
++27% for both	+27% za oba
+Lets you set the temperature, so you don't overheat	Pozwala ustawić temperaturę i uniknąć przegrzania
+Convenience	Wygoda
+100%; top grade even if slightly impure	100%; najwyższa jakość nawet przy drobnych domieszkach
+Safety net	Zabezpieczenie
+Heats 4× → 16× as fast	Grzeje 4× → 16× szybciej
+Saves time	Oszczędza czas
++32%	+32%
++23%	+23%
++12.5%	+12,5%
++5.6% / +5.3%	+5,6% / +5,3%
+Each {} contains {}.	Każda sztuka ({}) zawiera {}.
+Total {} in the caps: {}.	Łącznie w grzybach ({}): {}.
+Use the {} to check the {} and the {}.	Sprawdź urządzeniem ({}): {} i {}.
+{} mL/night	{} ml/noc
+{} kJ/night	{} kJ/noc
+{}/night	{}/noc

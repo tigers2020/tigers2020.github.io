@@ -1,14 +1,14 @@
 acid	Kwas
 agewell	Dojrzewalnix
 alcohol	Alkohol
-ammo_press	Ammo Reloading Press
+ammo_press	Prasa do elaboracji
 base	Zasada
 basewater	Podstawoda
 blender	Blender
 bloomberry	KwiatoGoda
 caffeine	Kofeina
 caffeine_pill	Tabletki kofeinowe
-charcoal	Charcoal
+charcoal	Węgiel
 chem_finisher	Wykańczacz chemiczny
 coffee_bean	Ziarna kawy
 coffee_mush	Papka z ziaren kawy
@@ -18,7 +18,7 @@ dream_dust	Proszek Snów
 dream_extract	Ekstrakt ze snówki
 dream_mush	Papka ze snówki
 evaporator	Parownik
-extract	Extract
+extract	Ekstrakt
 fat	Tłuszcz/Olej
 fillerweed	Zapchwast
 g_cut	Produkt wymieszany
@@ -30,7 +30,7 @@ g_starch	Ze skrobią
 g_street	Jakość uliczna
 ghostwater	Widmowoda
 gloomberry_wine	Wino z PonuroGód
-gunpowder	Gunpowder
+gunpowder	Proch
 gutterflow	Kanalizówa
 heating_plate	Płyta grzewcza
 high_water	Woda wysokiej jakości
@@ -46,7 +46,7 @@ microbes	Mikroby
 mini_alcohol	Mała butelka alkoholu
 module	Moduł sprzętu chemicznego
 module_extractor	Ekstraktor modułów (podstawowy)
-mush	Mush
+mush	Papka
 nightmare_cap	Koszmarówka
 nightmare_dust	Fiolka „Proszku Koszmarów”
 nightmare_mush	Papka z koszmarówki
@@ -56,7 +56,7 @@ nomore_injector	Nomore
 nutrifruit	Pożywnowoc
 phanta	Fenta
 phanta_pill	Fenta
-pipette	Precision Pipette
+pipette	Pipeta precyzyjna
 plant_matter	Materia roślinna
 production_wine	Wino produkcyjne
 protein	Białko
@@ -65,11 +65,11 @@ reducing	Reduktor
 reserve	Reserva
 restricted_pack	Środki chemiczne (objęte ograniczeniami)
 rustwater	Rdzawoda
-saltpeter	Saltpeter
+saltpeter	Saletra
 scanner	Spektrometr składu (skaner chemiczny)
 solvent_module	Moduł odzyskiwania rozpuszczalnika parownika
 stabilizer	Stabilizator
-sulfur	Sulfur
+sulfur	Siarka
 super_yeast	Superdrożdże
 synthetic_yeast	Drożdże syntetyczne
 undrinkable	Niepijalne

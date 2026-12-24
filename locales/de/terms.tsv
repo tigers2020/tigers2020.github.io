@@ -1,14 +1,14 @@
 acid	Säure
 agewell	ReifGut
 alcohol	Alkohol
-ammo_press	Ammo Reloading Press
+ammo_press	Ladepresse
 base	Base
 basewater	Basiswasser
 blender	Mixer
 bloomberry	Blühbeere
 caffeine	Koffein
 caffeine_pill	Koffeinpille
-charcoal	Charcoal
+charcoal	Holzkohle
 chem_finisher	Chemikalien-Konfektionsmodul
 coffee_bean	Kaffeebohnen
 coffee_mush	Kaffeepulver
@@ -18,7 +18,7 @@ dream_dust	Traumstaub
 dream_extract	Traumkappenextrakt
 dream_mush	Traumkappenbrei
 evaporator	Verdampfer
-extract	Extract
+extract	Extrakt
 fat	Fett/Öl
 fillerweed	Füllkraut
 g_cut	Gepanschtes Produkt
@@ -30,7 +30,7 @@ g_starch	Stärkequalität
 g_street	Straßenstandard
 ghostwater	Geisterwasser
 gloomberry_wine	Glühbeerenwein
-gunpowder	Gunpowder
+gunpowder	Schießpulver
 gutterflow	Kloakenbrühe
 heating_plate	Heizplatte
 high_water	Qualitätswasser
@@ -46,17 +46,17 @@ microbes	Mikroben
 mini_alcohol	Kleine Alkoholflasche
 module	Chemiezubehörmodul
 module_extractor	Modulextraktor (einfach)
-mush	Mush
+mush	Brei
 nightmare_cap	Albtraumkappe
 nightmare_dust	Phiole mit „Albtraumstaub“
 nightmare_mush	Albtraumkappenbrei
 nmethylol	N-Methylol-Base
-nomore	NoMore
-nomore_injector	NoMore
+nomore	Nomore
+nomore_injector	Nomore
 nutrifruit	Nutrifrucht
 phanta	Phanta
 phanta_pill	Phanta
-pipette	Precision Pipette
+pipette	Präzisionspipette
 plant_matter	Pflanzenmaterial
 production_wine	Produktionswein
 protein	Eiweiß
@@ -65,11 +65,11 @@ reducing	Reduktionsmittel
 reserve	Reserve
 restricted_pack	Chemiezubehör (reglementiert)
 rustwater	Dreckwasser
-saltpeter	Saltpeter
+saltpeter	Salpeter
 scanner	Zusammensetzungsspektrometer (Chemikalienscanner)
 solvent_module	Verdampfer-Modul „Lösungsmittel-Rückgewinnung“
 stabilizer	Stabilisator
-sulfur	Sulfur
+sulfur	Schwefel
 super_yeast	Superhefe
 synthetic_yeast	Synthetische Hefe
 undrinkable	Untrinkbar
