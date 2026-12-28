@@ -690,7 +690,7 @@ small {}	小 {}
 {} × {} machines = {}	{} × {}台 = {}
 {} (first {})	{}（初回 {}）
 Note for this screen	この画面の説明
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	化学・醸造・水耕の計算と、廃品・養殖・ネズミ・銃器の手順を分けて置いてあります。
+Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	化学の分量や、醸造・水耕の利益を計算できます。ジャンク・養殖・ネズミ・銃は、手順ガイドで順番に確認できます。
 Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	数が違う、手順が足りないときはここに書いてください。寄付は Buy Me a Coffee です。
 The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	計算機は無料のままです。寄付は Buy Me a Coffee で受けます。このサイトはカード番号を見ません。
 Donate on Buy Me a Coffee	Buy Me a Coffee で寄付
@@ -1026,7 +1026,6 @@ Use the Gunpowder card on the Chemistry page to plan powder and reloading. Each 
 Printer figures, permit prices and reputation requirements are for version 1.0.0.12. Buyer chances follow the wiki's Display Case page, checked on 13 December 2026. The press, Stinger, Decker and Double Barrel follow the wiki as of 11 December 2026, which doesn't list the price of the Ammo Reloading upgrade.	プリンターの数値、許可証の価格と必要な評判はバージョン1.0.0.12のものです。買い手の確率は2026年12月13日にウィキのDisplay Caseページで確認しました。プレス、スティンガー、デッカー、ダブルバレルは2026年12月11日時点のウィキに基づきます。Ammo Reloadingアップグレードの価格は載っていません。
 Print guns, parts and mods, load ammunition overnight, and sell it all under a weapon permit. You start with a 3D Printer, a Liberator, a Nestfire, some mods and ammo, a Screwdriver and a Class I permit.	銃、部品、改造パーツを印刷し、夜のうちに弾薬を作り、武器許可証で販売します。開始時の所持品は3Dプリンター、リベレーター、ネストファイア、改造パーツと弾薬、ドライバー、クラスIの許可証です。
 Goal: match the chip, modules and materials, finish frames with Gun Parts, load ammo on the press, then fit mods to meet each order.	目標：チップ、モジュール、材料をそろえて印刷し、フレームは銃の部品で完成させます。プレスで弾薬を作り、注文の条件に合わせて改造パーツを付けましょう。
-You're on probablycalc.com.	ここはprobablycalc.comです。
 Max purity 88→94%, Near Pharma ×1.40 → Pharma ×1.85	最大純度88→94%、準医薬品 ×1.40 → 医薬品 ×1.85
 Yield 65→80%	収率65→80%
 80→90%	80→90%
@@ -1051,3 +1050,8 @@ Use the {} to check the {} and the {}.	{}で{}と{}を確認してください�
 {} mL/night	{} mL/晩
 {} kJ/night	{} kJ/晩
 {}/night	{}/晩
+Calculators	計算機
+Guides	ガイド
+Calculator	計算機
+Steps	手順
+Guide	解説
