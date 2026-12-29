@@ -1,11 +1,13 @@
 title./	Probably Stolen · kalkulatory lombardu
-desc./	Ilości do chemii, warzenia i hydroponiki w lombardzie Probably Stolen oraz przewodniki złomu, akwakultury, szczurów i rusznikarza.
+desc./	Obliczenia chemii, warzenia, hydroponiki i handlu wodą w lombardzie Probably Stolen oraz przewodniki złomu, akwakultury, szczurów i rusznikarza.
 title./chem	Probably Stolen · kalkulator chemii
 desc./chem	Kalkulator chemii do Probably Stolen. Pył snu, pył koszmaru, kofeina, Nomore i Phanta, ze stratą modułów, czystością, ciepłem i listą kroków.
 title./brewing	Probably Stolen · receptury warzenia
 desc./brewing	Kalkulator warzenia do Probably Stolen. Porównaj drożdże, klasę jagód i zysk na noc, z notatkami o fermentacji i leżakowaniu.
 title./hydroponics	Probably Stolen · hydroponika
 desc./hydroponics	Kalkulator hydroponiki do Probably Stolen. Moduły upraw, wielkość zbioru i zysk dla pokoju upraw lombardu.
+title./water	Probably Stolen · Handel wodą
+desc./water	Oblicz w Probably Stolen wartość wody według klasy, liczbę nocy w uzdatniaczu, czystość mieszanki i produkcję farm wilgoci.
 title./junker	Probably Stolen · złom
 desc./junker	Przewodnik złomiarza do Probably Stolen. Piec, złom i narzędzia wysypiska: latarka, skaner i przecinak, jako lista kroków.
 title./aqua	Probably Stolen · akwakultura

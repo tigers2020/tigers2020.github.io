@@ -1,11 +1,13 @@
 title./	Probably Stolen · 전당포 계산기와 가이드
-desc./	probablycalc.com은 Probably Stolen 비공식 팬 사이트입니다. 화학·양조·수경 재배 계산기와 고물 처리·양식·쥐 사육·총기 제작 공략을 한곳에서 확인하세요.
+desc./	probablycalc.com은 Probably Stolen 비공식 팬 사이트입니다. 화학·양조·수경 재배·물장사 계산기와 고물 처리·양식·쥐 사육·총기 제작 공략을 한곳에서 확인하세요.
 title./chem	Probably Stolen · 화학 계산기와 제조 공정
 desc./chem	Probably Stolen의 화학 제품별 재료량, 목표 온도, 예상 순도와 등급을 계산하세요. 제조 단계와 장비 모듈의 효과도 확인할 수 있습니다.
 title./brewing	Probably Stolen · 양조 레시피
 desc./brewing	효모와 베리, 물을 골라 예상 등급과 발효 기간, 하룻밤당 이익을 비교하세요. 숙성이 판매가에 미치는 영향도 확인할 수 있습니다.
 title./hydroponics	Probably Stolen · 수경 재배
 desc./hydroponics	작물과 재배기 모듈에 따라 달라지는 수확량, 재배 기간, 예상 이익을 비교하세요.
+title./water	Probably Stolen · 물장사
+desc./water	Probably Stolen에서 물 등급별 판매가, 정수기로 목표 등급까지 걸리는 밤, 섞은 물의 순도, 수분 농장의 생산량을 계산하세요.
 title./junker	Probably Stolen · 고물상
 desc./junker	용광로에서 금속을 제련하는 법과 폐기장에서 손전등, 스캐너, 절단기를 쓰는 방법을 확인하세요.
 title./aqua	Probably Stolen · 양식업자

@@ -46,6 +46,7 @@ microbes	Mikroby
 mini_alcohol	Mała butelka alkoholu
 module	Moduł sprzętu chemicznego
 module_extractor	Ekstraktor modułów (podstawowy)
+moisture_farm	Farma wilgoci
 mush	Papka
 nightmare_cap	Koszmarówka
 nightmare_dust	Fiolka „Proszku Koszmarów”
@@ -76,6 +77,12 @@ undrinkable	Niepijalne
 vial	Fiolka
 water	Woda
 water_filter	Filtr do wody
+water_jug	Dzbanek wody
+water_large	Butelka wody (duża)
 water_pitcher	Dzbanek do wody
+water_purifier	Uzdatniacz wody
+water_small	Butelka wody (mała)
+water_standard	Butelka wody (standardowa)
+water_tank	Zbiornik na wodę
 yeast	Drożdże
 yeast_bioreactor	Bioreaktor drożdżowy

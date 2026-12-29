@@ -1,11 +1,13 @@
 title./	Probably Stolen · calculateurs du prêteur
-desc./	Quantités de chimie, de brassage et d'hydroponie pour le prêteur sur gages Probably Stolen, plus les guides par étapes du récupérateur, de l'aquaculteur, de l'éleveur de rats et de l'armurier.
+desc./	Calculs de chimie, de brassage, d'hydroponie et de vente d'eau pour le prêteur sur gages Probably Stolen, plus les guides par étapes du récupérateur, de l'aquaculteur, de l'éleveur de rats et de l'armurier.
 title./chem	Probably Stolen · calculateur de chimie
 desc./chem	Calculateur de chimie pour Probably Stolen. Poussière onirique, poussière cauchemardesque, caféine, Zéromore et Fantyl, avec perte des modules, pureté, chaleur et liste de contrôle.
 title./brewing	Probably Stolen · recettes de brassage
 desc./brewing	Calculateur de brassage pour Probably Stolen. Comparez levure, grade des baies et profit par nuit, avec des notes de fermentation et de vieillissement.
 title./hydroponics	Probably Stolen · hydroponie
 desc./hydroponics	Calculateur d'hydroponie pour Probably Stolen. Modules de culture, taille de récolte et profit pour la salle de culture du prêteur.
+title./water	Probably Stolen · Vendeur d'eau
+desc./water	Calculez dans Probably Stolen la valeur de l'eau selon son grade, les nuits de purification, la pureté d'un mélange et la production des récupérateurs hydriques.
 title./junker	Probably Stolen · récupération
 desc./junker	Guide du récupérateur pour Probably Stolen. Four, ferraille et outils de dépotoir : lampe, scanner et découpeur, en liste d'étapes.
 title./aqua	Probably Stolen · aquaculture

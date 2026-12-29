@@ -29,7 +29,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	ネズミ捕り（50 cr）に加工チーズで、毎夜 50% 捕獲（3–7 日齢）。空の罠は 1%。捕獲でチーズを使い、外しても 25% は食べられる。
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	電流変換器は 1.5 から。電子部品 1 つごとに 0.1 下がり、最大 5 個。
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	電流変換器は 1.5 から。発酵そのものは電力を使わない。
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	ファンが作った計算機。化学、醸造、水耕の分量と、ジャンカー、水産、鼠牧場、銃職人の手順を集めている。公式サイトではない。数字はゲームバージョン 1.0.0.12 に沿い、ゲームのパッチで変わることがある。
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	ファンが作った計算機。化学、醸造、水耕、水の取引の計算と、ジャンカー、水産、鼠牧場、銃職人の手順を集めている。公式サイトではない。数字はゲームバージョン 1.0.0.12 に沿い、ゲームのパッチで変わることがある。
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	餌をやった成体の雌は毎夜 15% で産卵する。餌をやった雄が受精させ、翌日に稚魚が孵る。繁殖個体に印を付け、自動解体の繁殖個体キープをオンにする。
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	フレームはまだ銃ではない。マガジンや他の印刷物では組み立てられない。印刷品質は基礎ステータスに引き継がれる。
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	許可があると、その等級は禁制品に数えられない。ただし禁制の上乗せは半分だけ残る。許可を出すと銃の買い手の来訪が増える。
@@ -690,7 +690,7 @@ small {}	小 {}
 {} × {} machines = {}	{} × {}台 = {}
 {} (first {})	{}（初回 {}）
 Note for this screen	この画面の説明
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	化学の分量や、醸造・水耕の利益を計算できます。ジャンク・養殖・ネズミ・銃は、手順ガイドで順番に確認できます。
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	化学の分量や、醸造・水耕の利益、水の売値と浄水にかかる晩数を計算できます。ジャンク・養殖・ネズミ・銃は、手順ガイドで順番に確認できます。
 Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	数が違う、手順が足りないときはここに書いてください。寄付は Buy Me a Coffee です。
 The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	計算機は無料のままです。寄付は Buy Me a Coffee で受けます。このサイトはカード番号を見ません。
 Donate on Buy Me a Coffee	Buy Me a Coffee で寄付
@@ -1055,3 +1055,55 @@ Guides	ガイド
 Calculator	計算機
 Steps	手順
 Guide	解説
+Water Trading	水の取引
+Water Trading calculator	水の取引の計算機
+Calculation · click to view	計算 · クリックで表示
+Sale value	売値
+Mixing	水を混ぜる
+Purity	純度
+Night	何晩目
+Dirt removed	除去した汚れ
+Price per litre	1リットルの値段
+Empty container	空の容器
+Container	容器
+Highest purity	純度の上限
+First water	1つ目の水
+Second water	2つ目の水
+Each farm	1台あたり
+Energy	電力
+Total energy	電力の合計
+Final purity	最終の純度
+Water value	水の値段
+Value now	今の値段
+Value after	浄水後の値段
+Value gained	増えた値段
+Mixed value	混ぜた水の値段
+Separate value	別々に売る値段
+Water amount	水の量
+Target grade	目標グレード
+Enter an amount of water.	水の量を入力してください。
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	このモジュールでは純度{}で止まり、{}には届きません。品質の合計が{}以上必要です。
+The water already meets the target grade, so there is nothing to purify.	すでに目標グレードに達しているので、浄水する必要はありません。
+Nights to reach {}: {}	{}になるまでの晩数：{}
+The mixed water is worth more than the two sold separately.	別々に売るより、混ぜたほうが高く売れます。
+Mixing lowers the value of the water. Sell the two separately.	混ぜると値段が下がります。別々に売ってください。
+Mixing does not change the value of the water.	混ぜても水の値段は変わりません。
+Water collected in one night.	一晩で集まる水です。
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	値段 = 1リットル40クレジット × グレードの倍率 + 空の容器。客によって変わる上乗せは含みません。
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	ボトルプリンターで作ったボトルは、空のボトルの値段だけが75%下がります。水の値段はそのままです。
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	大きい容器ほど一晩に取れる汚れは多くなりますが、目標グレードに早く届くのは小さい容器です。量は10リットルまでしか計算に入りません。
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	混ぜた水の純度は、量に応じた平均です。基準を大きく上回る水を使えば、少し足りない水も同じグレードに引き上げられます。
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	同じ晩に動かすモイスチャーファームは空気を分け合うため、1台あたりの水が減ります。容器に入りきらない水は失われ、電力はそのまま消費されます。
+Choosing a container fills it. An amount above its size counts as full.	容器を選ぶと満杯の量が入ります。容量より多い量は満杯として計算します。
+Enter the reading from a Water Testing Strip.	水質試験紙の値を入力してください。
+Bottle from the Bottle Printer (empty bottle × 0.25)	ボトルプリンターで作ったボトル（空のボトル × 0.25）
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	モジュールがないと純度99.01%で止まります。純水にするには、モジュールの品質の合計が100以上必要です。
+Module totals	モジュールの合計
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	機械に付けたモジュールの品質、性能、効率をそれぞれ合計して入力してください。効率の合計がマイナスだと電力が増えます。
+Number of purifiers	浄水器の台数
+Nights until every purifier reaches {}: {}	すべての浄水器が{}になるまでの晩数：{}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	{}に届かない浄水器：{}。それぞれ品質の合計が{}以上必要です。
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	浄水器が複数あるときは、1台に容器を1つずつ入れ、水の量と純度はすべて同じとして計算します。
+Number of Moisture Farms	モイスチャーファームの台数
+Different grades	グレードが異なる
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	モイスチャーファームが複数あるときは、それぞれ別の容器に水をためるものとして、グレードと水の値段を1台ずつ計算します。

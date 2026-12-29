@@ -46,6 +46,7 @@ microbes	Mikroben
 mini_alcohol	Kleine Alkoholflasche
 module	Chemiezubehörmodul
 module_extractor	Modulextraktor (einfach)
+moisture_farm	Feuchtigkeitsfarm
 mush	Brei
 nightmare_cap	Albtraumkappe
 nightmare_dust	Phiole mit „Albtraumstaub“
@@ -76,6 +77,12 @@ undrinkable	Untrinkbar
 vial	Phiole
 water	Wasser
 water_filter	Wasserfilter
+water_jug	Krug Wasser
+water_large	Flasche Wasser (groß)
 water_pitcher	Wasserkaraffe
+water_purifier	Wasserreiniger
+water_small	Flasche Wasser (klein)
+water_standard	Flasche Wasser (Standard)
+water_tank	Wassertank
 yeast	Hefe
 yeast_bioreactor	Hefe-Bioreaktor

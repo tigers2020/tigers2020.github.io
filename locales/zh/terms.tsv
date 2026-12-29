@@ -46,6 +46,7 @@ microbes	微生物
 mini_alcohol	小瓶酒精
 module	化学设备模组
 module_extractor	模组提取器（基础）
+moisture_farm	水分收集器
 mush	糊
 nightmare_cap	梦魇帽菇
 nightmare_dust	一小瓶“梦魇尘”
@@ -76,6 +77,12 @@ undrinkable	难以下咽
 vial	小瓶
 water	水
 water_filter	滤水器
+water_jug	桶装水
+water_large	瓶装水（大）
 water_pitcher	滤水壶
+water_purifier	净水器
+water_small	瓶装水（小）
+water_standard	瓶装水（标准）
+water_tank	储水罐
 yeast	酵母
 yeast_bioreactor	酵母生物反应器

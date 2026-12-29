@@ -46,6 +46,7 @@ microbes	Bacterias
 mini_alcohol	Botellita de alcohol
 module	Módulo de equipamiento químico
 module_extractor	Extractor de módulos (básico)
+moisture_farm	Extractor de humedad
 mush	Pasta
 nightmare_cap	Amanita sombría
 nightmare_dust	Vial de onírica sombría
@@ -76,6 +77,12 @@ undrinkable	Imbebible
 vial	Vial
 water	Agua
 water_filter	Filtro de agua
+water_jug	Jarra de agua
+water_large	Botella de agua (grande)
 water_pitcher	Jarra de agua
+water_purifier	Purificador de agua
+water_small	Botella de agua (pequeña)
+water_standard	Botella de agua (normal)
+water_tank	Depósito de agua
 yeast	Levadura
 yeast_bioreactor	Biorreactor de levadura

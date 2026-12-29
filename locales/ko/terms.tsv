@@ -46,6 +46,7 @@ microbes	미생물
 mini_alcohol	미니 알코올 병
 module	화학 장비 모듈
 module_extractor	모듈 추출기
+moisture_farm	수분 농장
 mush	머시
 nightmare_cap	나이트메어 캡
 nightmare_dust	나이트메어 더스트
@@ -76,6 +77,12 @@ undrinkable	못 마심
 vial	바이알
 water	물
 water_filter	정수 필터
+water_jug	물통
+water_large	물병 (대형)
 water_pitcher	워터 피처
+water_purifier	정수기
+water_small	물병 (소형)
+water_standard	물병 (보통)
+water_tank	물탱크
 yeast	효모
 yeast_bioreactor	바이오리액터

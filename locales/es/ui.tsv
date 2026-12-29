@@ -29,7 +29,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	Una trampa de ratones (50 cr) con queso procesado tiene un 50 % de captura cada noche (edades 3–7). Las trampas vacías son el 1 %. El queso se gasta al capturar, y el 25 % de los fallos igual se lo comen.
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	Un convertidor de corriente empieza en 1,5. Cada componente electrónico resta 0,1, hasta 5.
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	Un convertidor de corriente empieza en 1,5. La fermentación en sí no gasta energía.
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Una calculadora hecha por fans. Reúne las cantidades de química, elaboración e hidroponía y las guías por pasos de chatarrero, acuicultor, criador de ratas y armero. No es un sitio oficial. Las cifras siguen la versión del juego 1.0.0.12 y pueden cambiar con un parche.
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Una calculadora hecha por fans. Reúne los cálculos de química, elaboración, hidroponía y comercio de agua y las guías por pasos de chatarrero, acuicultor, criador de ratas y armero. No es un sitio oficial. Las cifras siguen la versión del juego 1.0.0.12 y pueden cambiar con un parche.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	Una hembra adulta alimentada tiene un 15 % de poner huevas cada noche. Un macho alimentado las fecunda y los alevines nacen al día siguiente. Marca a los reproductores y activa el despiece automático que los conserva.
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	Un armazón aún no es un arma. Los cargadores y otras impresiones no lo montan. La calidad de impresión pasa a las estadísticas base.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	Un permiso hace que esa clase no cuente como contrabando, pero solo te quedas con la mitad del recargo de contrabando. Exponer uno aumenta las visitas de compradores de armas.
@@ -690,7 +690,7 @@ small {}	pequeño {}
 {} × {} machines = {}	{} × {} máquinas = {}
 {} (first {})	{} (primera {})
 Note for this screen	Nota de esta pantalla
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	Cálculos de química, destilado e hidroponía, y guías por pasos de chatarra, acuicultura, ratas y armería.
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	Cálculos de química, destilado, hidroponía y comercio de agua, y guías por pasos de chatarra, acuicultura, ratas y armería.
 Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	Escribe si un número está mal o falta un paso. Las donaciones van por Buy Me a Coffee.
 The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	Las calculadoras siguen siendo gratis. Las donaciones van por Buy Me a Coffee. Este sitio no ve el número de tarjeta.
 Donate on Buy Me a Coffee	Donar en Buy Me a Coffee
@@ -1055,3 +1055,55 @@ Guides	Guías
 Calculator	Calculadora
 Steps	Pasos
 Guide	Explicación
+Water Trading	Comercio de agua
+Water Trading calculator	Calculadora de comercio de agua
+Calculation · click to view	Cálculo · haz clic para verlo
+Sale value	Valor de venta
+Mixing	Mezcla
+Purity	Pureza
+Night	Noche
+Dirt removed	Suciedad eliminada
+Price per litre	Precio por litro
+Empty container	Recipiente vacío
+Container	Recipiente
+Highest purity	Pureza máxima
+First water	Primera agua
+Second water	Segunda agua
+Each farm	Por máquina
+Energy	Energía
+Total energy	Energía total
+Final purity	Pureza final
+Water value	Valor del agua
+Value now	Valor actual
+Value after	Valor después
+Value gained	Valor ganado
+Mixed value	Valor mezclada
+Separate value	Valor por separado
+Water amount	Cantidad de agua
+Target grade	Grado objetivo
+Enter an amount of water.	Indica una cantidad de agua.
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	Con estos módulos, el purificador se detiene en {} y no llega a {}. Hace falta una calidad total de {} o más.
+The water already meets the target grade, so there is nothing to purify.	El agua ya tiene el grado objetivo, así que no hay nada que purificar.
+Nights to reach {}: {}	Noches hasta {}: {}
+The mixed water is worth more than the two sold separately.	El agua mezclada vale más que las dos por separado.
+Mixing lowers the value of the water. Sell the two separately.	Mezclarlas baja el valor del agua. Véndelas por separado.
+Mixing does not change the value of the water.	Mezclarlas no cambia el valor del agua.
+Water collected in one night.	Agua recogida en una noche.
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	Valor = 40 créditos por litro × el multiplicador del grado + el recipiente vacío. No se cuentan los recargos que dependen del cliente.
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	Una botella de la impresora de botellas pierde el 75 % del valor de la botella vacía. El agua conserva su precio.
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	Un recipiente grande pierde más suciedad por noche, pero uno pequeño alcanza el grado en menos noches. Solo cuentan los primeros 10 litros.
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	La pureza de la mezcla es la media de las dos según su volumen. Un agua muy por encima del límite puede subir a otra que se queda corta por poco.
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	Los extractores de humedad que funcionan la misma noche comparten el aire, así que cada uno produce menos. El agua que no cabe en el recipiente se pierde y la energía se gasta igual.
+Choosing a container fills it. An amount above its size counts as full.	Al elegir un recipiente se llena. Una cantidad mayor que su tamaño cuenta como lleno.
+Enter the reading from a Water Testing Strip.	Escribe la lectura de una tira reactiva para el agua.
+Bottle from the Bottle Printer (empty bottle × 0.25)	Botella de la impresora de botellas (botella vacía × 0,25)
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	Sin módulos, el purificador se detiene en el 99,01 %. El aguapura exige módulos con una calidad total de 100 o más.
+Module totals	Total de los módulos
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	Suma la calidad, el rendimiento y la eficiencia de los módulos de la máquina y escribe los tres totales. Una eficiencia total negativa aumenta la energía.
+Number of purifiers	Número de purificadores
+Nights until every purifier reaches {}: {}	Noches hasta que todos los purificadores lleguen a {}: {}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	Purificadores que no llegan a {}: {}. Cada uno necesita una calidad total de {} o más.
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	Con varios purificadores, cada uno tiene su propio recipiente, y todos los recipientes tienen la misma cantidad y pureza.
+Number of Moisture Farms	Número de extractores de humedad
+Different grades	Grados distintos
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	Con varios extractores de humedad, cada uno llena su propio recipiente, así que el grado y el valor se calculan por extractor.

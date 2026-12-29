@@ -29,7 +29,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	Pułapka na myszy (50 cr) z przetworzonym serem łapie 50 % każdej nocy (wiek 3–7). Puste pułapki to 1 %. Ser schodzi przy złapaniu, a 25 % pudła i tak go zjada.
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	Przetwornica prądu startuje od 1,5. Każda część elektroniczna zabiera 0,1, maksymalnie 5.
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	Przetwornica prądu startuje od 1,5. Sama fermentacja nie bierze prądu.
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Kalkulator zrobiony przez fanów. Zbiera ilości do chemii, warzenia i hydroponiki oraz przewodniki złomiarza, hodowcy ryb, hodowcy szczurów i rusznikarza. To nie jest oficjalna strona. Liczby idą za wersją gry 1.0.0.12 i mogą się zmienić z łatką.
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Kalkulator zrobiony przez fanów. Zbiera obliczenia chemii, warzenia, hydroponiki i handlu wodą oraz przewodniki złomiarza, hodowcy ryb, hodowcy szczurów i rusznikarza. To nie jest oficjalna strona. Liczby idą za wersją gry 1.0.0.12 i mogą się zmienić z łatką.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	Nakarmiona dorosła samica ma 15 % szansy na ikrę każdej nocy. Nakarmiony samiec ją zapładnia, narybek wykluwa się następnego dnia. Oznacz hodowlane i włącz automatyczne oprawianie z zachowaniem hodowlanych.
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	Rama to jeszcze nie broń. Magazynki i inne wydruki jej nie złożą. Jakość druku przechodzi do statystyk bazowych.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	Pozwolenie sprawia, że ta klasa nie liczy się jako kontrabanda, ale zostaje ci tylko połowa narzutu kontrabandy. Wystawione pozwolenie zwiększa wizyty kupców broni.
@@ -690,7 +690,7 @@ small {}	mały {}
 {} × {} machines = {}	{} × {} maszyn = {}
 {} (first {})	{} (pierwsze {})
 Note for this screen	Opis tego ekranu
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	Obliczenia chemii, warzenia i hydroponiki oraz przewodniki krok po kroku: złom, ryby, szczury i broń.
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	Obliczenia chemii, warzenia, hydroponiki i handlu wodą oraz przewodniki krok po kroku: złom, ryby, szczury i broń.
 Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	Napisz, gdy liczba jest zła albo brakuje kroku. Darowizny idą przez Buy Me a Coffee.
 The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	Kalkulatory zostają darmowe. Darowizny idą przez Buy Me a Coffee. Ta strona nie widzi numeru karty.
 Donate on Buy Me a Coffee	Wspomóż na Buy Me a Coffee
@@ -1055,3 +1055,55 @@ Guides	Poradniki
 Calculator	Kalkulator
 Steps	Kroki
 Guide	Opis
+Water Trading	Handel wodą
+Water Trading calculator	Kalkulator handlu wodą
+Calculation · click to view	Obliczenie · kliknij, aby zobaczyć
+Sale value	Wartość sprzedaży
+Mixing	Mieszanie
+Purity	Czystość
+Night	Noc
+Dirt removed	Usunięte zanieczyszczenia
+Price per litre	Cena za litr
+Empty container	Pusty pojemnik
+Container	Pojemnik
+Highest purity	Najwyższa czystość
+First water	Pierwsza woda
+Second water	Druga woda
+Each farm	Na farmę
+Energy	Energia
+Total energy	Energia razem
+Final purity	Czystość końcowa
+Water value	Wartość wody
+Value now	Wartość teraz
+Value after	Wartość po
+Value gained	Zysk na wartości
+Mixed value	Wartość po zmieszaniu
+Separate value	Wartość osobno
+Water amount	Ilość wody
+Target grade	Docelowa klasa
+Enter an amount of water.	Wpisz ilość wody.
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	Z tymi modułami uzdatniacz zatrzymuje się na {} i nie osiąga klasy {}. Potrzebna jest łączna jakość co najmniej {}.
+The water already meets the target grade, so there is nothing to purify.	Woda ma już docelową klasę, nie trzeba jej uzdatniać.
+Nights to reach {}: {}	Noce do klasy {}: {}
+The mixed water is worth more than the two sold separately.	Zmieszana woda jest warta więcej niż obie sprzedane osobno.
+Mixing lowers the value of the water. Sell the two separately.	Mieszanie obniża wartość wody. Sprzedaj obie osobno.
+Mixing does not change the value of the water.	Mieszanie nie zmienia wartości wody.
+Water collected in one night.	Woda zebrana w jedną noc.
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	Wartość = 40 kredytów za litr × mnożnik klasy + pusty pojemnik. Narzuty zależne od klienta są pominięte.
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	Butelka z drukarki butelek traci 75% wartości pustej butelki. Cena wody się nie zmienia.
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	Z większego pojemnika znika co noc więcej zanieczyszczeń, ale mniejszy szybciej osiąga klasę. Liczy się tylko pierwsze 10 litrów.
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	Czystość mieszanki to średnia obu wód ważona ilością. Woda wyraźnie powyżej progu może podciągnąć wodę, której trochę do niego brakuje.
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	Farmy wilgoci działające tej samej nocy dzielą się powietrzem, więc każda daje mniej. Woda, która nie mieści się w pojemniku, przepada, a energia i tak się zużywa.
+Choosing a container fills it. An amount above its size counts as full.	Wybrany pojemnik jest pełny. Ilość większa niż jego pojemność liczy się jako pełny.
+Enter the reading from a Water Testing Strip.	Wpisz odczyt z papierka wskaźnikowego do wody.
+Bottle from the Bottle Printer (empty bottle × 0.25)	Butelka z drukarki butelek (pusta butelka × 0,25)
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	Bez modułów uzdatniacz zatrzymuje się na 99,01%. Czysta woda wymaga modułów o łącznej jakości co najmniej 100.
+Module totals	Suma modułów
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	Zsumuj osobno jakość, wydajność i sprawność modułów maszyny i wpisz trzy sumy. Ujemna łączna sprawność zwiększa zużycie energii.
+Number of purifiers	Liczba uzdatniaczy
+Nights until every purifier reaches {}: {}	Noce, aż wszystkie uzdatniacze osiągną klasę {}: {}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	Uzdatniacze, które nie osiągną klasy {}: {}. Każdy potrzebuje łącznej jakości co najmniej {}.
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	Przy kilku uzdatniaczach w każdym stoi osobny pojemnik, a ilość i czystość wody we wszystkich są takie same.
+Number of Moisture Farms	Liczba farm wilgoci
+Different grades	Różne klasy
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	Przy kilku farmach wilgoci każda napełnia własny pojemnik, więc klasa i wartość są liczone osobno dla każdej.

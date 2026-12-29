@@ -46,6 +46,7 @@ microbes	Microbes
 mini_alcohol	Mini bouteille d'alcool
 module	Module de chimie
 module_extractor	Extracteur de modules (basique)
+moisture_farm	Récupérateur hydrique
 mush	Bouillie
 nightmare_cap	Amanite cauchemardesque
 nightmare_dust	Poussière cauchemardesque
@@ -76,6 +77,12 @@ undrinkable	Tord-boyaux imbuvable
 vial	Vial
 water	Eau
 water_filter	Filtre à eau
+water_jug	Bidon d'eau
+water_large	Bouteille d'eau (grande)
 water_pitcher	Carafe
+water_purifier	Purificateur d'eau
+water_small	Bouteille d'eau (petite)
+water_standard	Bouteille d'eau (ordinaire)
+water_tank	Réservoir d'eau
 yeast	Levure
 yeast_bioreactor	Bioréacteur à levure

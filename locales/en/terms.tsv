@@ -46,6 +46,7 @@ microbes	Microbes
 mini_alcohol	Mini Alcohol Bottle
 module	Chemical Equipment Module
 module_extractor	Module Extractor (Basic)
+moisture_farm	Moisture Farm
 mush	Mush
 nightmare_cap	Nightmare Cap
 nightmare_dust	Vial of "Nightmare Dust"
@@ -76,6 +77,12 @@ undrinkable	Undrinkable
 vial	Vial
 water	Water
 water_filter	Water Filter
+water_jug	Jug of Water
+water_large	Bottle of Water (Large)
 water_pitcher	Water Pitcher
+water_purifier	Water Purifier
+water_small	Bottle of Water (Small)
+water_standard	Bottle of Water (Standard)
+water_tank	Water Tank
 yeast	Yeast
 yeast_bioreactor	Yeast Bioreactor

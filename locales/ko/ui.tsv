@@ -24,7 +24,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	쥐덫(50크레딧)에 가공 치즈를 넣으면 밤마다 50% 확률로 생후 3~7일 된 쥐가 잡힙니다. 미끼가 없으면 1%입니다. 쥐가 잡히면 치즈가 사라지고, 잡히지 않아도 25% 확률로 사라집니다.
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	전류 변환기의 단가는 기본 1.5입니다. 전자 부품 1개마다 0.1씩 내려가고, 최대 5개까지 달 수 있습니다.
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	기본값 1.5는 전류 변환기의 기본 단가입니다. 발효 자체에는 전력이 들지 않습니다.
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	팬이 만든 사이트입니다. 화학·양조·수경 재배 계산기와 고물상·양식업자·쥐 사육사·총기공 가이드를 모았습니다. 공식 사이트가 아닙니다. 따로 적지 않은 수치는 게임 버전 1.0.0.12 기준이며, 패치로 달라질 수 있습니다.
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	팬이 만든 사이트입니다. 화학·양조·수경 재배·물장사 계산기와 고물상·양식업자·쥐 사육사·총기공 가이드를 모았습니다. 공식 사이트가 아닙니다. 따로 적지 않은 수치는 게임 버전 1.0.0.12 기준이며, 패치로 달라질 수 있습니다.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	먹이를 먹은 성체 암컷은 매일 밤 15% 확률로 알을 낳습니다. 먹이를 먹은 수컷이 있으면 수정되고 다음 날 치어가 됩니다. 번식용 개체는 마킹 펜으로 표시하고, 자동 도축에서 번식 개체 유지를 켜세요.
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	프레임만으로는 총이 아니며, 탄창 같은 다른 인쇄품으로는 완성할 수 없습니다. 인쇄 품질은 총의 기본 스탯에 반영됩니다.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	허가증이 있으면 해당 등급의 총과 탄약은 밀수품으로 취급되지 않지만, 밀수품 할증은 절반만 적용됩니다. 허가증을 진열장에 놓으면 총기를 사려는 손님이 찾아올 확률이 높아집니다.
@@ -92,7 +92,7 @@ Customers · dump	손님 · 폐기장
 Caffeine feedstock	카페인 원료
 Caffeine in each bean	커피 원두 1개당 카페인
 Check the cage, rats and food	케이지와 쥐, 먹이 확인하기
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	화학 제품의 제조량과 예상 가치를 계산하고, 양조와 수경 재배의 이익을 비교하세요. 고물 처리·양식·쥐 사육·총기 제작 공략도 볼 수 있습니다.
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	화학 제품의 제조량과 예상 가치를 계산하고, 양조와 수경 재배의 이익을 비교하세요. 물의 등급별 값과 정수에 걸리는 밤도 계산합니다. 고물 처리·양식·쥐 사육·총기 제작 공략도 볼 수 있습니다.
 Calories split into large, normal, small, and tiny fillets. If at least 25 kcal remain, you get one Fish Scrap. Use the knife on the live fish, then on the carcass to get fillets. Gutter Tilapia still cleans the water and returns less meat.	열량에 따라 대형·보통·소형·초소형 필레가 나오고, 25 kcal 이상 남으면 생선 찌꺼기 1개입니다. 살아 있는 물고기를 도축한 뒤 손질해 필레를 얻으세요. 거터 틸라피아는 물을 정화하지만 얻는 살코기의 양은 적습니다.
 Neutralize any leftover {} with the same amount of {}. If you added too much {}, neutralize it with the same amount of {}. After the reaction, filter out the debris with {}.	남은 {}은 같은 양의 {}로 중화하세요. {}를 너무 많이 넣었으면 같은 양의 {}으로 중화하세요. 찌꺼기는 반응이 끝난 뒤에 {}으로 거르세요.
 Carnivore	육식
@@ -1055,3 +1055,55 @@ Guides	가이드
 Calculator	계산기
 Steps	작업 순서
 Guide	설명
+Water Trading	물장사
+Water Trading calculator	물장사 계산기
+Calculation · click to view	계산 · 클릭해서 보기
+Sale value	판매가
+Mixing	물 섞기
+Purity	순도
+Night	밤
+Dirt removed	줄어든 오염물
+Price per litre	1리터 값
+Empty container	빈 용기
+Container	용기
+Highest purity	최고 순도
+First water	첫 번째 물
+Second water	두 번째 물
+Each farm	1대당
+Energy	전력
+Total energy	전력 합계
+Final purity	마지막 순도
+Water value	물값
+Value now	지금 값
+Value after	정수한 뒤 값
+Value gained	늘어난 값
+Mixed value	섞은 물값
+Separate value	따로 판 물값
+Water amount	물의 양
+Target grade	목표 등급
+Enter an amount of water.	물의 양을 입력하세요.
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	이 모듈로는 순도 {}에서 멈춰 {} 등급까지 올릴 수 없습니다. 품질 합계가 {} 이상이어야 합니다.
+The water already meets the target grade, so there is nothing to purify.	이미 목표 등급 이상입니다. 정수기를 돌리지 않아도 됩니다.
+Nights to reach {}: {}	{} 등급까지 걸리는 밤: {}
+The mixed water is worth more than the two sold separately.	따로 팔 때보다 섞어서 팔 때 물값이 더 높습니다.
+Mixing lowers the value of the water. Sell the two separately.	섞으면 물값이 떨어집니다. 따로 파세요.
+Mixing does not change the value of the water.	섞어도 물값은 그대로입니다.
+Water collected in one night.	하룻밤에 모이는 물입니다.
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	값 = 물 1리터에 40크레딧 × 등급 배율 + 빈 용기 값입니다. 손님에 따라 붙는 할증은 넣지 않았습니다.
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	병 프린터로 뽑은 병은 빈 병 값만 75% 깎입니다. 물값은 그대로입니다.
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	큰 용기는 하룻밤에 더 많이 걸러 내지만, 목표 등급까지는 작은 용기가 더 빠릅니다. 양은 10리터까지만 계산에 들어갑니다.
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	섞은 물의 순도는 두 물의 양에 따라 평균을 낸 값입니다. 기준을 넉넉히 넘긴 물에 조금 모자란 물을 섞으면 전부 높은 등급으로 팔 수 있습니다.
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	수분 농장은 같은 밤에 여러 대를 돌리면 1대당 물이 줄어듭니다. 용기에 다 들어가지 않은 물은 버려지고 전력은 그대로 듭니다.
+Choosing a container fills it. An amount above its size counts as full.	용기를 고르면 가득 찬 양이 들어갑니다. 용기보다 많이 적으면 가득 찬 양으로 계산합니다.
+Enter the reading from a Water Testing Strip.	수질 검사지에 나온 값을 적으세요.
+Bottle from the Bottle Printer (empty bottle × 0.25)	병 프린터로 뽑은 병 (빈 병 값 × 0.25)
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	모듈이 없으면 순도 99.01%에서 멈춥니다. 순수 등급까지 올리려면 모듈의 품질 합계가 100 이상이어야 합니다.
+Module totals	모듈 합계
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	기계에 꽂은 모듈의 품질, 성능, 효능을 각각 더해서 적으세요. 효능 합계가 마이너스면 전력이 더 듭니다.
+Number of purifiers	정수기 수
+Nights until every purifier reaches {}: {}	모든 정수기가 {} 등급까지 올리는 데 걸리는 밤: {}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	{} 등급까지 올릴 수 없는 정수기: {}. 품질 합계가 각각 {} 이상이어야 합니다.
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	정수기가 여러 대면 정수기마다 용기를 하나씩 넣고, 물의 양과 순도는 모두 같다고 보고 계산합니다.
+Number of Moisture Farms	수분 농장 수
+Different grades	등급이 서로 다름
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	수분 농장이 여러 대면 저마다 다른 용기에 물을 받는다고 보고, 등급과 물값을 한 대씩 계산합니다.

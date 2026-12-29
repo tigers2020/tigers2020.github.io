@@ -29,7 +29,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	捕鼠夹（50 cr）加加工奶酪，每晚捕获率 50%（3–7 日龄）。空夹是 1%。捕获会用掉奶酪，失手时仍有 25% 会吃掉它。
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	电流转换器从 1.5 起算。每装一个电子零件减 0.1，最多 5 个。
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	电流转换器从 1.5 起算。发酵本身不耗电。
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	粉丝做的计算器。它收齐化学、酿造和水培的用量，以及废品、水产、鼠场和枪匠的步骤。这不是官方网站。数字跟随游戏版本 1.0.0.12，游戏补丁后可能改变。
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	粉丝做的计算器。它收齐化学、酿造、水培和水资源交易的计算，以及废品、水产、鼠场和枪匠的步骤。这不是官方网站。数字跟随游戏版本 1.0.0.12，游戏补丁后可能改变。
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	喂饱的成年雌鱼每晚有 15% 几率产卵。喂饱的雄鱼使卵受精，次日孵出鱼苗。标出种鱼并打开自动屠宰的保留种鱼。
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	枪框还不是枪。弹匣和其他打印件装不上去。打印品质会带进基础属性。
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	许可让该等级不再算违禁品，但违禁加价你只能留一半。把许可摆出来会提高枪客来访。
@@ -690,7 +690,7 @@ small {}	小 {}
 {} × {} machines = {}	{} × {}台 = {}
 {} (first {})	{}（首次 {}）
 Note for this screen	本页说明
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	计算化学制品的用量，比较酿造和水培的利润。废品、水产、老鼠和枪械可以查看分步攻略。
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	计算化学制品的用量，比较酿造和水培的利润，估算水的售价和净化晚数。废品、水产、老鼠和枪械可以查看分步攻略。
 Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	数字不对或少了步骤就写在这里。捐赠请用 Buy Me a Coffee。
 The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	计算器继续免费。捐赠在 Buy Me a Coffee 完成。本站看不到卡号。
 Donate on Buy Me a Coffee	在 Buy Me a Coffee 捐赠
@@ -1055,3 +1055,55 @@ Guides	攻略
 Calculator	计算器
 Steps	步骤
 Guide	说明
+Water Trading	水资源交易
+Water Trading calculator	水资源交易计算器
+Calculation · click to view	计算项目 · 点击查看
+Sale value	售价
+Mixing	混合
+Purity	纯度
+Night	第几晚
+Dirt removed	去除的污染物
+Price per litre	每升价格
+Empty container	空容器
+Container	容器
+Highest purity	纯度上限
+First water	第一份水
+Second water	第二份水
+Each farm	每台
+Energy	能量
+Total energy	总能量
+Final purity	最终纯度
+Water value	水的价值
+Value now	当前价值
+Value after	净化后价值
+Value gained	增加的价值
+Mixed value	混合后价值
+Separate value	分开卖的价值
+Water amount	水量
+Target grade	目标等级
+Enter an amount of water.	请输入水量。
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	装这些模块时，净水器到 {} 就停下，达不到{}。品质总和需要至少 {}。
+The water already meets the target grade, so there is nothing to purify.	水已经达到目标等级，不用再净化。
+Nights to reach {}: {}	达到{}所需晚数：{}
+The mixed water is worth more than the two sold separately.	混合后的水比分开卖更值钱。
+Mixing lowers the value of the water. Sell the two separately.	混合会让水贬值，请分开卖。
+Mixing does not change the value of the water.	混合不会改变水的价值。
+Water collected in one night.	一晚收集到的水。
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	价值 = 每升 40 信用点 × 等级倍率 + 空容器的价值。不计随顾客而变的加价。
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	水瓶打印机打出的瓶子，空瓶价值会减少 75%，水价不受影响。
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	容器越大，每晚去除的污染物越多，但小容器达到目标等级用的晚数更少。水量只按前 10 升计算。
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	混合后的纯度是两份水按水量加权的平均值。明显高于门槛的水，可以把略差一点的水带上去。
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	同一晚运行的水分收集器共用空气，每台的产量都会减少。容器装不下的水会浪费掉，能量照样消耗。
+Choosing a container fills it. An amount above its size counts as full.	选择容器会自动填满。输入的水量超过容量时按满计算。
+Enter the reading from a Water Testing Strip.	填写水质检测试纸的读数。
+Bottle from the Bottle Printer (empty bottle × 0.25)	水瓶打印机打出的瓶子（空瓶价值 × 0.25）
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	没有模块时，净水器到 99.01% 就停下。要得到纯水，模块的品质总和需要达到 100。
+Module totals	模块总和
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	请把机器上各模块的品质、性能和效率分别相加，填写三个总和。效率总和为负时，耗能会增加。
+Number of purifiers	净水器数量
+Nights until every purifier reaches {}: {}	所有净水器都达到{}所需晚数：{}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	达不到{}的净水器：{}。每台的品质总和需要至少 {}。
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	有多台净水器时，按每台各放一个容器计算，所有容器的水量和纯度都相同。
+Number of Moisture Farms	水分收集器数量
+Different grades	等级不同
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	有多台水分收集器时，按每台各装满自己的容器计算，等级和水价逐台算出。

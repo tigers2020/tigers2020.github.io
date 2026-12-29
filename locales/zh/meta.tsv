@@ -1,11 +1,13 @@
 title./	Probably Stolen · 当铺计算器
-desc./	Probably Stolen 当铺的化学、酿造、水培用量，以及废品、水产、鼠场和枪匠的步骤指南。
+desc./	Probably Stolen 当铺的化学、酿造、水培和水资源交易计算，以及废品、水产、鼠场和枪匠的步骤指南。
 title./chem	Probably Stolen · 化学计算与流程
 desc./chem	Probably Stolen 的化学计算器。梦尘、梦魇尘、咖啡因、Nomore 和 Phanta，含模块损耗、纯度、温度和工艺清单。
 title./brewing	Probably Stolen · 酿造配方
 desc./brewing	Probably Stolen 的酿造计算器。比较酵母、浆果等级和过夜利润，并记下发酵与熟成。
 title./hydroponics	Probably Stolen · 水培
 desc./hydroponics	Probably Stolen 的水培计算器。按当铺种植室计算作物模块、收获量和利润。
+title./water	Probably Stolen · 水资源交易
+desc./water	计算 Probably Stolen 各等级水的售价、净水器所需晚数、混合后的纯度，以及水分收集器的产量。
 title./junker	Probably Stolen · 废品
 desc./junker	Probably Stolen 的废品指南。熔炉、废料和垃圾场工具（手电筒、扫描仪、切割器），按步骤勾选。
 title./aqua	Probably Stolen · 水产

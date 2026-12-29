@@ -29,7 +29,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	Мышеловка (50 cr) с переработанным сыром ловит 50 % за ночь (возраст 3–7). Пустые ловушки — 1 %. Сыр тратится при поимке, и 25 % промахов всё равно его съедают.
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	Преобразователь тока начинается с 1,5. Каждая электронная деталь снимает 0,1, не больше 5.
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	Преобразователь тока начинается с 1,5. Само брожение энергию не тратит.
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Калькулятор от фанатов. Он собирает количества для химии, виноделия и гидропоники и пошаговые гайды сборщика, аквафермера, крысовода и оружейника. Это не официальный сайт. Цифры следуют версии игры 1.0.0.12 и могут измениться с патчем.
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	Калькулятор от фанатов. Он собирает расчёты по химии, виноделию, гидропонике и торговле водой и пошаговые гайды сборщика, аквафермера, крысовода и оружейника. Это не официальный сайт. Цифры следуют версии игры 1.0.0.12 и могут измениться с патчем.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	Сытая взрослая самка каждую ночь с шансом 15 % мечет икру. Сытый самец её оплодотворяет, мальки вылупляются на следующий день. Отметьте производителей и включите авторазделку с сохранением производителей.
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	Рама ещё не оружие. Магазины и другие печати её не собирают. Качество печати переходит в базовые характеристики.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	Разрешение убирает этот класс из контрабанды, но от контрабандной наценки вам остаётся только половина. Выставленное разрешение повышает визиты покупателей оружия.
@@ -690,7 +690,7 @@ small {}	мелк. {}
 {} × {} machines = {}	{} × {} станков = {}
 {} (first {})	{} (первые {})
 Note for this screen	Пояснение к этому экрану
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	Расчёты по химии, варке и гидропонике и пошаговые заметки по металлолому, рыбе, крысам и оружию.
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	Расчёты по химии, варке, гидропонике и торговле водой и пошаговые заметки по металлолому, рыбе, крысам и оружию.
 Tell us about a wrong number or a missing step. Donations go through Buy Me a Coffee.	Напишите, если число неверно или нет шага. Пожертвования идут через Buy Me a Coffee.
 The calculators are free to use. Donations go through Buy Me a Coffee, and this site never sees your card number.	Калькуляторы остаются бесплатными. Пожертвования идут через Buy Me a Coffee. Этот сайт не видит номер карты.
 Donate on Buy Me a Coffee	Поддержать на Buy Me a Coffee
@@ -1055,3 +1055,55 @@ Guides	Руководства
 Calculator	Калькулятор
 Steps	Шаги
 Guide	Пояснения
+Water Trading	Торговля водой
+Water Trading calculator	Калькулятор торговли водой
+Calculation · click to view	Расчёт · нажмите, чтобы открыть
+Sale value	Цена продажи
+Mixing	Смешивание
+Purity	Чистота
+Night	Ночь
+Dirt removed	Убрано загрязнений
+Price per litre	Цена за литр
+Empty container	Пустая ёмкость
+Container	Ёмкость
+Highest purity	Предел чистоты
+First water	Первая вода
+Second water	Вторая вода
+Each farm	С каждого
+Energy	Энергия
+Total energy	Всего энергии
+Final purity	Итоговая чистота
+Water value	Цена воды
+Value now	Цена сейчас
+Value after	Цена после
+Value gained	Прибавка
+Mixed value	Цена смеси
+Separate value	Цена порознь
+Water amount	Объём воды
+Target grade	Нужный сорт
+Enter an amount of water.	Введите объём воды.
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	С этими модулями очиститель останавливается на {} и не доходит до сорта «{}». Нужно суммарное качество не ниже {}.
+The water already meets the target grade, so there is nothing to purify.	Вода уже не ниже нужного сорта, очищать её не нужно.
+Nights to reach {}: {}	Ночей до сорта «{}»: {}
+The mixed water is worth more than the two sold separately.	Смесь стоит дороже, чем две воды порознь.
+Mixing lowers the value of the water. Sell the two separately.	Смешивание снижает цену воды. Продавайте их порознь.
+Mixing does not change the value of the water.	Смешивание не меняет цену воды.
+Water collected in one night.	Вода, собранная за одну ночь.
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	Цена = 40 кредитов за литр × множитель сорта + пустая ёмкость. Наценки, зависящие от покупателя, не учтены.
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	Бутылка из бутылочного принтера теряет 75 % цены пустой бутылки. Цена воды не меняется.
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	Из большой ёмкости за ночь уходит больше загрязнений, но маленькая доходит до сорта за меньшее число ночей. Учитываются только первые 10 литров.
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	Чистота смеси — среднее двух вод с учётом объёма. Вода с запасом над порогом может подтянуть ту, которой немного не хватает.
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	Конденсаторы влаги, работающие в одну ночь, делят воздух, и каждый даёт меньше. Вода, не поместившаяся в ёмкость, пропадает, а энергия всё равно тратится.
+Choosing a container fills it. An amount above its size counts as full.	При выборе ёмкость считается полной. Объём больше её размера считается как полный.
+Enter the reading from a Water Testing Strip.	Введите показание тест-полоски для воды.
+Bottle from the Bottle Printer (empty bottle × 0.25)	Бутылка из бутылочного принтера (пустая бутылка × 0,25)
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	Без модулей очиститель останавливается на 99,01 %. Для чистой воды суммарное качество модулей должно быть не ниже 100.
+Module totals	Сумма модулей
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	Сложите качество, производительность и эффективность модулей машины и введите три суммы. Отрицательная суммарная эффективность увеличивает расход энергии.
+Number of purifiers	Количество очистителей
+Nights until every purifier reaches {}: {}	Ночей, пока все очистители не дойдут до сорта «{}»: {}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	Очистители, которые не доходят до сорта «{}»: {}. Каждому нужно суммарное качество не ниже {}.
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	Если очистителей несколько, в каждом стоит своя ёмкость, а объём и чистота воды во всех одинаковы.
+Number of Moisture Farms	Количество конденсаторов влаги
+Different grades	Разные сорта
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	Если конденсаторов влаги несколько, каждый наполняет свою ёмкость, поэтому сорт и цена считаются для каждого отдельно.

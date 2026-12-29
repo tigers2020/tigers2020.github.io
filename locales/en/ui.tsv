@@ -29,7 +29,7 @@ A DNA-edited cap can make {} differ from 50% of the {}. Enter the mL scanned aft
 A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.	A Mouse Trap (50 credits) with Processed Cheese has a 50% chance each night to catch a rat aged 3–7 days. Without bait it is 1%. A catch uses up the cheese, and even a miss uses it up 25% of the time.
 A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.	A Current Converter costs 1.5 credits per kJ. Each Electronic Part lowers that by 0.1, up to five parts.
 The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.	The default of 1.5 is the rate of a basic Current Converter. Fermentation itself uses no power.
-A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	A fan-made site with calculators for chemistry, brewing and hydroponics, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.
+A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.	A fan-made site with calculators for chemistry, brewing, hydroponics and water trading, and step-by-step guides for the junker, aquafarmer, rat wrangler and gunsmith. It is not an official site. Figures are for game version 1.0.0.12 unless a page says otherwise, and patches may change them.
 A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.	A fed adult female has a 15% nightly chance to lay roe. A fed male fertilizes it, then fry hatch next day. Mark breeders and enable Auto Butcher Keep breeders.
 A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.	A frame is not a gun yet, and magazines or other prints won't finish it. The print quality carries over to the gun's base stats.
 A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.	A permit stops that class counting as contraband, but you keep only half the contraband markup. Displaying one raises gun-buyer visits.
@@ -110,7 +110,7 @@ Caffeine feedstock	Caffeine feedstock
 Caffeine in each bean	Caffeine in each bean
 Cage, breeding, hygiene and butcher checklist.	Cage, breeding, hygiene and butcher checklist.
 Check the cage, rats and food	Check the cage, rats and food
-Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.	Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen.
+Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.	Plan chemistry batches, compare brewing and hydroponics profits, price and purify water, and find step-by-step guides for Probably Stolen.
 Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen. Open a page from the list, and come back with the menu above.	Plan chemistry batches, compare brewing and hydroponics profits, and find step-by-step guides for Probably Stolen. Open a page from the list, and come back with the menu above.
 Calories split into large, normal, small, and tiny fillets. If at least 25 kcal remain, you get one Fish Scrap. Use the knife on the live fish, then on the carcass to get fillets. Gutter Tilapia still cleans the water and returns less meat.	Calories split into large, normal, small, and tiny fillets. If at least 25 kcal remain, you get one Fish Scrap. Use the knife on the live fish, then on the carcass to get fillets. Gutter Tilapia still cleans the water and returns less meat.
 Neutralize any leftover {} with the same amount of {}. If you added too much {}, neutralize it with the same amount of {}. After the reaction, filter out the debris with {}.	Neutralize any leftover {} with the same amount of {}. If you added too much {}, neutralize it with the same amount of {}. After the reaction, filter out the debris with {}.
@@ -1079,3 +1079,55 @@ Guides	Guides
 Calculator	Calculator
 Steps	Steps
 Guide	Guide
+Water Trading	Water Trading
+Water Trading calculator	Water Trading calculator
+Calculation · click to view	Calculation · click to view
+Sale value	Sale value
+Mixing	Mixing
+Purity	Purity
+Night	Night
+Dirt removed	Dirt removed
+Price per litre	Price per litre
+Empty container	Empty container
+Container	Container
+Highest purity	Highest purity
+First water	First water
+Second water	Second water
+Each farm	Each farm
+Energy	Energy
+Total energy	Total energy
+Final purity	Final purity
+Water value	Water value
+Value now	Value now
+Value after	Value after
+Value gained	Value gained
+Mixed value	Mixed value
+Separate value	Separate value
+Water amount	Water amount
+Target grade	Target grade
+Enter an amount of water.	Enter an amount of water.
+With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.	With these modules the purifier stops at {} and cannot reach {}. That needs a total Quality of {} or more.
+The water already meets the target grade, so there is nothing to purify.	The water already meets the target grade, so there is nothing to purify.
+Nights to reach {}: {}	Nights to reach {}: {}
+The mixed water is worth more than the two sold separately.	The mixed water is worth more than the two sold separately.
+Mixing lowers the value of the water. Sell the two separately.	Mixing lowers the value of the water. Sell the two separately.
+Mixing does not change the value of the water.	Mixing does not change the value of the water.
+Water collected in one night.	Water collected in one night.
+Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.	Value = 40 credits per litre × the grade multiplier + the empty container. Markups that depend on the customer are left out.
+A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.	A bottle from the Bottle Printer loses 75% of the empty bottle's value. The water keeps its full price.
+A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.	A larger container loses more dirt per night, but a smaller one reaches the grade in fewer nights. Only the first 10 litres count.
+The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.	The purity of the mix is the average of the two, weighted by volume. Water well above a grade's limit can lift water that falls just short of it.
+Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.	Moisture Farms that run on the same night share the air, so each one makes less. Water that does not fit the container is lost, and the farm still uses its energy.
+Choosing a container fills it. An amount above its size counts as full.	Choosing a container fills it. An amount above its size counts as full.
+Enter the reading from a Water Testing Strip.	Enter the reading from a Water Testing Strip.
+Bottle from the Bottle Printer (empty bottle × 0.25)	Bottle from the Bottle Printer (empty bottle × 0.25)
+Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.	Without modules the purifier stops at 99.01%. Pure Water needs modules with a total Quality of 100 or more.
+Module totals	Module totals
+Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.	Add up the Quality, Performance and Efficiency of the machine's modules and enter the three totals. A negative total Efficiency raises the energy.
+Number of purifiers	Number of purifiers
+Nights until every purifier reaches {}: {}	Nights until every purifier reaches {}: {}
+Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.	Purifiers that cannot reach {}: {}. Each needs a total Quality of {} or more.
+With several purifiers, each one holds its own container, and all the containers have the same amount and purity.	With several purifiers, each one holds its own container, and all the containers have the same amount and purity.
+Number of Moisture Farms	Number of Moisture Farms
+Different grades	Different grades
+With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.	With several Moisture Farms, each one fills its own container, so grade and value are worked out per farm.

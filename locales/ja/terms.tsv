@@ -46,6 +46,7 @@ microbes	微生物
 mini_alcohol	小型アルコール瓶
 module	化学備品モジュール
 module_extractor	モジュール取り出し機（基本）
+moisture_farm	モイスチャーファーム
 mush	つぶした素材
 nightmare_cap	ナイトメアキノコ
 nightmare_dust	「ナイトメアダスト」の小瓶
@@ -76,6 +77,12 @@ undrinkable	飲用不可
 vial	小瓶
 water	水
 water_filter	ろ過器
+water_jug	水差し
+water_large	水（大）
 water_pitcher	ピッチャー
+water_purifier	浄水器
+water_small	水（小）
+water_standard	水（標準）
+water_tank	貯水タンク
 yeast	酵母
 yeast_bioreactor	酵母バイオリアクター

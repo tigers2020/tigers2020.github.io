@@ -1,11 +1,13 @@
 title./	Probably Stolen · 質屋の計算機
-desc./	Probably Stolen の質屋の化学、醸造、水耕の分量と、ジャンク、養殖、ネズミ、銃職人の手順ガイド。
+desc./	Probably Stolen の質屋の化学、醸造、水耕、水の取引の計算と、ジャンク、養殖、ネズミ、銃職人の手順ガイド。
 title./chem	Probably Stolen · 化学計算と手順
 desc./chem	Probably Stolen の化学計算機。ドリームダスト、ナイトメアダスト、カフェイン、Nomore、Phanta。モジュール損失、純度、温度、手順のチェックリスト。
 title./brewing	Probably Stolen · 醸造レシピ
 desc./brewing	Probably Stolen の醸造計算機。酵母、ベリーの等級、一晩の利益を比べ、発酵と熟成のメモ付き。
 title./hydroponics	Probably Stolen · 水耕
 desc./hydroponics	Probably Stolen の水耕計算機。質屋の栽培室向けに、作物モジュール、収穫量、利益を計算する。
+title./water	Probably Stolen · 水の取引
+desc./water	Probably Stolen の水のグレード別の売値、浄水器にかかる晩数、混ぜた水の純度、モイスチャーファームの生産量を計算できます。
 title./junker	Probably Stolen · ジャンク
 desc./junker	Probably Stolen のジャンクガイド。溶鉱炉、スクラップ、ゴミ捨て場の道具（懐中電灯、スキャナー、カッター）を手順で確認する。
 title./aqua	Probably Stolen · 養殖

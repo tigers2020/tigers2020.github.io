@@ -46,6 +46,7 @@ microbes	Микробы
 mini_alcohol	Маленькая бутылочка спирта
 module	Модуль для химического оборудования
 module_extractor	Извлекатель модулей (обычный)
+moisture_farm	Конденсатор влаги
 mush	Паста
 nightmare_cap	Кошмарник
 nightmare_dust	Флакон «пыли кошмаров»
@@ -76,6 +77,12 @@ undrinkable	Непригодное для питья
 vial	Флакон
 water	Вода
 water_filter	Фильтр для воды
+water_jug	Канистра воды
+water_large	Бутылка воды (большая)
 water_pitcher	Кувшин для воды
+water_purifier	Очиститель воды
+water_small	Бутылка воды (малая)
+water_standard	Бутылка воды (средняя)
+water_tank	Резервуар для воды
 yeast	Дрожжи
 yeast_bioreactor	Биореактор для дрожжей
